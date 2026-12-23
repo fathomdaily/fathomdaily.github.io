@@ -38,23 +38,32 @@ a:hover>.txt :is(h2,h3){text-decoration:underline;text-decoration-color:var(--do
 .step:first-of-type h2{font-size:clamp(2.2rem,3.9vw,4rem)}
 .step .dek{font-size:1.12rem;line-height:1.5;color:var(--soft);max-width:44ch}
 
-/* The bottom of the well: a sun resting on dark water */
+/* The bottom of the well: a sandstone die floating on the water */
 footer{padding-bottom:clamp(28px,4vw,52px)}
-.pool{display:block;position:relative;overflow:hidden;background:#021a20;height:clamp(500px,58vw,760px);color:#fff;text-decoration:none;text-align:center}
-.pool svg{position:absolute;inset:0;width:100%;height:100%}
-.pool span{position:absolute;inset:auto 16px clamp(30px,4.6vw,60px);font-family:Jost,sans-serif}
-.pool b{display:block;font-weight:500;font-size:clamp(2.7rem,6.4vw,5.4rem);line-height:1;letter-spacing:-.03em}
-.pool small{display:block;margin-top:14px;font-size:clamp(1.05rem,1.5vw,1.3rem);color:#f6cfa8}
-.pool:focus-visible{outline:4px solid var(--dot);outline-offset:-10px}
-.sun{transition:transform 1.3s cubic-bezier(.3,.1,.2,1)}
-.glint{transform-origin:600px 380px;transition:transform 1.3s cubic-bezier(.3,.1,.2,1)}
-.glint rect{transform-box:fill-box;transform-origin:center;animation:shimmer 3.6s ease-in-out infinite alternate;animation-delay:var(--d)}
-@keyframes shimmer{from{transform:scaleX(.8) translateX(-3px)}to{transform:scaleX(1.1) translateX(3px)}}
-.rings ellipse{transform-box:fill-box;transform-origin:center;transform:scale(.15);opacity:0}
-.pool:is(:hover,:focus-visible) .sun{transform:translateY(74px)}
-.pool:is(:hover,:focus-visible) .glint{transform:scaleY(.72)}
-.pool:is(:hover,:focus-visible) .rings ellipse{animation:ring 3.6s cubic-bezier(.2,.6,.4,1) calc(var(--n)*1.2s) infinite}
-@keyframes ring{0%{transform:scale(.15);opacity:0}15%{opacity:.7}100%{transform:scale(1.15);opacity:0}}
+.water{background:var(--water);display:grid;place-items:center;padding:clamp(44px,5vw,72px) 20px clamp(40px,4.500vw,62px)}
+.roll{--z:96px;display:grid;justify-items:center;gap:26px;padding:12px 28px;color:#fff;text-decoration:none;font-family:Jost,sans-serif;-webkit-tap-highlight-color:transparent}
+.roll b{font-weight:500;font-size:1.7rem;line-height:1.1;letter-spacing:-.01em;text-decoration:underline transparent 3px;text-underline-offset:.3em;transition:text-decoration-color .3s}
+.roll:hover b{text-decoration-color:var(--dot)}
+.roll:focus-visible{outline-color:#fff}
+.stage{position:relative;display:grid;place-items:center;width:240px;height:172px;perspective:760px}
+.ring{position:absolute;left:50%;top:76%;width:170px;height:44px;margin:-22px 0 0 -85px;border:2px solid #5f9a9a;border-radius:50%;opacity:.55}
+.ring+.ring{width:236px;height:62px;margin:-31px 0 0 -118px;opacity:.25}
+.bob{display:block;transform-style:preserve-3d;animation:bob 3.4s ease-in-out infinite alternate}
+@keyframes bob{from{transform:translateY(-4px)}to{transform:translateY(6px)}}
+.die{display:block;position:relative;width:var(--z);height:var(--z);transform-style:preserve-3d;transform:rotateX(-26deg) rotateY(-36deg);transition:transform .7s cubic-bezier(.3,1.5,.5,1)}
+.roll:is(:hover,:focus-visible) .die{transform:translateY(-14px) rotateX(-34deg) rotateY(-62deg) rotateZ(7deg)}
+.die i{position:absolute;inset:0;border-radius:7px;background:#eec285;box-shadow:inset 0 0 0 2px #fff3;backface-visibility:hidden}
+.die i::before{content:"";position:absolute;inset:1.5px;border-radius:6px;background:inherit;transform:translateZ(-1px)}
+.die svg{position:absolute;inset:0;width:100%;height:100%;fill:#7a2f18}
+.die .front{transform:translateZ(calc(var(--z)/2))}.die .front svg{fill:var(--dot)}
+.die .back{transform:rotateY(180deg) translateZ(calc(var(--z)/2))}
+.die .right{transform:rotateY(90deg) translateZ(calc(var(--z)/2));background:#cf9355}
+.die .left{transform:rotateY(-90deg) translateZ(calc(var(--z)/2));background:#cf9355}
+.die .up{transform:rotateX(90deg) translateZ(calc(var(--z)/2));background:#ffe3b5}
+.die .down{transform:rotateX(-90deg) translateZ(calc(var(--z)/2));background:#b87c44}
+.nav{display:inline-flex;align-items:center;gap:10px}
+.mini{width:24px;height:24px;transition:transform .5s cubic-bezier(.3,1.500,.5,1)}
+.nav:hover .mini{transform:rotate(180deg)}
 .line{color:#ffe6cc;text-align:center;font:450 1.1rem/1.4 Jost,sans-serif;padding-top:clamp(28px,4vw,52px)}
 
 .essay{background:var(--sand);padding-bottom:96px}
