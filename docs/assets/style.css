@@ -38,12 +38,24 @@ a:hover>.txt :is(h2,h3){text-decoration:underline;text-decoration-color:var(--do
 .step:first-of-type h2{font-size:clamp(2.2rem,3.9vw,4rem)}
 .step .dek{font-size:1.12rem;line-height:1.5;color:var(--soft);max-width:44ch}
 
-/* The water, with the logo's dot floating in it */
-footer{padding-bottom:clamp(40px,7vw,96px)}
-.water{background:var(--water);color:#fff;display:grid;justify-items:center;gap:32px;text-align:center;padding:clamp(56px,8vw,104px) 24px clamp(40px,5vw,64px);font:450 1.1rem/1.4 Jost,sans-serif}
-.dot{display:grid;place-items:center;width:clamp(150px,17vw,210px);aspect-ratio:1;border-radius:50%;background:var(--dot);color:var(--ink);font:600 1.35rem/1.15 Jost,sans-serif;text-decoration:none;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
-.dot:hover{transform:translateY(8px)}
-.water :focus-visible{outline-color:#fff}
+/* The bottom of the well: a sun resting on dark water */
+footer{padding-bottom:clamp(28px,4vw,52px)}
+.pool{display:block;position:relative;overflow:hidden;background:#021a20;height:clamp(500px,58vw,760px);color:#fff;text-decoration:none;text-align:center}
+.pool svg{position:absolute;inset:0;width:100%;height:100%}
+.pool span{position:absolute;inset:auto 16px clamp(30px,4.6vw,60px);font-family:Jost,sans-serif}
+.pool b{display:block;font-weight:500;font-size:clamp(2.7rem,6.4vw,5.4rem);line-height:1;letter-spacing:-.03em}
+.pool small{display:block;margin-top:14px;font-size:clamp(1.05rem,1.5vw,1.3rem);color:#f6cfa8}
+.pool:focus-visible{outline:4px solid var(--dot);outline-offset:-10px}
+.sun{transition:transform 1.3s cubic-bezier(.3,.1,.2,1)}
+.glint{transform-origin:600px 380px;transition:transform 1.3s cubic-bezier(.3,.1,.2,1)}
+.glint rect{transform-box:fill-box;transform-origin:center;animation:shimmer 3.6s ease-in-out infinite alternate;animation-delay:var(--d)}
+@keyframes shimmer{from{transform:scaleX(.8) translateX(-3px)}to{transform:scaleX(1.1) translateX(3px)}}
+.rings ellipse{transform-box:fill-box;transform-origin:center;transform:scale(.15);opacity:0}
+.pool:is(:hover,:focus-visible) .sun{transform:translateY(74px)}
+.pool:is(:hover,:focus-visible) .glint{transform:scaleY(.72)}
+.pool:is(:hover,:focus-visible) .rings ellipse{animation:ring 3.6s cubic-bezier(.2,.6,.4,1) calc(var(--n)*1.2s) infinite}
+@keyframes ring{0%{transform:scale(.15);opacity:0}15%{opacity:.7}100%{transform:scale(1.15);opacity:0}}
+.line{color:#ffe6cc;text-align:center;font:450 1.1rem/1.4 Jost,sans-serif;padding-top:clamp(28px,4vw,52px)}
 
 .essay{background:var(--sand);padding-bottom:96px}
 .hero{background:var(--ink)}.hero img{height:auto;aspect-ratio:8/5;max-height:100vh}
@@ -81,4 +93,4 @@ figure{margin:2em -2em}figure img{height:auto}figcaption{font:450 .95rem/1.4 Jos
   .step .pic{height:auto}.step .txt{padding:22px 20px 36px}
   blockquote,figure{margin-inline:0}.facts{margin-inline:-24px;padding:30px 24px}
 }
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
