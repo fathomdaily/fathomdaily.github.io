@@ -1,0 +1,76 @@
+---
+title: The Richest Family on the Island Owned a Rock Nobody Could See
+dek: Their fortune lay at the bottom of the Pacific. Everyone agreed it was theirs, and that was enough. It may be the clearest explanation of money ever told.
+field: Economics
+date: 2026-12-22
+cover: stone.jpg
+credit: Cover: above the water there is only an outline everyone agrees on. The fortune is underneath.
+---
+On the island of Yap, in the western Pacific, there was a family whose wealth nobody questioned and nobody had seen. Not their neighbours, not their children, not even the family itself. Their fortune was a great stone disc, and it was lying on the ocean floor.
+
+An ancestor had gone on an expedition to fetch it. On the way home a storm came up, and to save their lives the crew cut the raft loose. The stone went down. When they reached the shore they all testified to its magnificent size, and that the loss was no fault of the owner. So the island came to a sensible conclusion. The stone still counted.
+
+The American anthropologist William Henry Furness recorded the story in a book published in 1910, *The Island of Stone Money*. Economists have been unable to leave it alone ever since.
+
+## Money too heavy to steal
+
+Yap's money, called *rai* or *fei*, is limestone carved into wheels with a hole through the middle. Yap itself has no suitable limestone. The stone was quarried in Palau, hundreds of kilometres away across open sea, then brought home by canoe and raft. The hole let a pole pass through, so that men could carry it. The biggest are taller than a person and weigh several tonnes.
+
+What gave a stone its value was not only size. It was workmanship, age, and the story of the voyage: who fetched it, and what it cost them.
+
+Once it arrived, a large stone often did not move again. When it changed hands in a marriage, a settlement or a trade, it stayed where it was, by a path or outside a house. The only thing that moved was the knowledge of whose it was.
+
+> The stone was not the money. The agreement was the money. The stone was just where the agreement was kept.
+
+## The day the Germans went shopping for obedience
+
+Around the turn of the twentieth century, Germany took control of the island and wanted its paths repaired. The islanders, who found the paths perfectly adequate, ignored the order.
+
+As the story is told, officials found a punishment that cost them only a little paint. They sent a man round to mark the most valuable stones with a black cross, claiming them for the government. Nothing was carried off. Nothing was damaged. Yet people felt themselves impoverished, and the paths were repaired. The marks were then rubbed out, and everyone was rich again.
+
+## Before you laugh
+
+Milton Friedman retold both stories in a 1991 essay, and then turned to his own readers. In the early 1930s, France worried that the United States would abandon the gold standard and asked the New York Federal Reserve to convert its dollars to gold. The gold did not cross the Atlantic. It was set aside in the vault and labelled as belonging to France.
+
+Newspapers treated it as a drain of American gold. Markets grew nervous. Friedman's question was simple: how is a label on a drawer in a basement different from a black cross on a stone?
+
+Your bank balance passes the same test. It is an entry in a ledger that other people agree to honour. You have never seen it either.
+
+## What the parable gets wrong
+
+The tale is so neat that it deserves some suspicion. Furness heard it second-hand, about events generations earlier. And calling *rai* "money" flattens it. The stones were used mainly for weighty social exchanges, not for buying fish. They carried rank, memory and obligation as well as value.
+
+That arguably makes the lesson stronger. Before money is a thing, it is a relationship. A community keeps a shared memory of who gave what to whom, and settles on something to hang that memory from: shells, gold, paper, or a wheel of stone in the dark, still being spent.
+
+## Facts to steal for dinner
+
+- The limestone for Yap's money came from another island group entirely.
+- Large stones changed owners without changing places.
+- A stone's history affected its value, not just its size.
+- Bitcoin writers love Yap, because a public ledger everyone agrees on sounds familiar.
+
+## Quiz
+
+? Why did the sunken stone still count as wealth?
+- The family planned to raise it
++ The community accepted that it existed and who owned it
+- It was insured
+> Ownership lived in shared knowledge, not in physical possession.
+
+? What did Friedman compare the painted crosses to?
++ Gold relabelled in a New York vault
+- Paper notes burned in Paris
+- Coins lost at sea
+> In both cases nothing moved, yet people behaved as if wealth had.
+
+? Why is "money" an imperfect word for the stones?
+- They had no value
+- They were made by Europeans
++ They also carried rank, memory and obligation
+> They were used mainly for significant social exchanges.
+
+## Sources
+
+- [W. H. Furness, The Island of Stone Money (1910)](https://gutenberg.org/files/72830/72830-h/72830-h.htm)
+- [NPR Planet Money: Stone money under the sea](https://www.npr.org/sections/money/2011/02/15/132240272/stone-money-under-the-sea)
+- Milton Friedman, "The Island of Stone Money", Hoover Institution, 1991
