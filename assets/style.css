@@ -21,6 +21,15 @@ h1,h2,h3{font-family:Jost,"Century Gothic",sans-serif;font-weight:500;line-heigh
 .meta b{color:var(--rust);font-weight:600}
 .dek{text-wrap:pretty}
 
+/* The rim of the well: a quotation, in the open air */
+.rim{background:var(--sand);padding:clamp(40px,6vw,92px) var(--gap) clamp(38px,5vw,76px)}
+.rim figure{margin:0;max-width:1240px}
+.rim blockquote{margin:0;padding:0;border:0;color:var(--water);font:500 clamp(2.1rem,4.9vw,4.7rem)/1.09 Jost,sans-serif;letter-spacing:-.026em;text-wrap:balance;min-height:3.27em}
+.rim figcaption{display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;margin-top:clamp(20px,2.4vw,34px);font:450 1.12rem/1.4 Jost,sans-serif;color:var(--soft)}
+.rim b{font-weight:600;color:var(--rust)}.rim i{font-style:normal}
+.rim button{font:500 1.08rem/1 Jost,sans-serif;color:var(--ink);background:none;border:0;padding:12px 0;cursor:pointer;text-decoration:underline;text-decoration-color:var(--dot);text-decoration-thickness:2px;text-underline-offset:.35em}
+.rim button:hover{text-decoration-thickness:4px}
+
 /* The well: every step is narrower than the last, between walls of clay */
 .step,.more,footer{margin-inline:calc(var(--i)*var(--fall))}
 .step{background:var(--s2)}
@@ -35,7 +44,7 @@ a:hover>.pic img{transform:scale(1.03)}
 a:hover>.txt :is(h2,h3){text-decoration:underline;text-decoration-color:var(--dot);text-decoration-thickness:3px;text-underline-offset:.13em}
 .step .txt{padding:var(--gap);align-self:center}
 .step h2{font-size:clamp(1.9rem,3vw,3rem);margin:12px 0 16px}
-.step:first-of-type h2{font-size:clamp(2.2rem,3.9vw,4rem)}
+.step:first-of-type h2{font-size:clamp(2.1rem,3.3vw,3.4rem)}
 .step .dek{font-size:1.12rem;line-height:1.5;color:var(--soft);max-width:44ch}
 
 /* The bottom of the well: a sandstone die floating on the water */

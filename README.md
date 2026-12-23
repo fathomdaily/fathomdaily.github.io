@@ -14,6 +14,10 @@ If a narrow card crops the wrong part of a cover, add `focus: left` (or `right`)
 
 Inside an article: `:::name` places a hands-on piece from `assets/play.js`, `!! number | text` a big number, and `## Timeline`, `## Facts to impress a nerd`, `## Quiz` and `## Sources` get their own look.
 
+## Quote of the day
+
+The home page shows one entry from `quotes.json` per day. Many famous quotations are misattributed, so check the source before adding one.
+
 ## Comments
 
 Highlights stay in the reader's browser. Public comments need a Firebase project (Google sign-in and Firestore):
