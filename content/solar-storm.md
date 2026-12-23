@@ -57,7 +57,7 @@ What has changed is the warning. Spacecraft watch the Sun around the clock, and 
 
 Carrington had no idea what was coming. We would know. The question is what we would do with the time.
 
-## Facts to impress a nerd
+## Facts
 
 - The flare Carrington saw was visible in ordinary white light, which is rare.
 - The storm pushed auroras deep into the tropics.

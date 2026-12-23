@@ -95,7 +95,7 @@ Ancient writers, Pliny among them, repeated a legend that Hercules had broken th
 - **2018** Micallef and colleagues propose the great cascade off Sicily.
 - **2022** The Nile canyon is measured again, and the drop is called into question.
 
-## Facts to impress a nerd
+## Facts
 
 - The salt under the Mediterranean holds at least 5 per cent as much salt as all of today's oceans.
 - The Strait of Gibraltar is, in effect, the scar left by the water breaking in.

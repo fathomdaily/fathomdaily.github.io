@@ -1,6 +1,6 @@
 // Turns content/*.md into a static site in docs/. No dependencies. Run: node build.js
 const fs=require('fs'),path=require('path'),crypto=require('crypto');
-const SITE={name:'Fathom',line:'One surprising subject a day, all the way down.'};
+const SITE={name:'Fathom',line:'One surprising subject a day, all the way down.',facts:'Say this, then walk away'};
 const root=__dirname,out=path.join(root,'docs');
 const LOGO=fs.readFileSync(path.join(root,'assets/logo/inline.svg'),'utf8');
 const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
@@ -20,7 +20,7 @@ function quiz(lines){
 }
 // the hands-on pieces defined in assets/play.js
 const PLAY=[...fs.readFileSync(path.join(root,'assets/play.js'),'utf8').matchAll(/^([a-z]+)\(el\)\{/gm)].map(m=>m[1]);
-const heads=md=>[...md.matchAll(/^## (.+)$/gm)].map((m,i)=>[m[1]==='Quiz'?'quiz':'s'+(i+1),m[1]==='Quiz'?'Did it sink in?':m[1]]).filter(h=>h[1]!=='Sources');
+const heads=md=>[...md.matchAll(/^## (.+)$/gm)].map((m,i)=>[m[1]==='Quiz'?'quiz':'s'+(i+1),m[1]==='Quiz'?'Did it sink in?':name(m[1])]).filter(h=>h[1]!=='Sources');
 function body(md){
   return md.split(/^## /m).map((sec,i)=>{
     let h='';if(i){const n=sec.indexOf('\n');h=sec.slice(0,n).trim();sec=sec.slice(n+1)}
@@ -41,9 +41,10 @@ function body(md){
     }).join('\n');
     const cls=h==='Sources'?'sources':/^Facts/.test(h)?'facts':h==='Timeline'?'timeline':'';
     if(cls==='timeline')return `<section class="timeline"><h2 id="s${i}">Timeline</h2>${html.replace(/<li>(<strong>.*?<\/strong>)(.*?)<\/li>/g,'<li>$1<span>$2</span></li>')}</section>`;
-    return h?`<section class="${cls}"><h2 id="s${i}">${inline(h)}</h2>${html}</section>`:`<div class="open">${html}</div>`;
+    return h?`<section class="${cls}"><h2 id="s${i}">${inline(name(h))}</h2>${html}</section>`:`<div class="open">${html}</div>`;
   }).join('\n');
 }
+const name=h=>h==='Facts'?SITE.facts:h;
 const arts=fs.readdirSync(path.join(root,'content')).filter(f=>f.endsWith('.md')).map(f=>{
   const m=fs.readFileSync(path.join(root,'content',f),'utf8').replace(/\r/g,'').match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
   if(!m)throw Error(f+': missing the --- header');
@@ -51,7 +52,7 @@ const arts=fs.readdirSync(path.join(root,'content')).filter(f=>f.endsWith('.md')
   for(const k of['title','dek','field','date','cover'])if(!a[k])throw Error(`${f}: missing "${k}"`);
   if(!fs.existsSync(path.join(root,'assets/covers',a.cover)))throw Error(`${f}: cover not found: ${a.cover}`);
   a.url=f.replace('.md','.html');a.mins=Math.max(1,Math.round(m[2].split(/\s+/).length/220));a.html=body(m[2]);a.heads=heads(m[2]);return a;
-}).sort((a,b)=>b.date.localeCompare(a.date));
+}).sort((a,b)=>b.date.localeCompare(a.date)||(b.order||0)-(a.order||0));
 
 // How far down the well each story sits, from 0 to 1: every step is narrower than the last, however many there are.
 const down=i=>+(.2+.8*i/Math.max(1,arts.length-1)).toFixed(4),BOTTOM=1.3;

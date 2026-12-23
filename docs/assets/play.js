@@ -74,5 +74,47 @@ storm(el){
   const say=()=>{o.textContent=`${n(v)} km every second. It would reach Earth in about ${t()}. `+(v>=2200?'This is Carrington territory: the 1859 storm took under 18 hours.':v>=1200?'Fast. Grid operators would be making phone calls.':'A fairly ordinary eruption.')};
   slider(c,'Speed',400,2600,800,50,x=>{v=x;stop();cl.setAttribute('opacity',0);au.setAttribute('opacity',0);say()});
   button(c,'Launch',()=>{stop();au.setAttribute('opacity',0);cl.setAttribute('opacity',1);stop=tween(110,712,h()*42,x=>cl.setAttribute('transform',`translate(${x} 100) scale(${.5+x/900})`),()=>{cl.setAttribute('opacity',0);au.setAttribute('opacity',1);o.textContent=`Impact after ${t()}. The flash of light had arrived long before, in about eight minutes.`})});say();
+},
+fold(el){
+  const S=small(),C=S?6:12,Rw=S?7:5,N=C*Rw,G=62,W=C*G+16,H=Rw*G+16;
+  const good='M-14 -17C16 -12 16 -5 0 -1S-16 11 14 17',bad='M-15 -17L15 -10L-15 -2L15 7L-15 16';
+  const s=svg(`0 0 ${W} ${H}`,`<rect width="${W}" height="${H}" fill="#0a3a44"/>`+Array.from({length:N},(_,i)=>`<g class="pr" tabindex="0" role="button" aria-label="Protein ${i+1}" transform="translate(${8+G*(i%C+.5)} ${8+G*(i/C|0)+G/2})" style="cursor:pointer"><rect x="-31" y="-31" width="62" height="62" fill="transparent"/><path d="${good}" fill="none" stroke="#b9e0d6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>`).join(''),'A sheet of folded proteins');
+  s.setAttribute('role','group');
+  const {c,o}=shell(el,'Bend one the wrong way','Tap any protein to misfold it. Then keep your hands off.',s),g=[...s.querySelectorAll('.pr')];let sick=new Set(),safe=false,id=0;
+  const paint=i=>{const p=g[i].lastChild,b=sick.has(i);p.setAttribute('d',b?bad:good);p.setAttribute('stroke',b?'#ff6a3d':safe?'#ffd08a':'#b9e0d6')};
+  const reset=()=>{clearTimeout(id);id=0;sick=new Set();g.forEach((_,i)=>paint(i));o.textContent=safe?`All ${N} now carry the Fore mutation. Try to bend one.`:`${N} healthy proteins, all folded the same way.`};
+  const near=i=>{const x=i%C,y=i/C|0;return[[x-1,y],[x+1,y],[x,y-1],[x,y+1]].filter(([a,b])=>a>=0&&a<C&&b>=0&&b<Rw).map(([a,b])=>b*C+a)};
+  const step=()=>{const want=Math.min(N,sick.size*2),edge=()=>[...new Set([...sick].flatMap(near))].filter(i=>!sick.has(i));
+    while(sick.size<want){const e=edge();const i=e[Math.random()*e.length|0];sick.add(i);paint(i)}
+    if(sick.size<N){o.textContent=`${sick.size} bent. Each one is teaching the next.`;id=setTimeout(step,calm?500:750)}else{id=0;o.textContent=`All ${N}. You touched only one. Nothing was added, and no gene was copied.`}};
+  const bend=i=>{if(id||sick.has(i))return;if(safe){o.textContent='It springs back. One changed link in the chain, and the shape will not take.';if(!calm)g[i].lastChild.animate([{transform:'skewX(0)'},{transform:'skewX(28deg)'},{transform:'skewX(-12deg)'},{transform:'skewX(0)'}],420);return}
+    sick.add(i);paint(i);o.textContent='One bent protein. It touches its neighbour…';id=setTimeout(step,900)};
+  g.forEach((x,i)=>{x.addEventListener('click',()=>bend(i));x.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();bend(i)}})});
+  const l=document.createElement('label');l.className='tick';const x=document.createElement('input');x.type='checkbox';x.addEventListener('change',()=>{safe=x.checked;reset()});l.append(x,'Give them the survivors’ mutation');c.append(l);
+  button(c,'Start again',reset);reset();
+},
+reactor(el){
+  const share=t=>{const a=.0072*2**(t/.704),b=.9928*2**(t/4.468);return a/(a+b)*100};
+  const s=svg('0 0 800 280','<rect width="800" height="84" fill="#17283f"/><rect y="84" width="800" height="196" fill="#7d3519"/><path d="M0 130C200 112 420 150 800 122V166C420 194 200 156 0 174Z" fill="#6a2a13"/><path d="M0 226C240 208 500 246 800 220V280H0Z" fill="#54200f"/><g class="steam" opacity="0" fill="#e9f1ee"><circle cx="400" cy="62" r="20"/><circle cx="378" cy="40" r="24"/><circle cx="420" cy="30" r="28"/></g><path class="water" d="M330 84H470L446 160H354Z" fill="#2f9fb0" opacity="0"/><ellipse class="halo" cx="400" cy="196" rx="190" ry="58" fill="#49b4ff" opacity="0"/><ellipse cx="400" cy="196" rx="130" ry="32" fill="#2a1610"/><ellipse class="core" cx="400" cy="196" rx="130" ry="32" fill="#bfeaff" opacity="0"/>','A seam of uranium ore under the ground');
+  const {c,o}=shell(el,'Switch on the ground','Turn back time until the uranium is rich enough, then let the water in.',s),q=k=>s.querySelector('.'+k),set=(k,v)=>q(k).setAttribute('opacity',v);let t=0,stop=()=>{};
+  const off=()=>{stop();stop=()=>{};for(const k of['steam','water','halo','core'])set(k,0)};
+  const say=()=>{const p=share(t);o.textContent=(t?`${t.toFixed(1)} billion years ago`:'Today')+`: ${p.toFixed(1)}% uranium-235. `+(p<3?'Too weak. Water would just make it wet.':t>2.35?'Rich enough. But the air has almost no oxygen yet, so nothing has gathered the ore.':'Rich enough. That is close to the fuel in a modern power station.')};
+  slider(c,'Billions of years ago',0,2.6,0,.1,v=>{t=v;off();say()});
+  button(c,'Let the water in',()=>{off();if(share(t)<3||t>2.35){stop=tween(0,1,900,v=>set('water',v),()=>{o.textContent=share(t)<3?'Wet rock. Nothing happens, and nothing ever will. Go further back.':'Nothing here to switch on. Without oxygen, the uranium never collected in one place. Come forward a little.'});return}
+    let k=0;const cycle=()=>{o.textContent=k?'Cool again. The water creeps back…':'Water seeps in and slows the neutrons…';stop=tween(0,1,900,v=>set('water',v),()=>{o.textContent='On. The rock is splitting atoms.';stop=tween(0,1,1100,v=>{set('core',v);set('halo',v*.45)},()=>{o.textContent='Too hot. The water boils away, and the reaction stops by itself.';stop=tween(1,0,1500,v=>{set('water',v);set('core',v);set('halo',v*.45);set('steam',Math.sin(v*Math.PI)*.85)},()=>{if(++k<3)cycle();else o.textContent='About 30 minutes on, two and a half hours off. Now repeat for a few hundred thousand years.'})})})};cycle()});
+  say();const note=document.createElement('p');note.className='play-n';note.textContent='Simplified: 3% is a round figure for what ordinary water needs.';el.append(note);
+},
+hoof(el){
+  const s=svg('0 0 800 300','<rect width="800" height="300" fill="#f0c48f"/><rect y="248" width="800" height="52" fill="#9b4024"/><rect x="60" y="40" width="240" height="120" fill="#2a1610"/><path class="sum" fill="none" stroke="#f6e6cb" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><g class="man" fill="#742811"><path d="M506 252L512 150H548L554 252H534L530 186L526 252Z"/><g class="lean"><path d="M508 156C506 118 512 96 530 94C548 96 554 118 552 156Z"/><circle cx="530" cy="72" r="19"/><path d="M500 60H560V55H547V28H513V55H500Z"/></g></g>','A man beside a blackboard, watching your hoof');
+  const {c,o}=shell(el,'You are the horse','You cannot read the sum. It is scribble to you. Tap your hoof, watch the man, and stop when it feels right.',s),top=s.querySelector('.lean'),sum=s.querySelector('.sum');let a,k,blind=false,won=0,tries=0,over=false,last=0;
+  top.style.transformBox='view-box';top.style.transformOrigin='530px 154px';if(!calm)top.style.transition='transform .22s';
+  const lean=d=>{top.style.transform=`rotate(${d}deg)`};
+  const pose=()=>lean(over||!k&&!blind?-10:blind?-13:k<a?-15-4*k/a:k===a?-2:-9);
+  const fresh=()=>{do a=3+(Math.random()*8|0);while(a===last);last=a;k=0;over=false;const r=(a,b)=>(a+Math.random()*(b-a)).toFixed(0);sum.setAttribute('d',[92,130,168,206,244].map(x=>`M${x} ${r(76,92)}Q${x+ +r(4,30)} ${r(66,90)} ${x+ +r(2,22)} ${r(96,108)}T${x+ +r(0,24)} ${r(116,130)}`).join(''));pose();b1.textContent='Tap hoof';o.textContent=(tries?`${won} right out of ${tries}. `:'')+'New question. The man leans in.'};
+  const b1=button(c,'Tap hoof',()=>{if(over)return fresh();k++;pose();o.textContent=`${k} ${k===1?'tap':'taps'}.`;if(k>=14)end()});
+  const end=()=>{if(over)return;if(!k){o.textContent='Tap at least once. You are a horse with a reputation.';return}over=true;tries++;const ok=k===a;if(ok)won++;b1.textContent='Next question';
+    o.textContent=(ok?`Correct! The answer was ${a}. `:`Wrong. You said ${k}, and it was ${a}. `)+(blind?(ok?'Pure luck. He gave you nothing.':'He did not know either, so his body had nothing to tell you.'):ok?'You did no sums. You saw his head come up.':'Watch his head, not the board.')+` ${won} right out of ${tries}.`};
+  button(c,'Stop',end);
+  const l=document.createElement('label');l.className='tick';const x=document.createElement('input');x.type='checkbox';x.addEventListener('change',()=>{blind=x.checked;won=tries=0;fresh()});l.append(x,'He doesn’t know the answer');c.append(l);fresh();
 }};
 document.querySelectorAll('[data-play]').forEach(el=>PLAY[el.dataset.play](el));

@@ -103,7 +103,7 @@ And there is the mystery written inside the dog's cancer itself. Some of its old
 - **2015** Clams are shown to catch cancer through the sea.
 - **2019** The dog cancer's age is revised to between 4,000 and 8,500 years.
 
-## Facts to impress a nerd
+## Facts
 
 - The dog cancer sometimes steals fresh mitochondria, the power units of cells, from the dog it is living on.
 - For years, this contagious tumour was a standard tool of cancer research. Nobody knew what it was.

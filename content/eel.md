@@ -48,7 +48,7 @@ The European eel is critically endangered, and the arrival of young eels on Euro
 
 There is something humbling in that. We have photographed a black hole. The animal in the ditch behind the farmhouse is still ahead of us.
 
-## Facts to impress a nerd
+## Facts
 
 - A river eel's sex organs stay undeveloped until its final migration.
 - Its larva was once classified as a separate species.

@@ -12,7 +12,9 @@ The finished site is written to `docs/`, which GitHub Pages serves. It is regene
 
 If a narrow card crops the wrong part of a cover, add `focus: left` (or `right`) to the header.
 
-Inside an article: `:::name` places a hands-on piece from `assets/play.js`, `!! number | text` a big number, and `## Timeline`, `## Facts to impress a nerd`, `## Quiz` and `## Sources` get their own look.
+Inside an article: `:::name` places a hands-on piece from `assets/play.js`, `!! number | text` a big number, and `## Timeline`, `## Facts`, `## Quiz` and `## Sources` get their own look. The name readers see above the facts is `facts` in `SITE`, at the top of `build.js`.
+
+Stories with the same date can be sorted with `order: 2` in the header; higher comes first.
 
 ## Quote of the day
 
