@@ -30,7 +30,8 @@ function body(md){
       if(b.startsWith('- '))return `<ul>${b.split(/\n(?=- )/).map(x=>`<li>${inline(x.slice(2))}</li>`).join('')}</ul>`;
       return b?`<p>${inline(b)}</p>`:'';
     }).join('\n');
-    const cls=h==='Sources'?'sources':/^Facts/.test(h)?'facts':'';
+    const cls=h==='Sources'?'sources':/^Facts/.test(h)?'facts':h==='Timeline'?'timeline':'';
+    if(cls==='timeline')return `<section class="timeline"><h2>Timeline</h2>${html.replace(/<li>(<strong>.*?<\/strong>)(.*?)<\/li>/g,'<li>$1<span>$2</span></li>')}</section>`;
     return h?`<section class="${cls}"><h2>${inline(h)}</h2>${html}</section>`:`<div class="open">${html}</div>`;
   }).join('\n');
 }

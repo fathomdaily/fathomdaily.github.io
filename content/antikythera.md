@@ -1,83 +1,137 @@
 ---
 title: The Computer That Spent 2,000 Years at the Bottom of the Sea
-dek: Sponge divers pulled up a lump of green bronze. Inside it was the sky: the Moon, the eclipses, even the Olympic Games, all turned by hand.
+dek: Sponge divers thought they had found a heap of dead bodies. Among the statues was a lump of green bronze, and inside it was the sky.
 field: Technology
 date: 2026-12-23
 cover: antikythera.jpg
 credit: Cover: an eclipse whose moon has teeth. Somebody worked out that the heavens could be a machine.
 ---
-In 1900 a boat of sponge divers from the Greek island of Symi took shelter from bad weather beside a small, rocky island called Antikythera. While they waited, they dived. On the seabed they found a Roman-era cargo ship that had been lying there since the first century BC, loaded with statues, glass and jewellery.
+In the spring of 1900 a boat of sponge divers from the island of Symi was heading for North Africa when a storm forced it to shelter at Antikythera, a scrap of rock between the Peloponnese and Crete. To pass the time, they dived.
 
-The treasure went to the museum in Athens. So did a lump of corroded bronze, about the size of a thick book, that nobody thought much about. Then, in 1902, someone noticed what was sticking out of it.
+Elias Stadiatis went down in a canvas suit and a brass helmet, breathing air pumped by hand from the boat. He came back up shaking, talking about a heap of dead, naked bodies on the seabed.
 
-It was a gear wheel.
+They were statues. Bronze and marble, the cargo of a ship that had gone down in about 60 BC. With help from the Greek navy, the divers spent most of a year bringing them up, in what is often called the first great underwater excavation. It came at a price. One diver died, and two were paralysed by the bends.
 
-That should have been impossible. Clockwork with that many finely cut gears was supposed to belong to the great cathedral clocks of medieval Europe, more than a thousand years later. Yet here it was, crusted with sea life, from the world of Cicero and Julius Caesar.
+Among the treasure were some shapeless lumps of corroded bronze and wood. Nobody paid them any attention until 1902, when a visitor to the museum in Athens, the politician Spyridon Stais, noticed that one of them had a gear wheel in it. (Many books credit his cousin Valerios, who ran the museum. The historian Alexander Jones went back to the newspapers of the day, and they name Spyridon.)
+
+A gear like that should not exist. The next machines we know of with anything like its complexity are the astronomical clocks of medieval Europe, about 1,400 years later. It has been compared to opening a pyramid and finding an atomic bomb.
+
+## Three clocks that do not agree
+
+To see what it was for, you have to feel the problem it solved.
+
+Ancient people lived by three clocks. The day came from the Sun. The month came from the Moon, about 29.53 days from new moon to new moon. The year, about 365.24 days, brought the seasons. None of them fits neatly into the others. Twelve lunar months come to about 354 days, eleven short of a year. So Greek cities slipped in a thirteenth month every few years, and had to keep careful track of when. Festivals, contracts and the Olympic Games all depended on it.
+
+The sky is untidy in other ways too. The Moon speeds up and slows down. Eclipses come only when the Moon crosses the right part of its tilted path. Planets seem to stop, and loop backwards.
+
+The Babylonians had watched all this for centuries, and had found something wonderful in it: whole-number cycles, after which things repeat. In 19 years, the Moon travels round the zodiac 254 times, almost exactly.
+
+And a ratio of whole numbers is precisely what a pair of gears is.
+
+> Turn a wheel for the year, gear it to a wheel for the Moon, and arithmetic becomes bronze.
 
 ## A box with the sky inside
 
-What survives today is 82 fragments, holding 30 bronze gears. Together they came from something like a wooden-cased mantel clock, with dials on the front and back. There was no spring and no motor. You turned it by hand, and time moved.
+The machine sat in a wooden case about the size of a shoebox, with a handle on the side. Bronze dials covered the front and back, crowded with thousands of tiny engraved letters: a user manual, written on the device itself. What is left is 82 fragments, about a third of the original, holding 30 hand-cut gears.
 
-On the front, pointers showed where the Sun and Moon stood in the zodiac on the day you had chosen. On the back, spiral dials counted out longer rhythms. One of them had 223 divisions, one for each lunar month in a cycle of about 18 years, after which eclipses repeat in a similar pattern. Small symbols in the cells warned which months might bring an eclipse, and at what hour.
+You turned the handle to choose a date. Then everything moved together.
 
-> You did not look something up in it. You turned a handle, and the future came round.
+On the front, pointers showed the Sun and Moon against the zodiac, and probably the five known planets. A little ball, half silver and half dark, turned to show the phase of the Moon.
 
-There was even a little dial for the athletic games, Olympia among them. A machine that could foresee eclipses also told you when to book your trip.
+On the back were two spirals. The upper one was a calendar of 235 lunar months, which is almost exactly 19 years. The pointer had a pin that followed the spiral groove, like the needle of a record player, so that a very long cycle could fit on a small face. Inside it sat a dial for the athletic games: Olympia, Nemea, the Isthmus, Delphi, and two smaller festivals.
+
+The lower spiral foretold eclipses. After 223 lunar months, a little over 18 years, the Sun, Moon and Earth return to nearly the same arrangement, and eclipses repeat. Marks in the cells warned of a possible eclipse of the Sun or Moon, and gave the hour.
+
+There was one snag. That cycle is about a third of a day too long, so each repeat falls some eight hours later. The makers added another small dial, just to tell you whether to add nothing, eight hours or sixteen. It is a correction built on top of a correction.
 
 ## The trick with the pin
 
-The most beautiful part is almost hidden. The Moon does not cross the sky at a steady speed. It hurries when it is nearer to us and dawdles when it is farther away. Gears are bad at that sort of thing: turn one steadily and its neighbour turns steadily too.
+The cleverest part is almost hidden. How do you make a steady handle move a Moon that is never steady?
 
-So the maker placed one gear on top of another, slightly off centre. A pin on the first sits in a slot on the second. As they turn together the pin slides along the slot, and the second wheel gently speeds up and slows down, just as the Moon does.
+The maker took two gears with the same number of teeth and set their centres about a millimetre apart. A pin on the first gear rides in a slot on the second. As they turn, the pin slides back and forth along the slot, and the second gear gently speeds up and slows down. It is the theory of the astronomer Hipparchus, translated into metal.
 
-Whoever built this had taken an idea from astronomy and made it out of metal. The Moon's uneven path had become something you could feel through your fingertips.
+Then the whole assembly was mounted on a larger wheel that goes round once in about nine years, because the place where the Moon runs fastest also drifts slowly around the sky. Gears, riding on gears, about a hundred years before the birth of Christ.
 
-## Reading a rock from the inside
+## The same object, seen five times
 
-For decades the fragments kept their secrets. The physicist and historian Derek de Solla Price had them X-rayed, and in 1974 argued that this was a calculator of the heavens. In 2005 a team went further. An eight-ton X-ray scanner was brought to the museum in Athens, because the fragments were too fragile to travel. It revealed gears stacked inside the corrosion and lettering no one had read for two thousand years: part label, part instruction manual.
+What changed over the next century was not the machine. It was the instruments used to look at it.
 
-The puzzles still have not run out. In 2024 two astronomers at the University of Glasgow borrowed statistical methods used to study gravitational waves and pointed them at a broken ring of tiny holes on the front. The full ring, they concluded, most likely had 354 or 355 holes. That fits the days in a lunar year, not the 365 that others had expected.
+First there were only eyes, and a philologist, Albert Rehm, who read a 19 among the letters and guessed that it was an astronomical calculator. Then came X-rays. Derek de Solla Price spent two decades on the fragments, and with the radiologist Charalambos Karakalos he counted hidden teeth and found the Moon's 254 to 19. Then Michael Wright, a curator from London's Science Museum, proved that parts of Price's model were wrong, and built working replicas of his own.
 
-## Who made it?
+In 2005 an eight-tonne X-ray scanner was brought into the museum, because the fragments were too fragile to travel to it. It showed words nobody had read for two thousand years. Tony Freeth and his colleagues decoded the Moon's pin and slot in 2006, and the calendar and the games in 2008. In 2021 a team at University College London used two inscribed numbers, 462 for Venus and 442 for Saturn, to propose how all five planets might have been driven.
 
-Nobody knows. Scholars do not even agree on its age, with estimates running from about 200 BC to the time of the shipwreck itself. Rhodes, home to famous astronomers, is a favourite suspect. Cicero wrote of a bronze sphere made by Archimedes that showed the motions of the Sun, Moon and planets, which is tantalising, though some historians doubt that such stories can be taken literally.
+The latest instrument was statistics. Chris Budiselic, a machinist who builds a replica on his YouTube channel, Clickspring, measured the holes beneath a broken ring on the front. Two gravitational-wave astronomers in Glasgow analysed the measurements. The full ring most likely had 354 holes, one for each day of a lunar year, and not the 365 most people had expected. The holes had been placed with an average error of about 0.03 millimetres. By hand.
 
-What the machine makes hard to believe is that it was the first of its kind. Nobody gets this good on the first try. There must have been earlier versions, simpler ones, failed ones. There was probably a workshop, with teachers and apprentices.
+## What people get wrong
 
-So where did they all go? Bronze is valuable, and it melts. A broken machine becomes a pot, a coin or a sword. This one escaped the furnace for a single reason: the ship carrying it sank.
+**That it was a computer like yours.** It computes, but it cannot be programmed. It is a calculator built for one subject.
 
-We tend to picture knowledge as a staircase, each age standing a little higher than the last. The lump in Athens suggests something less comfortable. People can climb a long way up, and then the stairs can disappear.
+**That it steered ships.** That was an early guess. It was more likely made to teach, to display or to impress.
+
+**That it came from nowhere.** Cicero describes devices like it, made by Archimedes and by Posidonius of Rhodes. What is missing is the survivors.
+
+**That it was perfectly accurate.** Hand-cut triangular teeth are not precise, and the pointers would have wandered. The genius is in the design.
+
+## What nobody knows
+
+We do not know when it was made. Its eclipse dial seems to count from the spring of 205 BC, but that may be a starting point chosen from the past. The style of the lettering suggests 150 to 100 BC, give or take. We do not know where, either. Rhodes, Corinth and Epirus all have supporters. One suggestion is that it was made on Rhodes for a customer from north-western Greece.
+
+The hardest question is why it led nowhere. Perhaps it was never the beginning of anything. Perhaps it was the high point of a craft handed down in workshops, and then one day not handed down.
+
+Bronze is valuable, and it melts. A broken machine becomes a pot, or a coin, or a sword. This one escaped for a single reason: the ship carrying it sank. We tend to think of knowledge as a staircase, each age a little higher than the last. The lump in Athens suggests that people can climb a very long way, and then the stairs can disappear.
+
+## Timeline
+
+- **205 BC** The date its eclipse dial seems to count from.
+- **About 60 BC** The ship goes down off Antikythera.
+- **1900** Sponge divers from Symi find the wreck.
+- **1902** Spyridon Stais notices a gear in one of the lumps.
+- **1905** Albert Rehm argues that it is an astronomical calculator.
+- **1974** Derek de Solla Price publishes *Gears from the Greeks*.
+- **2005** An eight-tonne X-ray scanner comes to the museum.
+- **2006 to 2008** The pin and slot, the calendar, the eclipses and the games are decoded.
+- **2021** A team in London proposes a full model of the planets.
+- **2024** Glasgow astronomers count the missing holes: probably 354.
 
 ## Facts to steal for dinner
 
-- The best-preserved ancient computer survived because it was lost.
-- It ran on a hand-turned input, with no spring or motor.
-- One dial followed the cycle of athletic games, including the Olympics.
-- Statistics from gravitational-wave research helped to count its missing holes.
+- The machine that predicted eclipses also kept the sports calendar.
+- Derek de Solla Price, who decoded so much of it, also helped to found the measurement of science by counting citations.
+- It inspired the "Dial of Destiny" in the 2023 Indiana Jones film. The time travel was added by Hollywood.
+- Somebody has built a working version out of Lego.
+- Jacques Cousteau's team dived on the wreck, and divers are still finding things there.
 
 ## Quiz
 
-? Why does one gear have a pin that slides in another gear's slot?
-- To stop the machine from being turned backwards
-+ To copy the Moon's changing speed across the sky
-- To ring a bell before an eclipse
+? Why can gears copy the cycles of the sky?
++ The cycles are close to ratios of whole numbers, and so are gears
+- Bronze expands and shrinks with the seasons
+- The planets move at a constant speed
+> 254 trips of the Moon in 19 years becomes a gear train of 254 to 19.
+
+? What does the pin and slot do?
+- Stops the machine from being turned backwards
+- Rings a bell before an eclipse
++ Makes the Moon's pointer speed up and slow down
 > The two gears turn on slightly different centres, so a steady turn becomes an uneven one.
 
-? What does the 223-part dial on the back track?
-+ Lunar months in an eclipse cycle
-- Days in a lunar year
-- Years between Olympic Games
-> After 223 lunar months, about 18 years, eclipses repeat in a similar pattern.
+? Why was there a dial for adding eight or sixteen hours?
+- To change between Greek cities
++ Each repeat of the eclipse cycle comes about eight hours later
+- To allow for longer summer days
+> The cycle is about a third of a day longer than a whole number of days.
 
-? Why have we found so few machines like it?
-- The Romans banned them
-- They were made of wood
-+ Bronze was probably melted down and reused
-> This is the likeliest explanation rather than a proven one. The wreck kept this example out of the furnace.
+? Why have so few machines like it survived?
+- They were banned by Rome
++ Bronze was melted down and used again
+- They were made only of wood
+> The shipwreck saved this one from the scrap trade.
 
 ## Sources
 
 - [Freeth et al., Decoding the ancient Greek astronomical calculator, Nature (2006)](https://ui.adsabs.harvard.edu/abs/2006Natur.444..587F/abstract)
-- [Freeth, Eclipse Prediction on the Antikythera Mechanism, PLOS ONE (2014)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4116162/)
+- [Freeth et al., A Model of the Cosmos in the Antikythera Mechanism, Scientific Reports (2021)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7955085)
+- [Jones, The Epoch Dates of the Antikythera Mechanism, ISAW Papers (2020)](https://dlib.nyu.edu/awdl/isaw/isaw-papers/17)
+- [Woan and Bayley, An improved calendar ring hole-count (2024)](https://arxiv.org/abs/2403.00040)
 - [University of Glasgow: New light on the Antikythera mechanism (2024)](https://www.gla.ac.uk/news/headline_1086643_en.html)
-- [Scientific American: An Ancient Greek Astronomical Calculation Machine Reveals New Secrets](https://scientificamerican.com/article/an-ancient-greek-astronomical-calculation-machine-reveals-new-secrets)
+- [Freeth, Eclipse Prediction on the Antikythera Mechanism, PLOS ONE (2014)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4116162/)

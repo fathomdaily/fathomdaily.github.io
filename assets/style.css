@@ -80,6 +80,10 @@ footer{padding-bottom:clamp(28px,4vw,52px)}
 blockquote{font:500 clamp(1.55rem,3.5vw,2.2rem)/1.25 Jost,sans-serif;letter-spacing:-.01em;color:var(--clay);margin:1.5em -2em;text-wrap:balance}
 figure{margin:2em -2em}figure img{height:auto}figcaption{font:450 .95rem/1.4 Jost,sans-serif;color:var(--soft);margin-top:10px}
 .prose ul{padding-left:1.1em}.prose li+li{margin-top:.5em}.prose li::marker{color:var(--clay)}
+.prose .timeline ul{list-style:none;padding:0;margin:0}
+.prose .timeline li{display:grid;grid-template-columns:9.5rem 1fr;gap:22px;padding:14px 0;margin:0;border-top:1px solid #2a161026}
+.timeline strong{font:600 1rem/1.5 Jost,sans-serif;color:var(--rust)}
+@media(max-width:600px){.prose .timeline li{grid-template-columns:1fr;gap:2px}}
 .facts{background:var(--clay);color:#fff3e0;padding:38px 36px;margin:3.4em -36px 0}.facts h2{margin-top:0}.prose .facts li::marker{color:#ffc39f}
 .quiz fieldset{border:0;padding:0;margin-bottom:36px}
 .quiz legend{font-weight:650;padding:0;margin-bottom:12px}

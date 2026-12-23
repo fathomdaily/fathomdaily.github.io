@@ -1,89 +1,148 @@
 ---
 title: The Dog That Died 6,000 Years Ago and Is Still Alive
-dek: Cancer is supposed to die with the body it grows in. In a handful of animals, it learned to leave.
+dek: A cancer is supposed to die with its host. That's the deal. In a few animals, it broke the deal.
 field: Biology
 date: 2026-12-23
 cover: contagious-cancer.jpg
 credit: Cover: one dog, echoing outward. Every ring is another body it has lived in.
 ---
-Around six thousand years ago, probably somewhere in Asia, a dog developed a tumour. There was nothing unusual about that. Dogs get cancer, as people do, and when the animal dies the cancer dies too. It is a disease with no future.
+In 2014 a team led from Cambridge published the genomes of two tumours. One came from a camp dog in Australia's Northern Territory. The other came from a cocker spaniel in Brazil. Two animals, two continents, no close relation.
 
-This dog died. Its tumour did not.
+The tumours belonged to each other. They shared an enormous set of the same mutations. And neither matched the dog it was growing on.
 
-Before the end, some of the living cells had passed to another dog during mating. They settled there and grew. Then they moved on again, and again, through thousands of years of dogs. They are still doing it today, on almost every continent.
+Work backwards from that and you arrive somewhere strange. The cells did not begin in the Australian dog, or in the Brazilian one. They came from a third dog, which lived and died thousands of years ago. One of its cells never did. That cell is still dividing. It has been passed from animal to animal, mostly during mating, in an unbroken chain, and it has crossed oceans on ships.
 
-The illness is called canine transmissible venereal tumour, or CTVT. But the name hides the strange part. These tumours do not belong to the dogs that carry them. They are a piece of that first dog, still alive.
+A cancer normally dies with its host. That's the deal. This one broke the deal, and it turns out that it is not alone.
 
-## Not a germ. A body part.
+## How a tumour becomes a creature
 
-It is worth being careful here, because there is a more ordinary way for cancer to be linked to infection. Some viruses, such as HPV, can spread between people and later raise the risk of cancer. In those cases the virus travels, and any cancer that follows is made of the patient's own cells.
+Three facts you half know already collide here.
 
-CTVT is different. The cancer cell *is* the infection. In 2006, researchers compared the DNA of tumours with the DNA of the dogs they were growing on, and the two did not match. The tumours matched each other instead, even when the dogs had never met.
+The first is that cancer is a disease of the cell. A tumour is a clone: one cell breaks the rules on dividing, and its descendants crowd out everything around them. Nothing about it strictly needs the rest of the body.
 
-> Every one of these tumours is the same dog.
+The second is that cells can outlive the body they came from. Cells taken from Henrietta Lacks in 1951 are still growing in laboratories all over the world.
 
-A later study of tumours from around the world estimated the age of the line at about 6,200 years, though the true figure could lie anywhere from roughly 4,100 to 8,500. The same genetic trail shows how it travelled. It reached the Americas only about 500 years ago, at the time when European ships were crossing the Atlantic with dogs on board.
+The third is what normally keeps us safe. Almost every cell in your body carries molecules on its surface that act like an identity card. Your immune system checks them. It is why a transplanted kidney must be matched, and it is why cancer is not catching. A stranger's tumour cell is a tiny transplant, and it is destroyed.
 
-## Why this almost never happens
+Now put the three together. A tumour already copies itself without end. If it can also get past the identity check, it stops being only a disease. It becomes a parasite, made of dog.
 
-If cancer can do this, why are we not all catching it? Because your immune system is extremely good at spotting cells that are not yours. It is the reason organ transplants are so difficult. A stranger's cancer cell landing in your body is a tiny, unwanted transplant, and it is normally destroyed.
+> It is a billion years of evolution running backwards in one cell: from part of an animal to a creature living alone.
 
-To become contagious, a cancer needs two rare gifts at once: a reliable way to get from one body to the next, and a way to avoid being recognised when it arrives.
+There is a neat way to test for it. Read the DNA of the tumour, and the DNA of the animal. In an ordinary cancer they match, apart from the mutations. In a contagious one, the tumour's DNA is a stranger's.
 
-The best-known tragedy is the Tasmanian devil. Devils bite each other's faces when they fight over food and mates. In 1996 a facial tumour was first seen in the wild, spread by those bites, and populations crashed. Then, in 2014, scientists found a second contagious cancer in the same species. It looked similar, but it had started separately, in a different animal.
+## The dog
 
-Something like it happens in the sea as well. Clams and other shellfish have a leukaemia-like cancer whose cells spread from animal to animal.
+The illness is called canine transmissible venereal tumour, or CTVT. In the 1870s a Russian vet, Mstislav Nowinsky, showed that it could be transplanted from one dog to another, a century before anybody understood what that meant. The proof that it was a single ancient clone came in 2006.
+
+From the tumour's DNA, scientists have sketched the dog it came from. It was probably of medium size, with a short, dark coat, and closest to today's malamutes and huskies.
+
+You may have read that it is 11,000 years old. That was the first estimate. In 2019 a study of 546 tumours from around the world revised it to somewhere between about 4,000 and 8,500 years. For most of that time it seems to have stayed in one part of the world, probably Asia. Then, within the last 2,000 years or so, it went everywhere. It reached the Americas about 500 years ago, with European ships, and its family tree still follows the old trade routes.
+
+It is not a killer, as a rule. Many dogs begin to fight it off after some months, and it responds very well to chemotherapy. A well-behaved parasite does not destroy its home.
+
+## The devils
+
+Tasmanian devils bite each other's faces, over mates and over food. For a cancer, it is a perfect delivery service.
+
+In 1996 a photographer in the north-east of Tasmania took pictures of devils with terrible facial tumours. The disease began in a nerve-sheath cell of one female devil. It is almost always fatal, because the animals can no longer eat. Devil numbers have fallen from a peak of about 53,000 to around 17,000, with much worse losses in some places.
+
+Then came the shock. In 2014 a second contagious cancer was found in the same species. It had started separately, in a male. Two in one small animal, within twenty years, when none had ever been recorded there before.
+
+## The clams
+
+The third case is the one almost nobody has heard of. Since the 1970s, soft-shell clams on the east coast of North America have suffered from something like leukaemia, which turns their clear blood milky. For decades people suspected a virus.
+
+In 2015 Michael Metzger and Stephen Goff showed that the clams were catching each other's cells. There was no mating and no biting. The animals filter seawater for a living, and the cancer was drifting in it.
+
+Since then, at least eight such lines have been found in clams, mussels and cockles. One has even jumped between species. The one in soft-shell clams is at least 200 years old.
+
+## Getting past the guards
+
+How do they avoid the immune system? It seems to take several tricks at once.
+
+They hide the card. The first devil cancer simply stops displaying its identity molecules. The genes are not lost, only silenced, and in the laboratory they can be switched back on. That is one of the hopes for a vaccine.
+
+They choose their hosts well. Devils live on an island and are unusually alike, so a stranger's cells look nearly like their own. The first dog also seems to have come from a small, inbred population. The early jumps may have been almost like moving between relatives.
+
+And they arrive by quiet doors, such as wounds, where they can dampen the body's defences around them.
 
 ## Could it happen to us?
 
-You cannot catch cancer by caring for someone, sharing a meal or giving them a hug. Transfers between people are extraordinarily rare, and mostly involve special situations such as an organ transplant or pregnancy.
+You cannot catch cancer by caring for someone. Humans are too varied, and our immune systems too good at spotting strangers. But "never" would be wrong. There have been accidents.
 
-There is one famous exception. A surgeon was removing a tumour from a patient when he injured his own hand. About five months later a lump appeared in his palm. Genetic tests, published in 1996, showed that it had grown from the patient's cells. It was removed, and two years later he was well. The cancer had crossed over, but it had nowhere to go next.
+In the 1990s a German surgeon cut his palm while removing a tumour from a patient. Five months later a lump three centimetres wide had grown in exactly that spot. Genetic tests showed that it was the patient's cancer. It was cut out, and two years later he was well.
 
-## An animal with no animal
+Donated organs have occasionally carried a hidden cancer. Very rarely, a mother has passed one to her unborn child.
 
-Here is the thought that is hard to put down. What *is* CTVT now?
+And in 2013 doctors in Colombia were baffled by a man with untreated HIV, whose tumours were made of cells far too small to be human. After months of work the answer came back. The cells belonged to a tapeworm. His parasite had developed cancer, and the cancer had spread through him.
 
-It began as a mammal. It has a dog's DNA, battered by thousands of years of mutations. But it has no legs, no brain and no heartbeat. It lives on other animals and spreads between them, which is what a parasite does. It has even refreshed itself along the way. At least five times, the tumour has taken in mitochondria, the tiny power units of cells, from the dogs it was living on.
+These were accidents, though, and they ended where they began. The dog's cancer is something else: a line of cells that has made travelling its way of life.
 
-So a dog became, in a sense, a single-celled parasite. Evolution is usually told as a story of simple things growing complicated. Here it ran the other way, and it worked.
+## What nobody knows
 
-There is a kinder ending for the dogs. CTVT usually responds well to chemotherapy, and some dogs fight it off on their own. The oldest known cancer in the world is also one of the more treatable ones.
+Are the devils doomed? In 2008 many experts thought so. Since then some populations have held on. Females have begun to breed at one year old, before the disease can reach them, and immune genes are changing. One model expects numbers to level off at about 12,000. Other scientists think it is too soon to relax.
 
-Somewhere tonight a vet will treat a street dog for a small tumour, and those cells will finally die. Their line is probably older than the pyramids of Giza.
+How common is this? Before 1996, the honest answer was "once, in dogs". Then came the devils, twice, and then the clams, again and again. Perhaps it needs a rare coincidence. Or perhaps we had never looked, and the sea is full of it.
+
+And there is the mystery written inside the dog's cancer itself. It carries around two million mutations, where a typical human tumour has thousands. Some of the oldest were left by a cause that has never been seen in any other cancer. Scientists call it Signature A. Something in the world of those early dogs damaged that DNA for a long time, and then it stopped. Nobody knows what it was. It is a fossil of a vanished poison, kept in a cell that is still alive.
+
+## Timeline
+
+- **About 6,000 years ago** A dog, probably in Asia, develops a tumour.
+- **About 500 years ago** It reaches the Americas by ship.
+- **1870s** Nowinsky transplants it from dog to dog.
+- **1996** The devils' facial tumours are first photographed.
+- **2006** The dog cancer is proved to be a single ancient clone.
+- **2014** Its genome is published, and a second devil cancer is found.
+- **2015** Clams are shown to catch cancer through the sea.
+- **2019** The dog cancer's age is revised to between 4,000 and 8,500 years.
 
 ## Facts to steal for dinner
 
-- CTVT is the oldest known cancer still living.
-- Its cells are genetically closer to an ancient dog than to the dog they are growing on.
-- Tasmanian devils have two contagious cancers that began separately.
-- Clams can pass on a cancer through the sea.
+- The dog cancer sometimes steals fresh mitochondria, the power units of cells, from the dog it is living on.
+- For years, this contagious tumour was a standard tool of cancer research. Nobody knew what it was.
+- A clam cancer found in one species in Spain had come from a different species living beside it.
+- Healthy devils were moved to Maria Island to save them. They thrived, and wiped out its little penguins.
 
 ## Quiz
 
-? How did scientists show that CTVT spreads as living cells?
-- They found a virus inside every tumour
-+ Tumour DNA matched other tumours, not the dog carrying it
-- Only related dogs became ill
-> If each cancer had started in its own host, its DNA would match that host.
+? How can scientists tell that a cancer is contagious?
+- It grows faster than other cancers
++ The tumour's DNA does not match the animal carrying it
+- It always contains a virus
+> In an ordinary cancer, the tumour's DNA is the animal's own, plus mutations.
 
-? Why are contagious cancers so rare?
-+ The immune system normally destroys another body's cells
-- Cancer cells cannot survive for more than a minute
-- Animals rarely touch one another
-> A contagious cancer needs both a route between bodies and a way to escape being recognised.
+? What normally stops cancer cells from spreading between animals?
++ The immune system rejects cells from another body
+- Cancer cells die in the open air within a second
+- Cancer cells cannot divide in a new body
+> They are treated like a badly matched transplant.
 
-? How does the Tasmanian devils' cancer spread?
-- Through drinking water
-- Through mosquito bites
-+ Through biting each other's faces
-> Living tumour cells are carried from one devil to another by the bite.
+? How does the cancer pass between clams?
+- By biting
+- During mating
++ Through the seawater they filter
+> No contact is needed. The living cells drift from one animal to another.
+
+? What was odd about the patient in Colombia?
+- He had caught cancer from a dog
++ His tumours were made of tapeworm cells
+- His tumour was 6,000 years old
+> The parasite itself had developed cancer, which spread through a body with weakened defences.
+
+? Why might Tasmanian devils be so vulnerable?
+- They live longer than most animals
+- They never fall ill otherwise
++ They are genetically very alike, and they bite faces
+> The bites carry the cells, and similar immune genes make strangers harder to spot.
 
 ## Sources
 
-- [University of Cambridge: The cancer "parasite" that sailed the seas (2019)](https://www.cam.ac.uk/stories/canine-cancer)
-- [Baez-Ortega et al., Somatic evolution and global expansion of an ancient transmissible cancer lineage, Science (2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7116271)
-- [UCL: Contagious canine cancer (2006)](https://www.ucl.ac.uk/news/2006/aug/contagious-canine-cancer)
-- [Transmissible Cancer Group, Cambridge: Tasmanian devil facial tumours](https://www.tcg.vet.cam.ac.uk/about/DFTD)
-- [Strakova et al., Mitochondrial genetic diversity in a canine transmissible cancer, eLife (2016)](https://elifesciences.org/articles/14552)
+- [Baez-Ortega et al., Somatic evolution and global expansion of an ancient transmissible cancer lineage, Science (2019)](https://doi.org/10.1126/science.aau9923)
+- [Murchison et al., Transmissible dog cancer genome, Science (2014)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3918581)
+- [Cambridge Transmissible Cancer Group: Tasmanian devil facial tumours](https://www.tcg.vet.cam.ac.uk/about/DFTD)
+- [University of Tasmania: Devils' decline (2021)](https://www.utas.edu.au/about/news-and-stories/articles/2021/study-quantifies-devils-decline-due-to-facial-tumour-disease)
+- [Metzger et al., Clonal cancer cells in soft-shell clams, Cell (2015)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4393529)
+- [Hart et al., Centuries of genome instability in a clam cancer, Nature Cancer (2023)](https://www.nature.com/articles/s43018-023-00643-7)
+- [Muehlenbachs et al., Malignant transformation of a tapeworm in a human host, NEJM (2015)](https://pubmed.ncbi.nlm.nih.gov/26535513/)
 - [Gärtner et al., A sarcoma accidentally transplanted from a patient to a surgeon, NEJM (1996)](https://doi.org/10.1056/NEJM199611143352004)
