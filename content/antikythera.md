@@ -4,7 +4,7 @@ dek: Sponge divers thought they had found a heap of dead bodies. Among the statu
 field: Technology
 date: 2026-12-23
 cover: antikythera.jpg
-credit: Cover: a diver goes down for sponges and finds the sky, still in its gears.
+credit: Cover: a diver goes down for sponges and finds a piece of the sky.
 ---
 The diver came up shaking. There were dead people down there, he said. A whole heap of them.
 
