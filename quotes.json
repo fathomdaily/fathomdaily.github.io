@@ -1,7 +1,9 @@
 [
-  {"q":"What you have learned is a mere handful. What you haven’t learned is the size of the world.","by":"Tamil saying","note":"traditionally credited to the poet Avvaiyar"},
-  {"q":"The universe is not only queerer than we suppose, but queerer than we can suppose.","by":"J. B. S. Haldane","note":"biologist, 1927"},
-  {"q":"I don’t know anything, but I do know that everything is interesting if you go into it deeply enough.","by":"Richard Feynman","note":"physicist, 1979"},
-  {"q":"The important thing is not to stop questioning.","by":"Albert Einstein","note":"in Life magazine, 1955"},
-  {"q":"I seem to have been only like a boy playing on the sea-shore… whilst the great ocean of truth lay all undiscovered before me.","by":"Isaac Newton","note":"as his words were later reported"}
+  {"q": "What you have learned is a mere handful. What you haven’t learned is the size of the world.", "by": "Tamil saying", "note": "traditionally credited to the poet Avvaiyar", "lang": "ta", "language": "Tamil", "orig": "கற்றது கைமண் அளவு, கல்லாதது உலகளவு"},
+  {"q": "The universe is not only queerer than we suppose, but queerer than we can suppose.", "by": "J. B. S. Haldane", "note": "biologist, 1927"},
+  {"q": "Those who searched, found it, by diving into deep water. I was afraid of drowning, and stayed sitting on the shore.", "by": "Kabir", "note": "couplet traditionally credited to the 15th-century poet", "lang": "hi", "language": "Hindi", "orig": "जिन खोजा तिन पाइया, गहरे पानी पैठ। मैं बपुरा बूडन डरा, रहा किनारे बैठ॥"},
+  {"q": "I don’t know anything, but I do know that everything is interesting if you go into it deeply enough.", "by": "Richard Feynman", "note": "physicist, 1979"},
+  {"q": "Nature loves to hide.", "by": "Heraclitus", "note": "Greek philosopher, about 500 BC", "lang": "grc", "language": "Greek", "orig": "φύσις κρύπτεσθαι φιλεῖ"},
+  {"q": "The important thing is not to stop questioning.", "by": "Albert Einstein", "note": "in Life magazine, 1955"},
+  {"q": "I seem to have been only like a boy playing on the sea-shore… whilst the great ocean of truth lay all undiscovered before me.", "by": "Isaac Newton", "note": "as his words were later reported"}
 ]

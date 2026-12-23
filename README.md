@@ -18,7 +18,7 @@ Stories with the same date can be sorted with `order: 2` in the header; higher c
 
 ## Quote of the day
 
-The home page shows one entry from `quotes.json` per day. Many famous quotations are misattributed, so check the source before adding one.
+The home page shows one entry from `quotes.json` per day. Many famous quotations are misattributed, so check the source before adding one. If the quotation is a translation, add `orig` (the original words), `language` (its name) and `lang` (its code, such as `ta`) to show the original below it.
 
 ## Comments
 

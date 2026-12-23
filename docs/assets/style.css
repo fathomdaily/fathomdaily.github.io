@@ -24,8 +24,10 @@ h1,h2,h3{font-family:Jost,"Century Gothic",sans-serif;font-weight:500;line-heigh
 /* The rim of the well: a quotation, in the open air */
 .rim{background:var(--sand);padding:clamp(28px,3.4vw,52px) var(--gap) clamp(24px,2.8vw,42px)}
 .rim figure{margin:0;max-width:1240px}
-.rim blockquote{margin:0;padding:0;border:0;color:var(--water);font:500 clamp(1.55rem,2.7vw,2.5rem)/1.2 Jost,sans-serif;letter-spacing:-.016em;text-wrap:balance;max-width:30em;min-height:2.4em}
+.rim blockquote{margin:0;padding:0;border:0;color:var(--water);font:500 clamp(1.55rem,2.7vw,2.5rem)/1.2 Jost,sans-serif;letter-spacing:-.016em;text-wrap:balance;max-width:30em}
 .rim figcaption{display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;margin-top:clamp(12px,1.3vw,18px);font:450 1.12rem/1.4 Jost,sans-serif;color:var(--soft)}
+.rim .orig{margin:clamp(10px,1.2vw,16px) 0 0;color:var(--soft);font:450 1rem/1.4 Jost,sans-serif}.rim .orig[hidden]{display:none}
+.rim .orig em{display:block;font:500 1.25rem/1.6 Jost,"Noto Sans Tamil","Noto Sans Devanagari","Tamil Sangam MN","Kohinoor Devanagari","Nirmala UI",sans-serif;font-style:normal;color:var(--water)}
 .rim b{font-weight:600;color:var(--rust)}.rim i{font-style:normal}
 .rim button{font:500 1.08rem/1 Jost,sans-serif;color:var(--ink);background:none;border:0;padding:12px 0;cursor:pointer;text-decoration:underline;text-decoration-color:var(--dot);text-decoration-thickness:2px;text-underline-offset:.35em}
 .rim button:hover{text-decoration-thickness:4px}
@@ -170,7 +172,7 @@ figure{margin:2em -2em}figure img{height:auto}figcaption{font:450 .95rem/1.4 Jos
 }
 /* Phones: shorter steps, stacked numbers, bigger things to tap */
 @media(max-width:600px){
-  .rim{padding:22px 20px 18px}.rim blockquote{min-height:0}.rim figcaption{font-size:1.02rem;margin-top:10px;gap:0 20px}
+  .rim .orig em{font-size:1.12rem}.rim{padding:22px 20px 18px}.rim figcaption{font-size:1.02rem;margin-top:10px;gap:0 20px}
   .meta{font-size:.95rem;gap:2px 11px}
   .step .txt{padding:18px 20px 28px}.step h2{font-size:1.75rem;margin:8px 0 10px}.step:first-of-type h2{font-size:2rem}.step .dek{font-size:1.06rem;line-height:1.45}
   .line{text-wrap:balance;padding-inline:20px}
