@@ -1,6 +1,6 @@
 ---
 title: The Infection That Was Never Alive
-dek: In the mountains of New Guinea, a fatal shaking passed from one funeral to the next. What carried it broke the first rule of biology.
+dek: In the mountains of New Guinea, a fatal shaking passed from one funeral to the next. What carried it broke one of biology's oldest rules.
 field: Medicine
 date: 2026-12-23
 order: 1

@@ -56,12 +56,20 @@ What has changed is the warning. Spacecraft watch the Sun around the clock, and 
 
 Carrington had no idea what was coming. We would know. The question is what we would do with the time.
 
+## Timeline
+
+- **1 September 1859** Carrington and Hodgson see the flare.
+- **2 September 1859** The storm arrives. Boston and Portland talk without batteries.
+- **March 1989** A weaker storm blacks out Quebec.
+- **July 2012** A giant eruption crosses Earth's orbit, and misses.
+- **May 2024** The strongest storm in about twenty years. Auroras are seen far from the poles, and farmers have to stop planting.
+
 ## Facts
 
-- The flare Carrington saw was visible in ordinary white light, which is rare.
-- The storm pushed auroras deep into the tropics.
-- A geomagnetic storm poses no direct danger to people standing on the ground.
-- Long conductors are the most vulnerable, so your phone would survive better than the grid that charges it.
+- Gold miners in the Rocky Mountains are said to have got up in the middle of the night and started breakfast. They thought the aurora was the morning.
+- In the north-eastern United States people could read a newspaper by the light of the sky.
+- In May 2024 a solar storm confused the satellite navigation in American tractors. Some went round in circles.
+- A storm like this poses no direct danger to people standing on the ground. It only wants your electricity.
 
 ## Quiz
 
@@ -88,3 +96,5 @@ Carrington had no idea what was coming. We would know. The question is what we w
 - [NOAA Research on the 1859 storm](https://research.noaa.gov/?p=22740)
 - [G. B. Prescott's 1860 account of the telegraph lines](https://www.earlyradiohistory.us/1860auro.htm)
 - [History.com: The 1859 Carrington Event](https://www.history.com/articles/a-perfect-solar-superstorm-the-1859-carrington-event)
+- [Wikipedia, Carrington Event](https://en.wikipedia.org/wiki/Carrington_Event)
+- [Live Science on the tractors of May 2024](https://www.livescience.com/space/the-sun/like-they-were-demon-possessed-geomagnetic-super-storms-are-causing-tractors-to-dance-from-side-to-side-across-us-farms-and-the-sun-is-to-blame)

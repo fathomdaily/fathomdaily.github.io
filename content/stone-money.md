@@ -50,11 +50,19 @@ The tale is so neat that it deserves some suspicion. Furness heard it second-han
 
 That arguably makes the lesson stronger. Before money is a thing, it is a relationship. A community keeps a shared memory of who gave what to whom, and settles on something to hang that memory from: shells, gold, paper, or a wheel of stone in the dark, still being spent.
 
+## Timeline
+
+- **1899** Spain sells Yap and the rest of the Caroline Islands to Germany.
+- **1910** William Henry Furness publishes *The Island of Stone Money*.
+- **Early 1930s** France's gold is relabelled in a New York vault.
+- **1971** The United States stops exchanging other countries' dollars for gold.
+- **1991** Milton Friedman retells the story of the sunken stone.
+
 ## Facts
 
-- The limestone for Yap's money came from another island group entirely.
-- Large stones changed owners without changing places.
-- A stone's history affected its value, not just its size.
+- The biggest stones are about 3.6 metres across and weigh around four tonnes. Good luck getting change.
+- A stone could be worth more if people had died bringing it home, or if nobody had.
+- The islanders use US dollars for everyday shopping. The stones are kept for things that matter.
 - Bitcoin writers love Yap, because a public ledger everyone agrees on sounds familiar.
 
 ## Quiz
@@ -82,3 +90,5 @@ That arguably makes the lesson stronger. Before money is a thing, it is a relati
 - [W. H. Furness, The Island of Stone Money (1910)](https://gutenberg.org/files/72830/72830-h/72830-h.htm)
 - [NPR Planet Money: Stone money under the sea](https://www.npr.org/sections/money/2011/02/15/132240272/stone-money-under-the-sea)
 - Milton Friedman, "The Island of Stone Money", Hoover Institution, 1991
+- [Gillilland, The Stone Money of Yap, Smithsonian (1975)](https://www.govinfo.gov/content/pkg/GOVPUB-SI-PURL-gpo20857/pdf/GOVPUB-SI-PURL-gpo20857.pdf)
+- [Wikipedia, Rai stones](https://en.wikipedia.org/wiki/Rai_stones)

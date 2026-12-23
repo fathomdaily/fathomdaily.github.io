@@ -187,3 +187,10 @@ figure{margin:2em -2em}figure img{height:auto}figcaption{font:450 .95rem/1.4 Jos
   .rm,.see{min-height:44px}.card.on{bottom:var(--keys,0px)}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* the page that does not exist */
+body.lost main{background:var(--sand)}
+main .lost{max-width:34em;padding:clamp(60px,12vw,150px) var(--gap)}
+main .lost h1{font:500 clamp(2.4rem,6vw,4.6rem)/1.05 Jost,sans-serif;color:var(--water);margin:0 0 .35em}
+main .lost p{font-size:1.25rem;line-height:1.5;margin:0 0 1.4em}
+main .lost a{font:500 1.2rem Jost,sans-serif;color:var(--ink);text-decoration-color:var(--dot);text-decoration-thickness:2px;text-underline-offset:.35em}

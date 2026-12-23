@@ -81,7 +81,7 @@ First, it left its waste lying in the ground, with no steel, no concrete and no 
 
 Second, it can test the universe. In 1976 a Soviet physicist, Alexander Shlyakhter, saw that one of the reactions at Oklo depended very delicately on the strength of electromagnetism. If that force had been even slightly different two billion years ago, the leftovers in the rock would be different too. They are not. As far as Oklo can tell, the laws of physics were the same then as they are now. Physicists still argue about how strict the test is. But it is a remarkable thing to learn from a hole in the ground.
 
-And all of it hung on a difference of 0.003. Somebody saw a number that was very slightly wrong, and did not shrug.
+And all of it hung on 0.003 of a percentage point. Somebody saw a number that was very slightly wrong, and did not shrug.
 
 ## What people get wrong
 

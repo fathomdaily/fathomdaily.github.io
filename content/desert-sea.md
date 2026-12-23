@@ -54,7 +54,7 @@ The crisis had begun 5.96 million years ago, at almost the same moment right acr
 
 In 2009 Daniel García-Castellanos and his colleagues studied a channel some 200 kilometres long, cut through the rock on either side of the strait, and modelled how it might have formed. It may have started as a trickle, spilling over the sill for up to several thousand years. But running water wears away rock. A deeper channel carries more water, and more water cuts a deeper channel.
 
-Then it ran away with itself. In their model, about 90 per cent of the water arrived within a few months to two years. At its peak the flow was around 100 million cubic metres a second, roughly a thousand Amazons, moving at more than 140 kilometres an hour. The Mediterranean may have risen by more than ten metres a day.
+Then it ran away with itself. In their model, about 90 per cent of the water arrived within a few months to two years. At its peak the flow was around 100 million cubic metres a second, hundreds of Amazons at once, moving at more than 140 kilometres an hour. The Mediterranean may have risen by more than ten metres a day.
 
 The water then had to reach the eastern half of the sea. Research led by Aaron Micallef suggests that it poured over a great submarine cliff off Sicily, in a cascade far taller than Niagara, and left a colossal heap of jumbled sediment at the bottom. As the basin filled, the rest of the world's oceans fell by about ten metres. A flood in one sea had moved every shoreline on the planet.
 
@@ -98,9 +98,8 @@ Ancient writers, Pliny among them, repeated a legend that Hercules had broken th
 ## Facts
 
 - The salt under the Mediterranean holds at least 5 per cent as much salt as all of today's oceans.
+- Rabbits seem to have walked to Minorca while the sea was away. Then the water came back, and their descendants grew into 12-kilogram giants that probably could not hop.
 - The Strait of Gibraltar is, in effect, the scar left by the water breaking in.
-- At its peak the flood may have carried a thousand Amazons.
-- The Nile has a buried canyon you could never guess was there.
 - Refilling one sea lowered all the others by about ten metres.
 
 ## Quiz
@@ -139,3 +138,4 @@ Ancient writers, Pliny among them, repeated a legend that Hercules had broken th
 - [CNRS, How 70% of the Mediterranean Sea was lost (2024)](https://www.cnrs.fr/en/press/how-70-mediterranean-sea-was-lost-55-million-years-ago)
 - [National Geographic on the megaflood](https://www.nationalgeographic.com/history/article/zanclean-mega-flood-mediterranean-animated-video)
 - [Wikipedia, Messinian salinity crisis](https://en.wikipedia.org/wiki/Messinian_salinity_crisis) and [Zanclean flood](https://en.wikipedia.org/wiki/Zanclean_flood)
+- [NBC News on the giant rabbit of Minorca](https://www.nbcnews.com/news/amp/wbna42199729)

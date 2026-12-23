@@ -48,13 +48,22 @@ The European eel is critically endangered, and the arrival of young eels on Euro
 
 There is something humbling in that. We have photographed a black hole. The animal in the ditch behind the farmhouse is still ahead of us.
 
+## Timeline
+
+- **4th century BC** Aristotle finds no eggs in eels, and blames the mud.
+- **1876** Sigmund Freud dissects about 400 eels in Trieste.
+- **1890s** Italian researchers watch a glass leaf turn into an eel.
+- **1920s** Johannes Schmidt points to the Sargasso Sea.
+- **About 1980** Arrivals of young eels in Europe begin to collapse.
+- **2018 and 2019** Tagged eels are released from the Azores.
+- **2022** Six of them are reported to have reached the Sargasso.
+
 ## Facts
 
-- A river eel's sex organs stay undeveloped until its final migration.
-- Its larva was once classified as a separate species.
-- On its last journey an eel stops eating and lives on stored fat.
-- Its eyes grow larger before it leaves for the open sea.
-- All European eels are thought to belong to one breeding population.
+- An eel dropped into a Swedish well in 1859 is said to have lived there until 2014. Nobody can prove its age, but it had plenty of time to think.
+- Raw eel blood is poisonous to people. Cooking destroys the toxin, which is one good reason you have never seen eel sushi served raw.
+- That same poison, tested on dogs, helped Charles Richet to discover anaphylaxis, the extreme allergic reaction. He won a Nobel Prize for it.
+- On its last journey an eel stops eating and lives on stored fat, while its eyes grow larger for the deep.
 
 ## Quiz
 
@@ -81,3 +90,6 @@ There is something humbling in that. We have photographed a black hole. The anim
 - [Wright et al., Scientific Reports, 2022](https://www.nature.com/articles/s41598-022-19248-8)
 - [Freud Museum London: Dissecting eels](https://www.freud.org.uk/?p=1575)
 - [UT Austin: Sigmund and His Eels](https://biodiversity.utexas.edu/news/features/sigmund-and-his-eels)
+- [Ichthyohemotoxic Fishes, on the poison in eel blood](https://rd.springer.com/chapter/10.1007/978-3-319-57926-9_6)
+- [Charles Richet, Nobel lecture (1913)](https://www.nobelprize.org/prizes/medicine/1913/richet/lecture/)
+- [The Brantevik eel](https://britishseafishing.co.uk/the-brantevik-eel/)

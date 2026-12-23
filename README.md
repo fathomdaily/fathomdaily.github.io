@@ -6,7 +6,8 @@ One surprising subject a day, all the way down. A small static magazine with no 
 
 1. Copy a file in `content/` and write the new article in the same format.
 2. Put its cover image in `assets/covers/` (8:5, such as 2400 × 1500).
-3. Run `node build.js` and commit the result.
+3. Run `python3 tools/sizes.py` to make the smaller copies used on pages and in link previews.
+4. Run `node build.js` and commit the result.
 
 The finished site is written to `docs/`, which GitHub Pages serves. It is regenerated on every build, so never edit it by hand.
 

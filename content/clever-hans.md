@@ -108,7 +108,7 @@ So the next time something seems brilliant, a horse, a dog, a machine, or a man 
 - In October 1904 the New York Times reported that an expert commission had decided the horse could actually reason.
 - The key test needed only 91 questions. A good design beat a big sample.
 - Knowing about the bias did not cure it. Pfungst kept giving Hans the answers against his will.
-- The scientist behind the detection dog study had once been a detection dog handler herself.
+- The scientist behind the detection dog study had once worked as a detection dog handler.
 
 ## Quiz
 

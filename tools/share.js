@@ -1,0 +1,7 @@
+// Renders assets/share.jpg (the home page link preview) and assets/touch.png (the phone home screen icon). Needs Playwright.
+const{chromium}=require('playwright'),fs=require('fs'),path=require('path');const A=path.join(__dirname,'../assets/');
+(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1200,height:630}});
+const font=fs.readFileSync(A+'fonts/jost.woff2').toString('base64');
+await p.setContent(`<style>@font-face{font-family:Jost;src:url(data:font/woff2;base64,${font});font-weight:100 900}body{margin:0;background:#f7e6cb;color:#06343c;height:630px;position:relative;overflow:hidden;font:500 44px/1.25 Jost}svg{width:640px;position:absolute;left:90px;top:110px}p{position:absolute;left:94px;top:300px;margin:0}i{position:absolute;bottom:0}</style>${fs.readFileSync(A+'logo/inline.svg','utf8')}<p>One surprising subject a day,<br>all the way down.</p>${[['#e8c088',0,130],['#c8773f',150,90],['#9c4125',300,50]].map(([c,x,h])=>`<i style="background:${c};left:${x}px;right:${x}px;height:${h}px"></i>`).join('')}<i style="background:#06343c;left:450px;right:450px;height:22px"></i>`);
+await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:A+'share.jpg',type:'jpeg',quality:88});
+await p.setViewportSize({width:180,height:180});await p.setContent(`<style>body{margin:0;background:#06343c}svg{display:block;width:180px}</style>${fs.readFileSync(A+'logo/app-icon.svg','utf8')}`);await p.screenshot({path:A+'touch.png'});await b.close()})()
