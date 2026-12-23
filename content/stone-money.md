@@ -4,7 +4,7 @@ dek: Their fortune lay at the bottom of the Pacific. Everyone agreed it was thei
 field: Economics
 date: 2026-12-22
 cover: stone.jpg
-credit: Cover: above the water there is only an outline everyone agrees on. The fortune is underneath.
+credit: Cover: one small boat, and beneath it a fortune nobody has ever seen.
 ---
 You will spend much of your life working for something you cannot eat, wear or live in. It is worth something for one reason: everybody else thinks so too.
 

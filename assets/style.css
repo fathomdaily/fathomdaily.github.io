@@ -2,7 +2,7 @@
 @font-face{font-family:Source;src:url(fonts/source-serif.woff2);font-weight:200 900;font-display:swap}
 @font-face{font-family:Source;src:url(fonts/source-serif-italic.woff2);font-weight:200 900;font-style:italic;font-display:swap}
 :root{--clay:#9c4125;--ink:#2a1610;--soft:#5b3a2a;--rust:#742811;--sand:#f7e6cb;--water:#06343c;--dot:#ff6a3d;
-  --s0:#f0d3a6;--s1:#e8c18b;--s2:#dfad72;--gap:clamp(22px,4vw,60px);--fall:min(20vw,420px);color-scheme:light}
+  --s0:#f0d3a6;--s1:#e8c18b;--s2:#dfad72;--gap:clamp(22px,4vw,60px);--fall:min(15vw,340px);color-scheme:light}
 *{box-sizing:border-box;margin:0}
 html{-webkit-text-size-adjust:100%}
 body{background:var(--clay);color:var(--ink);font:400 1.2rem/1.65 Source,Georgia,serif}
@@ -32,20 +32,21 @@ h1,h2,h3{font-family:Jost,"Century Gothic",sans-serif;font-weight:500;line-heigh
 
 /* The well: every step is narrower than the last, between walls of clay */
 .step,.more,footer{margin-inline:calc(var(--i)*var(--fall))}
-.step{background:var(--s2)}
+.step{background:var(--s2);container-type:inline-size}
 .step:nth-of-type(1){background:var(--s0)}.step:nth-of-type(2){background:var(--s1)}
-.step a{display:grid;grid-template-columns:1.2fr 1fr;text-decoration:none}
-.step:nth-of-type(even) a{grid-template-columns:1fr 1.2fr}
+.step a{display:grid;grid-template-columns:1.32fr 1fr;text-decoration:none}
+.step:nth-of-type(even) a{grid-template-columns:1fr 1.32fr}
 .step:nth-of-type(even) .pic{order:1}
 .pic{aspect-ratio:8/5;overflow:hidden}
-.step .pic{height:100%;width:100%}
+.step .pic{align-self:center}
 .pic img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
 a:hover>.pic img{transform:scale(1.03)}
 a:hover>.txt :is(h2,h3){text-decoration:underline;text-decoration-color:var(--dot);text-decoration-thickness:3px;text-underline-offset:.13em}
-.step .txt{padding:var(--gap);align-self:center}
-.step h2{font-size:clamp(1.9rem,3vw,3rem);margin:12px 0 16px}
-.step:first-of-type h2{font-size:clamp(2.1rem,3.3vw,3.4rem)}
-.step .dek{font-size:1.12rem;line-height:1.5;color:var(--soft);max-width:44ch}
+/* Type shrinks with the step, so a card is never taller than its cover and the whole cover shows */
+.step .txt{padding:0 4.4cqi;align-self:center}
+.step h2{font-size:clamp(1.35rem,3.05cqi,3rem);margin:.32em 0 .42em}
+.step .dek{font-size:clamp(1rem,1.42cqi,1.16rem);line-height:1.42;color:var(--soft);max-width:44ch}
+.step .meta{gap:2px 12px;font-size:.96rem}
 
 /* The bottom of the well: a sandstone die floating on the water */
 footer{padding-bottom:clamp(28px,4vw,52px)}
@@ -161,10 +162,10 @@ figure{margin:2em -2em}figure img{height:auto}figcaption{font:450 .95rem/1.4 Jos
 .pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:40px var(--gap)}
 .pair a{display:block;text-decoration:none}.pair .txt{padding-top:16px}
 .pair h3{font-size:clamp(1.5rem,2.3vw,2rem);margin:8px 0}.pair .dek{font-size:1.08rem;line-height:1.5;color:var(--soft)}
-@media(max-width:820px){
+@media(max-width:1000px){
   body{font-size:1.12rem}:root{--fall:11vw}
   .step a,.step:nth-of-type(even) a{grid-template-columns:1fr}.step:nth-of-type(even) .pic{order:0}
-  .step .pic{height:auto}.step .txt{padding:22px 20px 36px}
+  .step .txt{padding:22px 20px 36px}
   figure{margin-inline:0}.head{grid-template-columns:1fr;padding:26px 24px 30px;gap:22px}.art{box-shadow:none!important}.sleeve figcaption{margin-top:12px}.logo svg{height:32px}.now{display:none}.top{gap:14px;padding:6px 20px}.count{margin-left:auto}.read .nav span{display:none}.play{margin-inline:-24px;padding:24px}.facts{margin-inline:-24px;padding:30px 24px}
 }
 /* Phones: shorter steps, stacked numbers, bigger things to tap */

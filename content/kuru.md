@@ -5,7 +5,7 @@ field: Medicine
 date: 2026-12-23
 order: 1
 cover: kuru.jpg
-credit: Cover: one thread folds the wrong way, and its neighbours copy it.
+credit: Cover: a mind made of threads. One folds the wrong way, and its neighbours copy it.
 ---
 You can kill a bacterium. You can destroy a virus. How do you fight a shape?
 

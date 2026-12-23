@@ -5,7 +5,7 @@ field: Physics
 date: 2026-12-23
 order: 2
 cover: oklo.jpg
-credit: Cover: the steam takes the shape of a cooling tower, two billion years before anyone could build one.
+credit: Cover: a fire in the rock, and steam in the shape of a cooling tower, two billion years early.
 ---
 In the summer of 1972, a French laboratory noticed that some uranium was missing. Not much. But uranium is not a thing you want to misplace.
 

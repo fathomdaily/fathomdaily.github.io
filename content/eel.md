@@ -4,7 +4,7 @@ dek: Aristotle blamed mud. A young Sigmund Freud cut open hundreds of them looki
 field: Biology
 date: 2026-12-23
 cover: eel.jpg
-credit: Cover: the moon's reflection comes loose and swims away. We only ever see the surface of this story.
+credit: Cover: an eel winding down to the one place where nobody has managed to follow it.
 ---
 Before Sigmund Freud went looking for the secrets of the human mind, he went looking for the testicles of an eel. He had more luck with the mind.
 

@@ -4,7 +4,6 @@ dek: In 1859 the Sun threw a punch at Earth. Telegraph lines ran with no batteri
 field: Space
 date: 2026-12-21
 cover: sun.jpg
-focus: left
 credit: Cover: one wire from the Sun to Earth. The lights along it spell HELLO in Morse code.
 ---
 On 2 September 1859, two men in America had a conversation powered by the Sun.
