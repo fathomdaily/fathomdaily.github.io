@@ -1,0 +1,32 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{db}/documents {
+    // Anyone can read. Only people signed in with Google can write, and only as themselves.
+    match /comments/{id} {
+      function me() { return request.auth != null && request.auth.token.firebase.sign_in_provider == 'google.com'; }
+      function c() { return request.resource.data; }
+      allow read: if true;
+      allow create: if me()
+        && c().keys().hasOnly(['story', 'thread', 'q', 'pre', 'text', 'uid', 'name', 'at'])
+        && c().uid == request.auth.uid
+        && c().name == request.auth.token.get('name', 'Reader')
+        && c().at == request.time
+        && c().story is string && c().story.matches('[a-z0-9-]{1,80}')
+        && c().text is string && c().text.size() > 0 && c().text.size() <= 1500
+        && c().q is string && c().q.size() <= 600
+        && c().pre is string && c().pre.size() <= 32
+        && c().thread is string
+        && (c().thread == ''
+            ? c().q.size() > 1
+            : c().thread.matches('[A-Za-z0-9]{20}')
+              && get(/databases/$(db)/documents/comments/$(c().thread)).data.thread == ''
+              && get(/databases/$(db)/documents/comments/$(c().thread)).data.story == c().story);
+      allow delete: if me() && (resource.data.uid == request.auth.uid
+        || exists(/databases/$(db)/documents/admins/$(request.auth.uid)));
+    }
+    // Site owners. Added by hand in the Firebase console, never from the site.
+    match /admins/{uid} {
+      allow get: if request.auth != null && request.auth.uid == uid;
+    }
+  }
+}

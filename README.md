@@ -10,6 +10,20 @@ One surprising subject a day, all the way down. A small static magazine with no 
 
 The finished site is written to `docs/`, which GitHub Pages serves. It is regenerated on every build, so never edit it by hand.
 
+Inside an article: `:::name` places a hands-on piece from `assets/play.js`, `!! number | text` a big number, and `## Timeline`, `## Facts to steal for dinner`, `## Quiz` and `## Sources` get their own look.
+
+## Comments
+
+Highlights stay in the reader's browser. Public comments need a Firebase project (Google sign-in and Firestore):
+
+1. Publish `firestore.rules` in the Firestore Rules tab.
+2. Put the public web settings in `comments.json`: `{"apiKey":"…","authDomain":"…","projectId":"…"}`. These are not secrets; the rules are what protect the data. Never commit a service account key.
+3. Run `node build.js`. Without `comments.json`, notes are private and nothing contacts Firebase.
+
+To let someone delete any comment, add a document to the `admins` collection in the console, with their user ID as the document ID.
+
+`assets/auth.js` is built from `tools/auth.src.js`: `npx esbuild tools/auth.src.js --bundle --minify --format=iife --define:__TEST__=false --outfile=assets/auth.js` (needs the `firebase` package).
+
 ## Artwork
 
 - `tools/covers.js` renders the covers (needs Playwright and Chromium).
