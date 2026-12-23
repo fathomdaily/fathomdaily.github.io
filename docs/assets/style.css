@@ -165,6 +165,22 @@ figure{margin:2em -2em}figure img{height:auto}figcaption{font:450 .95rem/1.4 Jos
   body{font-size:1.12rem}:root{--fall:11vw}
   .step a,.step:nth-of-type(even) a{grid-template-columns:1fr}.step:nth-of-type(even) .pic{order:0}
   .step .pic{height:auto}.step .txt{padding:22px 20px 36px}
-  figure{margin-inline:0}.head{grid-template-columns:1fr;padding:22px 24px 30px;gap:24px}.sleeve{order:-1}.art{box-shadow:none!important}.sleeve figcaption{margin-top:12px}.logo svg{height:32px}.now{display:none}.top{gap:14px;padding:10px 20px}.count{margin-left:auto}.read .nav span{display:none}.play{margin-inline:-24px;padding:24px}.facts{margin-inline:-24px;padding:30px 24px}
+  figure{margin-inline:0}.head{grid-template-columns:1fr;padding:26px 24px 30px;gap:22px}.art{box-shadow:none!important}.sleeve figcaption{margin-top:12px}.logo svg{height:32px}.now{display:none}.top{gap:14px;padding:6px 20px}.count{margin-left:auto}.read .nav span{display:none}.play{margin-inline:-24px;padding:24px}.facts{margin-inline:-24px;padding:30px 24px}
+}
+/* Phones: shorter steps, stacked numbers, bigger things to tap */
+@media(max-width:600px){
+  .rim{padding:22px 20px 18px}.rim blockquote{min-height:0}.rim figcaption{font-size:1.02rem;margin-top:10px;gap:0 20px}
+  .meta{font-size:.95rem;gap:2px 11px}
+  .step .txt{padding:18px 20px 28px}.step h2{font-size:1.75rem;margin:8px 0 10px}.step:first-of-type h2{font-size:2rem}.step .dek{font-size:1.06rem;line-height:1.45}
+  .line{text-wrap:balance;padding-inline:20px}
+  .essay{padding-bottom:52px}.head h1{font-size:2.2rem;margin:10px 0 14px}
+  .prose h2{font-size:1.8rem;margin-top:1.6em}
+  .prose .big{grid-template-columns:1fr;gap:8px;padding:20px 0}.big b{font-size:3rem}
+  .play-c input[type=range]{height:44px;margin:0}.play-c button{min-height:46px;flex:1 1 auto}.tick{min-height:44px}
+  .prose .play .play-o{min-height:5.6em}
+  .quiz fieldset{margin-bottom:30px}.why:empty{min-height:0;margin:0}
+  .myth p{padding-right:0}.facts{margin-top:2.6em}
+  .sources a{padding:5px 0}.prose .sources li+li{margin-top:.8em}.prose .facts h2{margin-top:0}
+  .rm,.see{min-height:44px}.card.on{bottom:var(--keys,0px)}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

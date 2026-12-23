@@ -6,7 +6,7 @@ const LOGO=fs.readFileSync(path.join(root,'assets/logo/inline.svg'),'utf8');
 const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const curl=s=>s.replace(/(^|[\s(\[*])"/g,'$1“').replace(/"/g,'”').replace(/(^|[\s(\[])'/g,'$1‘').replace(/'/g,'’');
 const inline=s=>curl(s).split(/(\[[^\]]+\]\([^)\s]+\))/).map(p=>{const m=p.match(/^\[([^\]]+)\]\(([^)\s]+)\)$/);const t=x=>esc(x).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\*(.+?)\*/g,'<em>$1</em>');return m&&/^https?:/.test(m[2])?`<a href="${esc(m[2])}">${t(m[1])}</a>`:t(p)}).join('');
-const date=d=>new Date(d+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
+const date=d=>new Date(d+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
 
 function quiz(lines){
   const qs=[];let q;

@@ -1,4 +1,5 @@
 // The hands-on piece inside each story. In a content file, a line such as  :::strait  places one.
+const small=()=>matchMedia('(max-width:600px)').matches;
 const NS='http://www.w3.org/2000/svg';
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const svg=(vb,html,label)=>{const s=document.createElementNS(NS,'svg');s.setAttribute('viewBox',vb);s.setAttribute('role','img');s.setAttribute('aria-label',label);s.innerHTML=html;return s};
@@ -10,8 +11,9 @@ const n=x=>Math.round(x).toLocaleString('en-GB');
 
 const PLAY={
 strait(el){
+  const S=small();
   const floor='M0 330V104C70 112 130 104 168 96H206C240 150 262 262 330 268H455C480 262 488 176 512 170C536 176 544 292 580 300H700C742 292 752 150 800 62V330Z';
-  const s=svg('0 0 800 330',`<rect width="800" height="330" fill="#f6b27a"/><circle cx="640" cy="44" r="24" fill="#fff0d2"/><rect class="lake" x="188" width="612" height="330" fill="#1c7f86"/><path fill="#fff6ea" d="M318 268H458V260H318ZM566 300H712V291H566Z" class="salt"/><path d="${floor}" fill="#742811"/><path d="M0 72H189V96H168C130 104 70 112 0 104Z" fill="#1c7f86"/><rect class="gate" x="168" y="50" width="38" height="50" fill="#742811"/><path class="fall" d="M172 82H204C232 104 246 200 268 256" stroke="#bfe9e6" stroke-width="9" fill="none" opacity="0"/><g font-family="Jost,sans-serif" font-size="17" font-weight="500" fill="#2a1610"><text x="14" y="50">Atlantic</text><text x="150" y="38">Gibraltar</text><text x="470" y="38">Mediterranean</text></g>`,'Cross-section of the Mediterranean basin beside the Atlantic');
+  const s=svg('0 0 800 330',`<rect width="800" height="330" fill="#f6b27a"/><circle cx="640" cy="44" r="24" fill="#fff0d2"/><rect class="lake" x="188" width="612" height="330" fill="#1c7f86"/><path fill="#fff6ea" d="M318 268H458V260H318ZM566 300H712V291H566Z" class="salt"/><path d="${floor}" fill="#742811"/><path d="M0 72H189V96H168C130 104 70 112 0 104Z" fill="#1c7f86"/><rect class="gate" x="168" y="50" width="38" height="50" fill="#742811"/><path class="fall" d="M172 82H204C232 104 246 200 268 256" stroke="#bfe9e6" stroke-width="9" fill="none" opacity="0"/><g font-family="Jost,sans-serif" font-size="${S?32:17}" font-weight="500" fill="#2a1610"><text x="${S?10:14}" y="50">Atlantic</text><text x="150" y="38">Gibraltar</text><text x="${S?370:470}" y="38">Mediterranean</text></g>`,'Cross-section of the Mediterranean basin beside the Atlantic');
   const {c,o}=shell(el,'Close the door yourself','Drag through the years after the Atlantic is cut off.',s);
   const lake=s.querySelector('.lake'),salt=s.querySelector('.salt'),gate=s.querySelector('.gate'),fall=s.querySelector('.fall');let y=0,stop=()=>{};
   const draw=v=>{y=v;const d=v*.65;lake.setAttribute('y',72+d*.105);salt.setAttribute('opacity',Math.min(1,Math.max(0,(d-700)/900)));gate.setAttribute('opacity',v>0?1:0)};
@@ -36,7 +38,7 @@ heavens(el){
   draw(0);
 },
 jump(el){
-  const N=10,s=svg('0 0 800 150',Array.from({length:N},(_,i)=>`<g transform="translate(${44+i*79} 72)">${i?`<path d="M-52 0H-29" stroke="#f3c9a2" stroke-width="4"/>`:''}<circle r="26" fill="#f3c9a2"/><circle class="cell" r="0" fill="#c8261c"/><text y="54" text-anchor="middle" font-family="Jost,sans-serif" font-size="16" font-weight="500" fill="#fff3e0">${i?'Host '+(i+1):'First dog'}</text></g>`).join(''),'A chain of ten animals');
+  const N=10,S=small(),s=svg(S?'0 0 400 224':'0 0 800 150',Array.from({length:N},(_,i)=>`<g transform="translate(${44+(S?i%5:i)*78.5} ${S?42+(i/5|0)*112:72})">${(S?i%5:i)?`<path d="M-52 0H-29" stroke="#f3c9a2" stroke-width="4"/>`:''}<circle r="26" fill="#f3c9a2"/><circle class="cell" r="0" fill="#c8261c"/><text y="54" text-anchor="middle" font-family="Jost,sans-serif" font-size="16" font-weight="500" fill="#fff3e0">${i?'Host '+(i+1):'First dog'}</text></g>`).join(''),'A chain of ten animals');
   const {c,o}=shell(el,'Can this cancer travel?','Give the tumour its two gifts, then let it try to jump from host to host.',s);
   const cells=[...s.querySelectorAll('.cell')],g=[false,false];let busy=false;
   ['Hosts are close relatives','Tumour hides its identity card'].forEach((t,k)=>{const l=document.createElement('label');l.className='tick';const x=document.createElement('input');x.type='checkbox';x.addEventListener('change',()=>{g[k]=x.checked});l.append(x,t);c.append(l)});
@@ -56,8 +58,8 @@ costumes(el){
   S.forEach(([t,d,a],i)=>bs.push(button(c,t,()=>{g.innerHTML=a;o.textContent=d;bs.forEach((b,k)=>b.setAttribute('aria-pressed',k===i))})));bs[0].click();
 },
 belief(el){
-  const N=12,P=Array.from({length:N},(_,i)=>`<g class="who" tabindex="0" role="button" aria-label="Islander ${i+1}" transform="translate(${70+i*60} 64)"><rect x="-26" y="-36" width="52" height="84" fill="transparent"/><circle cy="-14" r="11"/><path d="M-15 30C-15 -7 15 -7 15 30Z"/></g>`).join('');
-  const s=svg('0 0 800 320',`<rect width="800" height="94" fill="#f0c48f"/><rect y="94" width="800" height="226" fill="#0c4650"/><g class="stone"><circle cx="400" cy="212" r="74" fill="#e3d1ab"/><circle cx="400" cy="212" r="17" fill="#0c4650"/></g><circle cx="400" cy="212" r="74" fill="none" stroke="#e3d1ab" stroke-width="2" stroke-dasharray="5 6"/>${P}`,'Twelve islanders above a stone on the seabed');
+  const N=12,S=small(),[W,H,B,X,Y]=S?[400,400,212,200,306]:[800,320,94,400,212],P=Array.from({length:N},(_,i)=>`<g class="who" tabindex="0" role="button" aria-label="Islander ${i+1}" transform="translate(${S?38+i%6*65:70+i*60} ${S?62+(i/6|0)*98:64})"><rect x="-26" y="-36" width="52" height="84" fill="transparent"/><circle cy="-14" r="11"/><path d="M-15 30C-15 -7 15 -7 15 30Z"/></g>`).join('');
+  const s=svg(`0 0 ${W} ${H}`,`<rect width="${W}" height="${B}" fill="#f0c48f"/><rect y="${B}" width="${W}" height="${H-B}" fill="#0c4650"/><g class="stone"><circle cx="${X}" cy="${Y}" r="74" fill="#e3d1ab"/><circle cx="${X}" cy="${Y}" r="17" fill="#0c4650"/></g><circle cx="${X}" cy="${Y}" r="74" fill="none" stroke="#e3d1ab" stroke-width="2" stroke-dasharray="5 6"/>${P}`,'Twelve islanders above a stone on the seabed');
   s.setAttribute('role','group');
   const {c,o}=shell(el,'Make a fortune vanish','Tap an islander to make them forget the stone. Tap again to remind them.',s),w=[...s.querySelectorAll('.who')],stone=s.querySelector('.stone');
   const draw=()=>{const k=w.filter(x=>!x.classList.contains('off')).length;stone.setAttribute('opacity',(k/N)**1.3);w.forEach(x=>x.setAttribute('aria-pressed',x.classList.contains('off')));

@@ -97,14 +97,18 @@ const draw=()=>{side.querySelectorAll('.card').forEach(c=>c.remove());all().filt
 let seen=-1;count.addEventListener('click',()=>{const ms=[...new Set([...prose.querySelectorAll('mark')].map(m=>m.dataset.id))];if(!ms.length)return;seen=(seen+1)%ms.length;const m=marks(ms[seen])[0],d=m.closest('details');if(d)d.open=true;m.scrollIntoView({block:wide.matches?'center':'start'});open(ms[seen])});
 
 /* Selecting a line */
-const tip=document.querySelector('.tip');let got=null,wait;
+const tip=document.querySelector('.tip');let got=null,wait,held=false;
 const hide=()=>{tip.hidden=true;got=null};
-const look=()=>{const s=getSelection();if(!s.rangeCount||s.isCollapsed)return hide();const r=s.getRangeAt(0),a=r.commonAncestorContainer,p=a.nodeType===1?a:a.parentElement;if(!prose.contains(p)||p.closest('.play,.quiz'))return hide();got=pick(r);if(!got||got.q.length>600)return hide();
+const look=()=>{if(held)return;const s=getSelection();if(!s.rangeCount||s.isCollapsed)return hide();const r=s.getRangeAt(0),a=r.commonAncestorContainer,p=a.nodeType===1?a:a.parentElement;if(!prose.contains(p)||p.closest('.play,.quiz'))return hide();got=pick(r);if(!got||got.q.length>600)return hide();
   tip.hidden=false;const b=r.getBoundingClientRect();if(matchMedia('(pointer:fine)').matches){tip.classList.remove('low');tip.style.left=Math.max(12,Math.min(innerWidth-tip.offsetWidth-12,b.left+b.width/2-tip.offsetWidth/2))+'px';const y=b.top-tip.offsetHeight-10;tip.style.top=(y<76?b.bottom+10:y)+'px'}else{tip.classList.add('low');tip.style.left=tip.style.top=''}};
 document.addEventListener('selectionchange',()=>{clearTimeout(wait);wait=setTimeout(look,180)});
 addEventListener('scroll',()=>{if(!tip.hidden&&!tip.classList.contains('low'))look()},{passive:true});
 const add=talk=>{if(!got)return;if(talk&&T){if(draft)unpaint('draft');draft={id:'draft',q:got.q,pre:got.pre,pub:true,thread:[]};getSelection().removeAllRanges();hide();paint(draft);open('draft',true);return}const x={id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),q:got.q,pre:got.pre,thread:[]};getSelection().removeAllRanges();hide();notes.push(x);save();paint(x);talk?open(x.id,true):draw()};
 tip.addEventListener('mousedown',e=>e.preventDefault());
+// Touching a button can clear the selection first on phones: keep the chosen line until the tap is done.
+tip.addEventListener('touchstart',()=>{held=true},{passive:true});for(const t of['touchend','touchcancel'])tip.addEventListener(t,()=>setTimeout(()=>{held=false;if(!tip.hidden)look()},400));
+// Keep the note sheet above the on-screen keyboard.
+const vv=window.visualViewport;if(vv){const keys=()=>document.documentElement.style.setProperty('--keys',(vv.scale>1.01?0:Math.max(0,Math.round(innerHeight-vv.height-vv.offsetTop)))+'px');vv.addEventListener('resize',keys);vv.addEventListener('scroll',keys)}
 tip.children[0].addEventListener('click',()=>add(false));tip.children[1].addEventListener('click',()=>add(true));
 prose.addEventListener('click',e=>{const m=e.target.closest('mark');if(m&&getSelection().isCollapsed)open(m.dataset.id)});
 prose.addEventListener('keydown',e=>{const m=e.target.closest('mark');if(m&&(e.key==='Enter'||e.key===' ')){e.preventDefault();open(m.dataset.id,true)}});
