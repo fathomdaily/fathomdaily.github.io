@@ -10,7 +10,7 @@ One surprising subject a day, all the way down. A small static magazine with no 
 
 The finished site is written to `docs/`, which GitHub Pages serves. It is regenerated on every build, so never edit it by hand.
 
-Inside an article: `:::name` places a hands-on piece from `assets/play.js`, `!! number | text` a big number, and `## Timeline`, `## Facts to steal for dinner`, `## Quiz` and `## Sources` get their own look.
+Inside an article: `:::name` places a hands-on piece from `assets/play.js`, `!! number | text` a big number, and `## Timeline`, `## Facts to impress a nerd`, `## Quiz` and `## Sources` get their own look.
 
 ## Comments
 

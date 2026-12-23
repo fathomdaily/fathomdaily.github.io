@@ -97,7 +97,7 @@ Bronze is valuable, and it melts. A broken machine becomes a pot, or a coin, or 
 - **2021** A team in London proposes a full model of the planets.
 - **2024** Glasgow astronomers count the missing holes: probably 354.
 
-## Facts to steal for dinner
+## Facts to impress a nerd
 
 - The machine that predicted eclipses also kept the sports calendar.
 - Derek de Solla Price, who decoded so much of it, also helped to found the measurement of science by counting citations.

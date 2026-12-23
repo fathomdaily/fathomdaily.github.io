@@ -50,7 +50,7 @@ The tale is so neat that it deserves some suspicion. Furness heard it second-han
 
 That arguably makes the lesson stronger. Before money is a thing, it is a relationship. A community keeps a shared memory of who gave what to whom, and settles on something to hang that memory from: shells, gold, paper, or a wheel of stone in the dark, still being spent.
 
-## Facts to steal for dinner
+## Facts to impress a nerd
 
 - The limestone for Yap's money came from another island group entirely.
 - Large stones changed owners without changing places.
