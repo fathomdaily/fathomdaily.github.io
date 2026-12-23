@@ -6,11 +6,13 @@ date: 2026-12-21
 cover: sun.jpg
 credit: Cover: one wire from the Sun to Earth. The lights along it spell HELLO in Morse code.
 ---
+On 2 September 1859, two men in America had a conversation powered by the Sun.
+
 "Please cut off your battery entirely," the operator in Boston asked his colleague in Portland, Maine. He wanted to try something. Both men disconnected the power from their telegraph line. Then they went on talking.
 
 They kept it up for around two hours. No battery was driving the signal. The current was coming from the sky, where an aurora was burning, and Portland reported that the line worked better than before.
 
-It was 2 September 1859. The two men were running their conversation on the Sun.
+They did not know it yet, but the whole planet was inside a storm.
 
 ## Five minutes at a telescope
 
@@ -34,9 +36,13 @@ When such a cloud hits Earth's magnetic field, the field shudders. And a changin
 
 Systems failed across Europe and North America. Some operators received shocks. Others, like the pair in Boston and Portland, found that they had free electricity.
 
+:::storm
+
 ## We have built a bigger antenna
 
-In March 1989, a much weaker storm hit Quebec. The province's grid collapsed in about 90 seconds, leaving some six million people without power for around nine hours.
+!! 90 seconds | All it took for a weaker storm to black out Quebec.
+
+In March 1989, a much weaker storm hit Quebec. The province's grid collapsed, leaving some six million people without power for around nine hours.
 
 The trouble is the same as in 1859, with more at stake. Slow currents induced in long transmission lines enter transformers designed for something else entirely. The largest of those machines are built to order and can take many months to replace. Satellites, navigation and radio are exposed too.
 

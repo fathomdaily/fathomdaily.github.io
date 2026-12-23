@@ -6,9 +6,11 @@ date: 2026-12-23
 cover: eel.jpg
 credit: Cover: the moon's reflection comes loose and swims away. We only ever see the surface of this story.
 ---
-In the spring of 1876, a student from Vienna stood at a bench in the port of Trieste, hands coated in slime, cutting open eels. His assignment was to find the testicles. He worked through about 400 animals, and accounts still disagree about whether he found what he was looking for. Soon afterwards he turned to the nervous system, and later to the mind. His name was Sigmund Freud.
+Before Sigmund Freud went looking for the secrets of the human mind, he went looking for the testicles of an eel. He had more luck with the mind.
 
-It is tempting to make the obvious joke. The better story is that the assignment was reasonable. People had eaten eels for millennia, trapped them in every river from Norway to Egypt, smoked them, jellied them and paid rent with them. And nobody could say where they came from.
+It was the spring of 1876. The student from Vienna stood at a bench in the port of Trieste, hands coated in slime, cutting. He worked through about 400 animals, and accounts still disagree about whether he found what he was looking for.
+
+The obvious joke makes itself. The better story is that the assignment was reasonable. People had eaten eels for millennia, trapped them in every river from Norway to Egypt, smoked them, jellied them and paid rent with them. And nobody could say where they came from.
 
 ## A fish with no beginning
 
@@ -19,6 +21,8 @@ The other half of the puzzle was hiding under a different name. Naturalists knew
 So the eel has at least four bodies: a glass leaf drifting in the ocean, a clear thread arriving at the coast, a yellow-brown resident of the river, and finally a silver traveller with enlarged eyes, built for the deep.
 
 > The eel was never hiding. It was changing costume between acts, and we kept mistaking each act for a different play.
+
+:::costumes
 
 ## The man who measured babies
 
@@ -33,6 +37,8 @@ That was the 1920s. It was a superb inference, but it was still an inference. He
 A century passed before the adults were caught arriving. In 2018 and 2019, researchers fitted 26 large female eels with satellite tags and released them from the Azores, already far along the presumed route. Data came back from 23 tags. Six of the eels had reached the Sargasso.
 
 Published in 2022, the work was described by its authors as the first direct evidence of adult European eels reaching their presumed breeding place. It also added a complication. None of the eels travelled fast enough to arrive before the end of the recognised spawning season. They may be taking a slower route on purpose, and spawning a season later than anyone assumed.
+
+!! 6 of 26 | Tagged eels known to have reached the Sargasso Sea.
 
 And the central scene is still missing. No one has watched European eels spawn in the wild.
 

@@ -6,7 +6,9 @@ date: 2026-12-22
 cover: stone.jpg
 credit: Cover: above the water there is only an outline everyone agrees on. The fortune is underneath.
 ---
-On the island of Yap, in the western Pacific, there was a family whose wealth nobody questioned and nobody had seen. Not their neighbours, not their children, not even the family itself. Their fortune was a great stone disc, and it was lying on the ocean floor.
+You will spend much of your life working for something you cannot eat, wear or live in. It is worth something for one reason: everybody else thinks so too.
+
+If that sounds strange, meet the people who took it to its limit. On the island of Yap, in the western Pacific, there was a family whose wealth nobody questioned and nobody had seen. Not their neighbours, not their children, not even the family itself. Their fortune was a great stone disc, and it was lying on the ocean floor.
 
 An ancestor had gone on an expedition to fetch it. On the way home a storm came up, and to save their lives the crew cut the raft loose. The stone went down. When they reached the shore they all testified to its magnificent size, and that the loss was no fault of the owner. So the island came to a sensible conclusion. The stone still counted.
 
@@ -22,6 +24,8 @@ Once it arrived, a large stone often did not move again. When it changed hands i
 
 > The stone was not the money. The agreement was the money. The stone was just where the agreement was kept.
 
+:::belief
+
 ## The day the Germans went shopping for obedience
 
 Around the turn of the twentieth century, Germany took control of the island and wanted its paths repaired. The islanders, who found the paths perfectly adequate, ignored the order.
@@ -34,7 +38,11 @@ Milton Friedman retold both stories in a 1991 essay, and then turned to his own 
 
 Newspapers treated it as a drain of American gold. Markets grew nervous. Friedman's question was simple: how is a label on a drawer in a basement different from a black cross on a stone?
 
-Your bank balance passes the same test. It is an entry in a ledger that other people agree to honour. You have never seen it either.
+Today there is not even gold in the drawer. In 1971 the United States stopped exchanging other countries' dollars for gold, and the world's major currencies now stand on nothing you could dig up. This is called fiat money, from the Latin for "let it be done". Governments help the belief along, by accepting only their own money for taxes. But a banknote is still a piece of paper with a promise attached, and most money is not even paper. It is a number on a screen.
+
+So think of your bank balance. You gave up mornings, weekends and years for it, and you have never seen it. It is your stone at the bottom of the sea.
+
+That does not make it fake. It may be the most impressive thing we have ever built: a way for strangers to trust one another without ever meeting.
 
 ## What the parable gets wrong
 

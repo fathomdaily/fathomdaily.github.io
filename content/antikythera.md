@@ -6,15 +6,17 @@ date: 2026-12-23
 cover: antikythera.jpg
 credit: Cover: an eclipse whose moon has teeth. Somebody worked out that the heavens could be a machine.
 ---
-In the spring of 1900 a boat of sponge divers from the island of Symi was heading for North Africa when a storm forced it to shelter at Antikythera, a scrap of rock between the Peloponnese and Crete. To pass the time, they dived.
+The diver came up shaking. There were dead people down there, he said. A whole heap of them.
 
-Elias Stadiatis went down in a canvas suit and a brass helmet, breathing air pumped by hand from the boat. He came back up shaking, talking about a heap of dead, naked bodies on the seabed.
+It was the spring of 1900. A boat of sponge divers from the island of Symi had been heading for North Africa when a storm forced it to shelter at Antikythera, a scrap of rock between the Peloponnese and Crete. To pass the time, they dived.
 
-They were statues. Bronze and marble, the cargo of a ship that had gone down in about 60 BC. With help from the Greek navy, the divers spent most of a year bringing them up, in what is often called the first great underwater excavation. It came at a price. One diver died, and two were paralysed by the bends.
+Elias Stadiatis had gone down in a canvas suit and a brass helmet, breathing air pumped by hand from the boat. But what he had seen on the seabed were not bodies. They were statues. Bronze and marble, the cargo of a ship that had gone down in about 60 BC. With help from the Greek navy, the divers spent most of a year bringing them up, in what is often called the first great underwater excavation. It came at a price. One diver died, and two were paralysed by the bends.
 
 Among the treasure were some shapeless lumps of corroded bronze and wood. Nobody paid them any attention until 1902, when a visitor to the museum in Athens, the politician Spyridon Stais, noticed that one of them had a gear wheel in it. (Many books credit his cousin Valerios, who ran the museum. The historian Alexander Jones went back to the newspapers of the day, and they name Spyridon.)
 
 A gear like that should not exist. The next machines we know of with anything like its complexity are the astronomical clocks of medieval Europe, about 1,400 years later. It has been compared to opening a pyramid and finding an atomic bomb.
+
+!! 1,400 years | The gap before we find another machine this complicated.
 
 ## Three clocks that do not agree
 
@@ -51,6 +53,8 @@ The cleverest part is almost hidden. How do you make a steady handle move a Moon
 The maker took two gears with the same number of teeth and set their centres about a millimetre apart. A pin on the first gear rides in a slot on the second. As they turn, the pin slides back and forth along the slot, and the second gear gently speeds up and slows down. It is the theory of the astronomer Hipparchus, translated into metal.
 
 Then the whole assembly was mounted on a larger wheel that goes round once in about nine years, because the place where the Moon runs fastest also drifts slowly around the sky. Gears, riding on gears, about a hundred years before the birth of Christ.
+
+:::heavens
 
 ## The same object, seen five times
 

@@ -6,7 +6,9 @@ date: 2026-12-23
 cover: contagious-cancer.jpg
 credit: Cover: one dog, echoing outward. Every ring is another body it has lived in.
 ---
-In 2014 a team led from Cambridge published the genomes of two tumours. One came from a camp dog in Australia's Northern Territory. The other came from a cocker spaniel in Brazil. Two animals, two continents, no close relation.
+Somewhere tonight, part of a dog that died thousands of years ago is still alive. It is still growing.
+
+The proof came from two tumours. In 2014 a team led from Cambridge read their DNA. One came from a camp dog in Australia's Northern Territory. The other came from a cocker spaniel in Brazil. Two animals, two continents, no close relation.
 
 The tumours belonged to each other. They shared an enormous set of the same mutations. And neither matched the dog it was growing on.
 
@@ -29,6 +31,8 @@ Now put the three together. A tumour already copies itself without end. If it ca
 > It is a billion years of evolution running backwards in one cell: from part of an animal to a creature living alone.
 
 There is a neat way to test for it. Read the DNA of the tumour, and the DNA of the animal. In an ordinary cancer they match, apart from the mutations. In a contagious one, the tumour's DNA is a stranger's.
+
+:::jump
 
 ## The dog
 
@@ -84,7 +88,9 @@ Are the devils doomed? In 2008 many experts thought so. Since then some populati
 
 How common is this? Before 1996, the honest answer was "once, in dogs". Then came the devils, twice, and then the clams, again and again. Perhaps it needs a rare coincidence. Or perhaps we had never looked, and the sea is full of it.
 
-And there is the mystery written inside the dog's cancer itself. It carries around two million mutations, where a typical human tumour has thousands. Some of the oldest were left by a cause that has never been seen in any other cancer. Scientists call it Signature A. Something in the world of those early dogs damaged that DNA for a long time, and then it stopped. Nobody knows what it was. It is a fossil of a vanished poison, kept in a cell that is still alive.
+!! 2 million | Mutations in the dog's cancer. A typical human tumour has thousands.
+
+And there is the mystery written inside the dog's cancer itself. Some of its oldest mutations were left by a cause that has never been seen in any other cancer. Scientists call it Signature A. Something in the world of those early dogs damaged that DNA for a long time, and then it stopped. Nobody knows what it was. It is a fossil of a vanished poison, kept in a cell that is still alive.
 
 ## Timeline
 

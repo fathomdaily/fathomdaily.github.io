@@ -6,7 +6,9 @@ date: 2026-12-23
 cover: desert-sea.jpg
 credit: Cover: a boat still floating where the surface used to be, its anchor resting on the desert.
 ---
-In the late summer of 1970, the drillship *Glomar Challenger* was boring holes in the floor of the Mediterranean, south of the Balearic Islands, under roughly three kilometres of water. The scientists on board expected ordinary deep-sea mud.
+There is a desert under the Mediterranean. Every summer, millions of people swim right over it.
+
+Nobody knew until the late summer of 1970. The drillship *Glomar Challenger* was boring holes in the floor of the Mediterranean, south of the Balearic Islands, under roughly three kilometres of water. The scientists on board expected ordinary deep-sea mud.
 
 What came up was salt. There was gypsum and anhydrite too, minerals that form when seawater evaporates. There were river gravels, and red and green silts from a floodplain. There were fossil mats of algae, of a kind that only grows in shallow, sunlit water.
 
@@ -24,6 +26,8 @@ Cut that connection and the arithmetic is brutal. The sea holds about 3.7 millio
 
 > The Mediterranean is only a sea because a door is open.
 
+:::strait
+
 Six million years ago the door was not at Gibraltar. There was no strait there. The Atlantic came in through two other passages, one across southern Spain and one across Morocco. But Africa was pushing slowly into Iberia, and the crust between them was rising. The passages grew shallow, then narrow, then choked. Falling ocean levels, as ice sheets grew, probably helped to finish the job.
 
 ## The salt that doesn't add up
@@ -32,7 +36,9 @@ Seawater gives up its minerals in a fixed order. First come the carbonates. Gyps
 
 Then somebody does the sum, and the story changes.
 
-There are roughly a million cubic kilometres of these deposits, weighing more than three million trillion kilograms. All the salt dissolved in today's Mediterranean would make only a small fraction of that. To leave so much behind you would have to evaporate the entire sea more than twenty times over.
+!! 20 times over | That is how often you would have to dry out the whole sea to leave this much salt.
+
+There are roughly a million cubic kilometres of these deposits, weighing more than three million trillion kilograms. All the salt dissolved in today's Mediterranean would make only a small fraction of that.
 
 So it was not sealed once and left to dry. It was refilled again and again, or fed by a trickle of Atlantic water over a sill while the sun worked at full blast. Some cores even show deep-sea ooze sandwiched between layers of salt: flood, desert, flood.
 
