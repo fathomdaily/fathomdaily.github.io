@@ -22,10 +22,10 @@ h1,h2,h3{font-family:Jost,"Century Gothic",sans-serif;font-weight:500;line-heigh
 .dek{text-wrap:pretty}
 
 /* The rim of the well: a quotation, in the open air */
-.rim{background:var(--sand);padding:clamp(40px,6vw,92px) var(--gap) clamp(38px,5vw,76px)}
+.rim{background:var(--sand);padding:clamp(28px,3.4vw,52px) var(--gap) clamp(24px,2.8vw,42px)}
 .rim figure{margin:0;max-width:1240px}
-.rim blockquote{margin:0;padding:0;border:0;color:var(--water);font:500 clamp(2.1rem,4.9vw,4.7rem)/1.09 Jost,sans-serif;letter-spacing:-.026em;text-wrap:balance;min-height:3.27em}
-.rim figcaption{display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;margin-top:clamp(20px,2.4vw,34px);font:450 1.12rem/1.4 Jost,sans-serif;color:var(--soft)}
+.rim blockquote{margin:0;padding:0;border:0;color:var(--water);font:500 clamp(1.55rem,2.7vw,2.5rem)/1.2 Jost,sans-serif;letter-spacing:-.016em;text-wrap:balance;max-width:30em;min-height:2.4em}
+.rim figcaption{display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;margin-top:clamp(12px,1.3vw,18px);font:450 1.12rem/1.4 Jost,sans-serif;color:var(--soft)}
 .rim b{font-weight:600;color:var(--rust)}.rim i{font-style:normal}
 .rim button{font:500 1.08rem/1 Jost,sans-serif;color:var(--ink);background:none;border:0;padding:12px 0;cursor:pointer;text-decoration:underline;text-decoration-color:var(--dot);text-decoration-thickness:2px;text-underline-offset:.35em}
 .rim button:hover{text-decoration-thickness:4px}
