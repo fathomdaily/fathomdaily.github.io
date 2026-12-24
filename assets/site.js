@@ -21,7 +21,9 @@ document.querySelectorAll('[data-surprise]').forEach(a=>{
     if(rolling)return;
     rolling=true;
     const go=()=>{location.href=a.href};
-    if(die){
+    const toss=a.querySelector('.stage')?.toss;
+    if(toss)setTimeout(go,toss());
+    else if(die){
       // land on a random face
       const [x,y]=[[0,0],[0,180],[0,-90],[0,90],[-90,0],[90,0]][Math.floor(Math.random()*6)];
       die.animate([

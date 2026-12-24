@@ -21,6 +21,8 @@ Stories with the same date can be sorted with `order: 2` in the header; higher c
 
 The words of the About page are in `about.md`.
 
+The die is drawn live by `assets/dice.js`, modelled on the terracotta dice of Mohenjo-daro. Browsers without WebGL get the plain CSS die.
+
 ## Quote of the day
 
 The home page shows one entry from `quotes.json` per day. Many famous quotations are misattributed, so check the source before adding one. If the quotation is a translation, add `orig` (the original words), `language` (its name) and `lang` (its code, such as `ta`) to show the original below it.

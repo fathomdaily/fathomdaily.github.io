@@ -237,3 +237,7 @@ main .lost a{font:500 1.2rem Jost,sans-serif;color:var(--ink);text-decoration-co
 .ends{display:flex;align-items:center;gap:clamp(18px,2.4vw,34px);flex:none}
 .about-link[aria-current]{text-decoration-thickness:4px}
 @media(max-width:360px){.ends .nav span{display:none}}
+
+/* the live die (assets/dice.js) covers the plain one; the picture is bigger than its place so the throw has room */
+.stage canvas{position:absolute;left:50%;bottom:-14px;width:330px;height:264px;margin-left:-165px;pointer-events:none}
+.stage.live>:not(canvas){display:none}
