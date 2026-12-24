@@ -33,7 +33,7 @@ function body(md){
       const big=b.match(/^!! (.+?) \| (.+)$/);
       if(big)return `<p class="big"><b>${inline(big[1])}</b> <span>${inline(big[2])}</span></p>`;
       const myth=/get wrong$/.test(h)&&b.match(/^\*\*(.+?)\*\*\s*([\s\S]+)$/);
-      if(myth)return `<details class="myth"><summary>${inline(myth[1])}</summary><p>${inline(myth[2])}</p></details>`;
+      if(myth)return `<details class="myth"><summary><span>${inline(myth[1])}</span></summary><p>${inline(myth[2])}</p></details>`;
       if(b.startsWith('### '))return `<h3>${inline(b.slice(4))}</h3>`;
       if(b.startsWith('> '))return `<blockquote>${inline(b.replace(/^> ?/gm,''))}</blockquote>`;
       if(b.startsWith('- '))return `<ul>${b.split(/\n(?=- )/).map(x=>`<li>${inline(x.slice(2))}</li>`).join('')}</ul>`;

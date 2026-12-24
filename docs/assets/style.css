@@ -148,7 +148,7 @@ figure{margin:2em -2em}figure img{height:auto}figcaption{font:450 .95rem/1.4 Jos
 .prose .timeline li{display:grid;grid-template-columns:9.5rem 1fr;gap:22px;padding:14px 0;margin:0;border-top:1px solid #2a161026}
 .timeline strong{font:600 1rem/1.5 Jost,sans-serif;color:var(--rust)}
 @media(max-width:600px){.prose .timeline li{grid-template-columns:1fr;gap:2px}}
-.facts{background:var(--clay);color:#fff3e0;padding:38px 36px;margin:3.4em -36px 0}.facts h2{margin-top:0}.facts ul{list-style:none;padding:0!important;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:22px 30px}.facts li{margin:0!important;border-top:2px solid #ffc39f;padding-top:12px;font:450 1.12rem/1.4 Jost,sans-serif}
+.facts{background:var(--clay);color:#fff3e0;padding:38px 36px;margin:3.4em -36px 0}.facts h2{margin-top:0}.facts ul{list-style:none;padding:0!important;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px 30px}.facts li{margin:0!important;border-top:2px solid #ffc39f;padding-top:12px;font:450 1.12rem/1.4 Jost,sans-serif}.facts li:last-child:nth-child(odd){grid-column:1/-1}
 .quiz fieldset{border:0;padding:0;margin-bottom:36px}
 .quiz legend{font-weight:650;padding:0;margin-bottom:12px}
 .quiz button{display:block;width:100%;text-align:left;font:450 1.08rem/1.4 Jost,sans-serif;color:var(--ink);background:#fff6e7;border:1.5px solid #b98c66;border-radius:0;padding:13px 16px;margin-top:8px;cursor:pointer}
