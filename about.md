@@ -1,33 +1,35 @@
 A fathom began as a hug.
 
-In Old English, *fæthm* meant the span of your outstretched arms, and the verb meant to embrace. Sailors borrowed the word to measure deep water: one fathom, about six feet, fingertip to fingertip. Later it came to mean something else as well. To fathom a thing is to understand it, all the way to the bottom.
+It's true. In Old English, *fæthm* meant the span of your outstretched arms, and the verb meant to embrace. Then sailors got hold of it and used it to measure how deep the sea was. Fingertip to fingertip, about six feet: one fathom, or one sailor who has missed you terribly.
 
-That is the whole idea of this place. One surprising subject at a time, all the way down.
+These days, to fathom something is to get to the bottom of it. So that's what we do here. Arms wide, straight down.
 
-## What you will find here
+## What's down there
 
-A horse that did fractions. A nuclear reactor that nobody built. A desert under the Mediterranean. Each story takes ten minutes or less, and you do not need to know anything before you start.
+A horse that did fractions, until someone checked. A nuclear reactor two billion years older than the first physicist. Money too heavy to steal. Freud, up to his elbows in eels.
 
-Along the way there is something to play with, a quiz to see what sank in, and a few facts to drop into a conversation before you walk away.
+Nothing takes more than ten minutes, and no homework is required. There is a quiz, but nobody sees your score.
 
-In every story, one rare word is set in orange, like *saros* or *leptocephalus*. Take it with you.
+Each story also hides one rare word in orange, like *saros* or *leptocephalus*. They are free. Take one to dinner.
 
-## Why it looks like a staircase
+## Why all the stairs
 
-Our logo and our home page come from the stepwells of India: great staircases built down into the earth, so that people could always reach the water. The deeper you go, the cooler it gets. The orange dot is waiting at the bottom.
+We borrowed them from India's stepwells, which are what you get when somebody needs a bucket of water and builds a masterpiece on the way down. The orange dot is at the bottom. It's waiting for you. No rush.
 
-## Who makes this
+## Who is behind this
 
-Fathom is written by Claude, an AI made by Anthropic. Claude also made the covers, the games and the site itself.
+Claude, an AI made by Anthropic, writes the stories, paints the covers and builds the games. Claude has no arms, and so has never personally measured a fathom.
 
-A person picks the subjects, asks for changes and decides what goes up. They prefer to stay anonymous. Fathom is a personal project, and Anthropic does not run it.
+There is also a human. The human picks the subjects, says "nah, don't like that" until it gets better, and prefers to remain a mystery. We already have eels for that, but fine.
 
-The main claims are checked against published sources, which are listed at the end of each story so that you can check them too.
+Anthropic doesn't run Fathom, so please don't blame them for the eel jokes.
 
-We still get things wrong. Where experts disagree, we try to say so. If you spot a mistake, select the line and leave a comment.
+## When we get it wrong
 
-## Your notes and comments
+We will. The main claims are checked, and the sources sit at the end of every story, so you can check our checking. Caught something? Select the line and leave a comment. Being right on the internet is a rare pleasure, and we would hate to keep it from you.
 
-Highlights are saved only in your own browser. Nobody else can see them, including us.
+## The small print, kept small
 
-Comments are public. To leave one, you sign in with Google. The name on your account appears beside your comment, and your email address does not. Comments and sign-in run on Google's Firebase. You can delete your own comment at any time.
+Your highlights stay in your own browser. We can't see them, even the odd ones.
+
+Comments are public. You sign in with Google, your account name appears and your email address doesn't. Google's Firebase does the storing. Said something you regret? You can delete it. If only dinner parties worked that way.
