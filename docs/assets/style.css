@@ -233,8 +233,7 @@ main .lost a{font:500 1.2rem Jost,sans-serif;color:var(--ink);text-decoration-co
   .stop:last-child .draw::before{height:90px}
 }
 .foot{padding-top:12px}.foot a{display:inline-block;padding:10px;text-decoration-color:var(--dot);text-decoration-thickness:2px;text-underline-offset:.35em}
-/* top bar: About beside Surprise me, on every page */
+/* top bar: About beside Surprise me, everywhere but the stories */
 .ends{display:flex;align-items:center;gap:clamp(18px,2.4vw,34px);flex:none}
 .about-link[aria-current]{text-decoration-thickness:4px}
 @media(max-width:360px){.ends .nav span{display:none}}
-@media(max-width:388px){.count:not([hidden])~.ends .about-link{display:none}}
