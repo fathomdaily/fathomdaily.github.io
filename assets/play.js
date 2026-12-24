@@ -10,6 +10,22 @@ const tween=(from,to,ms,f,done)=>{if(calm){f(to);done&&done();return()=>{}}let i
 const n=x=>Math.round(x).toLocaleString('en-GB');
 
 const PLAY={
+tipping(el){
+  const S=small(),C=S?10:20,Rw=100/C,G=S?38:40,W=C*G+20,H=Rw*G*1.12+20;
+  const order=Array.from({length:100},(_,i)=>i).sort((a,b)=>(a*61+17)%101-(b*61+17)%101),rank=[];order.forEach((x,i)=>rank[x]=i);
+  const s=svg(`0 0 ${W} ${H}`,`<rect width="${W}" height="${H}" fill="#0a3a44"/>`+Array.from({length:100},(_,i)=>`<g transform="translate(${10+G*(i%C+.5)} ${10+G*1.12*((i/C|0)+.5)}) rotate(${(i*37)%50-25})"><ellipse rx="10" ry="15.500" fill="#e8dcc0"/><circle class="w" r="5.500" fill="#ff5a2a"/></g>`).join(''),'A hundred mosquito eggs, some carrying the bacterium');
+  const {c,o}=shell(el,'Find the tipping point','Choose how many of a hundred mosquitoes carry the bacterium. Then let them breed.',s),w=[...s.querySelectorAll('.w')];let p=.1,id=0;
+  const cost=.2,show=()=>w.forEach((x,i)=>x.setAttribute('opacity',rank[i]<Math.round(p*100)?1:0));
+  const say=()=>o.textContent=`${Math.round(p*100)} in 100 carry it. Will it spread?`;
+  const i=slider(c,'Carriers released',1,60,10,1,v=>{clearTimeout(id);id=0;p=v/100;show();say()});
+  button(c,'Let them breed',()=>{if(id)return;p=i.value/100;show();const from=+i.value;let g=0;
+    if(from===20){o.textContent='Exactly on the line. The cost and the advantage cancel out, and nothing moves. Nudge it by one.';return}
+    const step=()=>{p=p*(1-cost)/(1-cost*p-p*(1-p));g++;show();const k=Math.round(p*100);
+      if(k>0&&k<100){o.textContent=`Generation ${g}: ${k} in 100.`;id=setTimeout(step,calm?120:260)}
+      else{id=0;o.textContent=k?`Everyone, after ${g} generations. You released ${from}, and the bacterium did the rest.`:`Gone, after ${g} generations. ${from} in 100 was not enough. Try a few more.`}};
+    id=setTimeout(step,300)});
+  const note=document.createElement('p');note.className='play-n';note.textContent='Simplified: carriers lay a fifth fewer eggs, and every mismatched mating fails.';el.append(note);show();say();
+},
 strait(el){
   const S=small();
   const floor='M0 330V104C70 112 130 104 168 96H206C240 150 262 262 330 268H455C480 262 488 176 512 170C536 176 544 292 580 300H700C742 292 752 150 800 62V330Z';

@@ -11,6 +11,41 @@ float seg(vec2 p,vec2 a,vec2 b){vec2 d=b-a;return length(p-a-d*clamp(dot(p-a,d)/
 float stars(vec2 p,float k,float th){vec2 g=p*k,i=floor(g);float r=h(i);vec2 c=vec2(h(i+3.),h(i+9.))*.7+.15;return r>th?S(.11,.0,length(fract(g)-c))*(r-th)/(1.-th):0.;}
 `;
 const art={
+wolbachia:`float lobe(float a,float c,float w,float k){return exp(-pow(abs((a-c)/w),k));}
+float cap(vec2 p,vec2 a,vec2 b,float ra,float rb){vec2 d=b-a;float t=clamp(dot(p-a,d)/dot(d,d),0.,1.);return length(p-a-d*t)-mix(ra,rb,t);}
+void main(){vec2 p=(gl_FragCoord.xy-.5*R)/R.y;
+ vec3 c=mix(vec3(.030,.040,.070),vec3(.006,.007,.014),S(.05,.95,length(p-vec2(.20,.10))));c*=.7+.6*fbm(p*2.6+4.);
+ vec2 sp=vec2(-.565,-.330),bo=vec2(.205,.095);float an=-.30;vec2 q=p-bo;q=mat2(cos(an),-sin(an),sin(an),cos(an))*q;
+ // the string, from the spark up to the body
+ vec2 tl=bo+mat2(cos(an),sin(an),-sin(an),cos(an))*vec2(0.,-.115);float t=clamp((p.x-sp.x)/(tl.x-sp.x),0.,1.);float sy=mix(sp.y,tl.y,t)-.115*4.*t*(1.-t)*.55;
+ float sl=(tl.y-sp.y)/(tl.x-sp.x)-.253*(1.-2.*t);float ds=abs(p.y-sy)/sqrt(1.+sl*sl);float on=step(sp.x,p.x)*step(p.x,tl.x);
+ c+=mix(vec3(1.,.50,.18),vec3(.42,.46,.60),S(.0,.55,t))*S(.0016+px,.0007,ds)*on*.95;
+ // wings
+ vec2 m=vec2(abs(q.x),q.y);float r=length(m-vec2(.0,.010)),a=atan(m.y-.010,m.x);
+ float ms=S(.10,.22,r);float fore=.050+.385*(a>.66?lobe(a,.66,.50,2.5):lobe(a,.66,.86,2.3))*(1.-.055*lobe(a,.34,.17,2.));fore+=.0042*cos(a*44.)*ms*S(.95,.70,a);
+ float hind=.050+.262*lobe(a,-.62,.82,3.0)+.0062*cos(a*32.)*ms;
+ float df=r-fore,dh=r-hind;float inF=S(px*1.5,-px*1.5,df),inH=S(px*1.5,-px*1.5,dh);
+ float vein=pow(abs(sin(a*11.+.6*sin(r*9.))),26.);float scale=fbm(vec2(a*60.,r*70.))*.6+fbm(vec2(a*14.,r*160.))*.5;
+ for(int k=0;k<2;k++){float d=k==0?dh:df,in1=k==0?inH:inF;float R0=k==0?hind:fore;
+  vec3 w=mix(vec3(.040,.022,.032),vec3(.175,.098,.092),scale);w*=.65+.7*S(.0,.30,r);w=mix(w,w*.40,vein*.7);
+  vec2 s1=k==0?vec2(.146,-.100):vec2(.196,.116);vec2 z=m-s1;float th=k==0?-.6:.62;z=mat2(cos(th),-sin(th),sin(th),cos(th))*z;
+  float e=length(z/(k==0?vec2(.047,.042):vec2(.058,.031)));e+=.20*(fbm(m*42.)-.5)+.10*(fbm(m*160.)-.5);
+  vec3 ir=mix(vec3(.10,.22,1.),vec3(.42,.16,.95),S(-.2,.3,q.x+q.y*.6));
+  w+=ir*exp(-max(e-1.,0.)*1.55)*(.35+.85*scale)*S(.86,1.08,e)*.80;
+  w=mix(w,mix(vec3(.96,.93,.88),vec3(.70,.78,1.),S(.35,1.,e))*(.50+.62*scale)*mix(1.,.72,vein),S(1.08,.80,e));
+  if(k==1){float e2=length((m-vec2(.312,.222))/vec2(.021,.015));w+=ir*exp(-max(e2-1.,0.)*1.5)*.6*S(.8,1.1,e2);w=mix(w,vec3(.90,.93,1.),S(1.15,.85,e2));}
+  float ed=S(.030,.0,-d);w=mix(w,vec3(.020,.014,.024),ed*.6);float f=fract(a*(k==0?5.41:7.32)/1.);w+=vec3(.60,.66,.85)*S(.10,.02,abs(f-.5))*S(.007,.002,abs(d+.016))*.55*S(.17,.23,r);
+  w+=vec3(.16,.24,.60)*S(.0045,.0,-d)*S(.08,.2,r);
+  c=mix(c,c*.35,S(.030,-.01,d)*(1.-in1)*(k==1?inH:0.));c=mix(c,w,in1);}
+ // body and antennae
+ float b=cap(q,vec2(0.,.062),vec2(0.,-.115),.0135,.0065);b=min(b,length(q-vec2(0.,.080))-.0125);
+ vec2 g=vec2(abs(q.x),q.y);vec2 gt=vec2(.060,.192);float u=clamp((g.y-.088)/(gt.y-.088),0.,1.);float ax=.004+.056*u*u;float ad=abs(g.x-ax)/sqrt(1.+pow(1.08*u,2.))+step(gt.y,g.y)+step(g.y,.088);
+ c=mix(c,vec3(.24,.22,.30),S(.0016+px,.0006,ad));c=mix(c,vec3(.34,.30,.36),S(.0055,.0035,length((g-gt)*vec2(1.,.8))));
+ vec3 bc=mix(vec3(.10,.07,.09),vec3(.030,.020,.030),S(-.012,.012,q.x))*(.7+.7*fbm(q*vec2(90.,160.)));c=mix(c,bc,S(px,-px,b));
+ // the one holding it
+ vec2 v=p-sp;float dv=length(v);float rod=cap(v,vec2(-.0065,-.0035),vec2(.0065,.0035),.0062,.0062);
+ c+=vec3(1.,.36,.08)*(exp(-dv*34.)*.75+exp(-dv*9.)*.17);c=mix(c,vec3(1.,.80,.46),S(px*1.5,-.002,rod));
+ c*=1.-.25*dot(p*vec2(.6,1.),p);c+=(h(gl_FragCoord.xy)-.5)*.030;gl_FragColor=vec4(pow(max(c,0.),vec3(.92)),1);}`,
 kuru:`float cap(vec2 p,vec2 a,vec2 b,float ra,float rb){vec2 d=b-a;float t=clamp(dot(p-a,d)/dot(d,d),0.,1.);return length(p-a-d*t)-mix(ra,rb,t);}
 float sm(float a,float b,float k){float q=max(k-abs(a-b),0.)/k;return min(a,b)-q*q*k*.25;}
 float head(vec2 p){float d=(length((p-vec2(.065,.135))/vec2(.300,.262))-1.)*.262;d=sm(d,cap(p,vec2(-.085,.080),vec2(-.090,-.110),.140,.112),.06);
