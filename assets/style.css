@@ -198,3 +198,11 @@ main .lost a{font:500 1.2rem Jost,sans-serif;color:var(--ink);text-decoration-co
 /* the signature word of each story, in the orange of the logo */
 .key{color:var(--dot);font-family:Source,Georgia,serif;font-style:italic;font-weight:400}
 .facts .key{color:#ffb089}
+
+/* About */
+body.about main{background:var(--sand);padding:clamp(36px,5vw,72px) 0 clamp(56px,7vw,100px)}
+.about h1{font:500 1.15rem/1.2 Jost,sans-serif;color:var(--soft);margin-bottom:.8em}
+.about .open>p:first-child{font-size:clamp(2.3rem,5.4vw,3.7rem);line-height:1.06;letter-spacing:-.022em;color:var(--water)}
+.span{display:block;width:100%;height:auto;margin:clamp(26px,4vw,44px) 0 0;border-bottom:3px solid var(--water)}
+.about .span+p{margin-top:1.8em}
+.foot{padding-top:12px}.foot a{display:inline-block;padding:10px;text-decoration-color:var(--dot);text-decoration-thickness:2px;text-underline-offset:.35em}

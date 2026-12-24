@@ -19,6 +19,8 @@ Inside an article: `:::name` places a hands-on piece from `assets/play.js`, `!! 
 
 Stories with the same date can be sorted with `order: 2` in the header; higher comes first.
 
+The words of the About page are in `about.md`.
+
 ## Quote of the day
 
 The home page shows one entry from `quotes.json` per day. Many famous quotations are misattributed, so check the source before adding one. If the quotation is a translation, add `orig` (the original words), `language` (its name) and `lang` (its code, such as `ta`) to show the original below it.
