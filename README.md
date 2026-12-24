@@ -40,4 +40,4 @@ To let someone delete any comment, add a document to the `admins` collection in 
 - `tools/covers.js` renders the covers (needs Playwright and Chromium).
 - `tools/logo.py` builds the logo files (needs `fonttools` and `brotli`).
 
-Fonts: Jost, Source Serif 4 and Instrument Serif, under the licences in `assets/fonts/`. Photo credits are in each article's captions.
+Fonts: Jost and Source Serif 4, under the licences in `assets/fonts/`. Photo credits are in each article's captions.
