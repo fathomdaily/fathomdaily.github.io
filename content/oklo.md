@@ -58,6 +58,8 @@ Here is the most beautiful part. Why did it not blow up?
 
 Groundwater seeped into the ore and slowed the neutrons, and the reaction began. The rock grew hot. The water boiled away. Without water the neutrons were too fast, and the reaction stopped. The rock cooled down, water seeped in again, and it all began once more.
 
+![Animated drawing: water trickles down cracks in the rock, a seam of ore glows orange, steam escapes, and it goes dark again](photos/oklo-breathing.svg "One breath of the reactor, greatly sped up. Water in, fire on. Steam out, fire off.")
+
 Nobody was holding the switch. The reactor held its own.
 
 We even know the rhythm. In 2004 a team at Washington University in St. Louis studied xenon gas trapped in tiny grains of mineral from Oklo. The gas could only settle there when the rock was cool, and different kinds of xenon form at different speeds after the atoms split. From that pattern, they worked out the timing.

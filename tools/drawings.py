@@ -1,0 +1,65 @@
+"""Makes the two animated drawings in assets/photos: prion.svg (Kuru) and oklo-breathing.svg (Oklo)."""
+from math import sin, cos, pi, hypot
+import random
+OUT = 'assets/photos/'
+CALM = '@media(prefers-reduced-motion:reduce){*{animation:none!important}}'
+
+# --- Kuru: one chain of beads, two ways to fold it
+def even(f, n, m=1500):
+    p = [f(i / m) for i in range(m + 1)]; d = [0]
+    for a, b in zip(p, p[1:]): d.append(d[-1] + hypot(b[0] - a[0], b[1] - a[1]))
+    out, j = [], 0
+    for i in range(n):
+        t = d[-1] * i / (n - 1)
+        while j < m and d[j] < t: j += 1
+        out.append(p[j])
+    return out
+N = 104
+T = 4.25 * 2 * pi  # turns of the loose coil
+coil = even(lambda t: (118 * cos(t * T), -150 + 300 * t + 46 * sin(t * T)), N)
+depth = [sin(i / (N - 1) * T) for i in range(N)]  # the far side of each loop is drawn darker
+def pleat(t):
+    L, r, k = 250, 31, 5; run, bend = L, pi * r; d = t * (6 * run + k * bend)
+    row = min(int(d // (run + bend)), k); d -= row * (run + bend); way = 1 if row % 2 == 0 else -1; y = -155 + 62 * row
+    if d <= run: return (way * (-L / 2 + d), y)
+    a = (d - run) / r; return (way * (L / 2 + r * sin(a)), y + r - r * cos(a))
+flat = even(pleat, N)
+R = random.Random(4)
+beads, keys = [], []
+for i, ((ax, ay), (bx, by)) in enumerate(zip(coil, flat)):
+    s = 30 + 22 * i / N; e = s + 13
+    keys.append(f'@keyframes b{i}{{0%,{s:.1f}%{{transform:translate({ax:.0f}px,{ay:.0f}px);fill:#f7e6cb}}{e:.1f}%,100%{{transform:translate({bx:.0f}px,{by:.0f}px);fill:#ff6a3d}}}}')
+    beads.append(f'<circle r="14" style="transform:translate({ax:.0f}px,{ay:.0f}px);fill:#f7e6cb;animation:b{i} 10s ease-in-out infinite"/>')
+bad = ''.join(f'<circle r="14" cx="{x:.0f}" cy="{y:.0f}"/>' for x, y in flat)
+open(OUT + 'prion.svg', 'w').write(f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560"><style>
+.bad{{animation:come 10s ease-in-out infinite}}.good{{animation:stay 10s linear infinite}}
+@keyframes come{{0%,8%{{transform:translate(300px,280px)}}26%,48%{{transform:translate(516px,280px)}}66%,100%{{transform:translate(300px,280px)}}}}
+@keyframes stay{{0%{{opacity:0}}5%,93%{{opacity:1}}99%,100%{{opacity:0}}}}
+{''.join(keys)}{CALM}</style><rect width="1200" height="560" fill="#06343c"/>
+<g class="bad" fill="#ff6a3d" style="transform:translate(300px,280px)">{bad}</g>
+<g transform="translate(830 280)"><g class="good" fill="#f7e6cb">{''.join(beads)}</g></g></svg>''')
+
+# --- Oklo: water in, glow, steam out, dark, again
+def band(y, a, k, ph):
+    return ' '.join(f'{x},{y + a * sin(x / k + ph) + a * .4 * sin(x / k * 2.3 + ph):.0f}' for x in range(0, 1201, 30))
+layers = ''.join(f'<polygon points="{band(y, a, k, p)} 1200,680 0,680" fill="{c}"/>' for y, a, k, p, c in
+                 [(96, 9, 190, 0, '#c98650'), (176, 14, 230, 1, '#b56a3a'), (262, 12, 170, 2, '#9c4f2b'), (356, 16, 250, 3, '#7d3a20'), (560, 14, 210, 5, '#5c2614')])
+CR = ['M250 92L268 170 244 236 300 306 330 372 430 410', 'M610 92L588 168 622 232 596 300 606 372', 'M968 92L940 166 962 246 902 304 872 366 780 408']
+cracks = ''.join(f'<path d="{d}"/>' for d in CR)
+grains = ''.join(f'<ellipse cx="{600 + 235 * r * cos(a):.0f}" cy="{430 + 66 * r * sin(a):.0f}" rx="{R.uniform(8, 20):.0f}" ry="{R.uniform(5, 10):.0f}"/>' for r, a in [(R.random() ** .5 * .9, R.random() * 2 * pi) for _ in range(46)])
+puffs = ''
+for i in range(12):
+    x = [262, 605, 952][i % 3]; dl = i * .22
+    puffs += f'<circle class="puff" cx="{x}" cy="86" r="{R.randint(17, 30)}" style="animation-delay:{dl:.2f}s;--x:{R.randint(-46, 46)}px"/>'
+open(OUT + 'oklo-breathing.svg', 'w').write(f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -70 1200 700"><defs><radialGradient id="h"><stop offset="0" stop-color="#ffd58a"/><stop offset=".35" stop-color="#ff7a3d"/><stop offset=".7" stop-color="#ff5a2a" stop-opacity=".45"/><stop offset="1" stop-color="#ff5a2a" stop-opacity="0"/></radialGradient></defs><style>
+.water path{{stroke-dasharray:480;stroke-dashoffset:480;animation:seep 12s linear infinite}}
+@keyframes seep{{0%{{stroke-dashoffset:480;opacity:1}}30%,44%{{stroke-dashoffset:0;opacity:1}}54%,100%{{stroke-dashoffset:0;opacity:0}}}}
+.pool{{opacity:0;animation:pool 12s linear infinite}}@keyframes pool{{0%,24%{{opacity:0}}36%,42%{{opacity:.75}}54%,100%{{opacity:0}}}}
+.heat{{opacity:.9;transform-origin:600px 430px;animation:heat 12s ease-in-out infinite}}@keyframes heat{{0%,34%{{opacity:.08;transform:scale(.8)}}50%{{opacity:1;transform:scale(1.05)}}62%{{opacity:.95;transform:scale(1)}}84%,100%{{opacity:.08;transform:scale(.8)}}}}
+.puff{{opacity:0;animation:puff 12s ease-out infinite}}@keyframes puff{{0%,46%{{opacity:0;transform:translate(0,20px) scale(.3)}}52%{{opacity:.85}}70%,100%{{opacity:0;transform:translate(var(--x),-128px) scale(1.9)}}}}
+{CALM}</style><rect y="-70" width="1200" height="710" fill="#06343c"/><g fill="#f7e6cb">{puffs}</g>{layers}
+<g fill="none" stroke="#3d170c" stroke-width="15" stroke-linejoin="round" stroke-linecap="round">{cracks}</g>
+<ellipse cx="600" cy="430" rx="262" ry="84" fill="#2a100a"/><g fill="#5c2614">{grains}</g>
+<ellipse class="pool" cx="600" cy="430" rx="246" ry="72" fill="#2f8f96"/>
+<g class="water" fill="none" stroke="#7fd0cf" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">{cracks}</g>
+<ellipse class="heat" cx="600" cy="430" rx="440" ry="190" fill="url(#h)"/></svg>''')

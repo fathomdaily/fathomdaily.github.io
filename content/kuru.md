@@ -56,6 +56,8 @@ By his own account, it caused a firestorm.
 
 This is how it works. Your brain is full of a harmless protein called PrP. Like all proteins it is a long chain, folded up in a certain way. But the same chain can also fold another way, flat and sticky and very hard to destroy. And when a badly folded one touches a good one, the good one changes to match.
 
+![Animated drawing: a flat orange chain touches a loosely curled pale one, which refolds into the same flat orange shape](photos/prion.svg "The same chain, folded two ways. One touch is all the lesson it needs.")
+
 Then there are two. Then four. Then eight.
 
 :::fold
