@@ -3,7 +3,7 @@ title: The Computer That Spent 2,000 Years at the Bottom of the Sea
 dek: Sponge divers thought they had found a heap of dead bodies. Among the statues was a lump of green bronze, and inside it was the sky.
 field: Technology
 date: 2026-12-23
-word: sky
+word: saros
 cover: antikythera.jpg
 credit: Cover: a diver goes down for sponges and finds a piece of the sky.
 ---
@@ -43,9 +43,9 @@ On the front, pointers showed the Sun and Moon against the zodiac, and probably 
 
 On the back were two spirals. The upper one was a calendar of 235 lunar months, which is almost exactly 19 years. The pointer had a pin that followed the spiral groove, like the needle of a record player, so that a very long cycle could fit on a small face. Inside it sat a dial for the athletic games: Olympia, Nemea, the Isthmus, Delphi, and two smaller festivals.
 
-The lower spiral foretold eclipses. After 223 lunar months, a little over 18 years, the Sun, Moon and Earth return to nearly the same arrangement, and eclipses repeat. Marks in the cells warned of a possible eclipse of the Sun or Moon, and gave the hour.
+The lower spiral foretold eclipses. After 223 lunar months, a little over 18 years, the Sun, Moon and Earth return to nearly the same arrangement, and eclipses repeat. This cycle is called the saros. Marks in the cells warned of a possible eclipse of the Sun or Moon, and gave the hour.
 
-There was one snag. That cycle is about a third of a day too long, so each repeat falls some eight hours later. The makers added another small dial, just to tell you whether to add nothing, eight hours or sixteen. It is a correction built on top of a correction.
+There was one snag. The saros is about a third of a day too long, so each repeat falls some eight hours later. The makers added another small dial, just to tell you whether to add nothing, eight hours or sixteen. It is a correction built on top of a correction.
 
 ## The trick with the pin
 

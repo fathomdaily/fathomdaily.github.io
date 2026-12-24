@@ -4,7 +4,7 @@ dek: Berlin, 1904. A horse does fractions, tells the time and fools a committee 
 field: Psychology
 date: 2026-12-23
 order: 3
-word: Hans
+word: ideomotor
 cover: clever-hans.jpg
 credit: Cover: he never looked at the sum. He looked at the man who was asking.
 ---
@@ -70,7 +70,7 @@ It would be a charming story if it had stayed in the courtyard.
 
 In 2011 researchers in California took eighteen teams of police and detection dogs through the rooms of a church. The handlers were told that a scent might be hidden there, and that in some places a piece of red paper marked the spot. There was no scent anywhere. The teams reported more than two hundred finds. They gathered around the red paper, more than around the sausages and tennis balls left out to tempt the dogs. What the human believed mattered more than what the dog smelled.
 
-In the 1990s something much sadder happened. Helpers held the hands of autistic people who could not speak, over a keyboard, and whole fluent messages came out. Parents wept. Some of the messages accused those parents of abuse. Then came a simple test: show the person a picture that the helper cannot see. The answers described what the *helper* had seen. The helpers were not lying. They were as sincere as von Osten, and families had been torn apart.
+In the 1990s something much sadder happened. Helpers held the hands of autistic people who could not speak, over a keyboard, and whole fluent messages came out. Parents wept. Some of the messages accused those parents of abuse. Then came a simple test: show the person a picture that the helper cannot see. The answers described what the *helper* had seen. The helpers were not lying. It was the ideomotor effect again. They were as sincere as von Osten, and families had been torn apart.
 
 ## The horse in the machine
 

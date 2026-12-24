@@ -3,7 +3,7 @@ title: The Night the Sky Sent a Telegram
 dek: In 1859 the Sun threw a punch at Earth. Telegraph lines ran with no batteries attached. If it happened tonight, we would lose far more than the telegraph.
 field: Space
 date: 2026-12-21
-word: storm|storms
+word: telluric
 cover: sun.jpg
 credit: Cover: one wire from the Sun to Earth. The lights along it spell HELLO in Morse code.
 ---
@@ -33,6 +33,8 @@ The light of a flare gets here in about eight minutes. What did the damage was s
 
 When such a cloud hits Earth's magnetic field, the field shudders. And a changing magnetic field drives a current through any long conductor. It is the principle behind every power station's generator. In 1859 the longest conductors humanity had built were telegraph wires.
 
+Currents like these, which run through the ground and whatever is connected to it, are called telluric, from *tellus*, the Latin word for earth.
+
 > For one night the planet was a generator, and the telegraph network was plugged into it by accident.
 
 Systems failed across Europe and North America. Some operators received shocks. Others, like the pair in Boston and Portland, found that they had free electricity.
@@ -45,7 +47,7 @@ Systems failed across Europe and North America. Some operators received shocks. 
 
 In March 1989, a much weaker storm hit Quebec. The province's grid collapsed, leaving some six million people without power for around nine hours.
 
-The trouble is the same as in 1859, with more at stake. Slow currents induced in long transmission lines enter transformers designed for something else entirely. The largest of those machines are built to order and can take many months to replace. Satellites, navigation and radio are exposed too.
+The trouble is the same as in 1859, with more at stake. Slow telluric currents creep into long transmission lines, and from there into transformers designed for something else entirely. The largest of those machines are built to order and can take many months to replace. Satellites, navigation and radio are exposed too.
 
 Then came 23 July 2012. The Sun launched an eruption that has been compared with Carrington's. It crossed Earth's orbit, but not at the place where Earth happened to be.
 

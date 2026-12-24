@@ -3,7 +3,7 @@ title: Nobody Has Ever Seen an Eel Fall in Love
 dek: Aristotle blamed mud. A young Sigmund Freud cut open hundreds of them looking for answers. The most ordinary fish in Europe still keeps its biggest secret.
 field: Biology
 date: 2026-12-23
-word: mud
+word: leptocephalus
 cover: eel.jpg
 credit: Cover: an eel winding down to the one place where nobody has managed to follow it.
 ---
@@ -17,7 +17,7 @@ The obvious joke makes itself. The better story is that the assignment was reaso
 
 Aristotle opened eels, found no eggs and no milt, and concluded that they rose from the mud. He was wrong, but his observation was sound. The eels in rivers and ponds really do lack mature sex organs. They develop them only after leaving fresh water for good, on a journey no one was following.
 
-The other half of the puzzle was hiding under a different name. Naturalists knew of a small, transparent sea creature shaped like a willow leaf, and had filed it as its own species, *Leptocephalus brevirostris*. In the 1890s, Italian researchers watched some of these leaves change shape in a tank. They became eels.
+The other half of the puzzle was hiding under a different name. Naturalists knew of a small, transparent sea creature shaped like a willow leaf, and had filed it as its own species, *Leptocephalus brevirostris*. The name means something like "slender head, short snout". In the 1890s, Italian researchers watched some of these leaves change shape in a tank. They became eels. An eel larva is still called a leptocephalus today.
 
 So the eel has at least four bodies: a glass leaf drifting in the ocean, a clear thread arriving at the coast, a yellow-brown resident of the river, and finally a silver traveller with enlarged eyes, built for the deep.
 
@@ -53,7 +53,7 @@ There is something humbling in that. We have photographed a black hole. The anim
 
 - **4th century BC** Aristotle finds no eggs in eels, and blames the mud.
 - **1876** Sigmund Freud dissects about 400 eels in Trieste.
-- **1890s** Italian researchers watch a glass leaf turn into an eel.
+- **1890s** Italian researchers watch a leptocephalus turn into an eel.
 - **1920s** Johannes Schmidt points to the Sargasso Sea.
 - **About 1980** Arrivals of young eels in Europe begin to collapse.
 - **2018 and 2019** Tagged eels are released from the Azores.

@@ -3,7 +3,7 @@ title: The Day the Mediterranean Became a Desert
 dek: Six million years ago the sea was cut off, dried down and turned to salt. Then the Atlantic broke back in, in what may be the largest flood in Earth's history.
 field: Earth
 date: 2026-12-23
-word: desert
+word: Atlantropa
 cover: desert-sea.jpg
 credit: Cover: a boat still floating where the surface used to be, its anchor resting on the desert.
 ---
@@ -79,7 +79,7 @@ The salt still matters. It makes an almost perfect lid, because gas cannot leak 
 
 The same arithmetic is running today in smaller places: the Aral Sea, the Dead Sea, and Kara-Bogaz-Gol in Turkmenistan, a lagoon that all but dried out after its inlet was dammed in 1980.
 
-And somebody once wanted to do it all again. In 1928 the German architect Herman Sörgel proposed Atlantropa: dam Gibraltar, let the sea sink by 100 to 200 metres, make electricity from the falling water and farm the new land. He wanted to rerun the greatest environmental disaster in the region's history, on purpose.
+And somebody once wanted to do it all again. In 1928 the German architect Herman Sörgel proposed Atlantropa: dam Gibraltar, let the sea sink by 100 to 200 metres, make electricity from the falling water and farm the new land. Atlantropa would have rerun the greatest environmental disaster in the region's history, on purpose.
 
 Ancient writers, Pliny among them, repeated a legend that Hercules had broken through the mountains and let the ocean in. They could not have known. It is only a story, and an accident, and very nearly right.
 
@@ -87,6 +87,7 @@ Ancient writers, Pliny among them, repeated a legend that Hercules had broken th
 
 - **5.96 million years ago** The Atlantic passages choke, and the salt begins to form.
 - **5.33 million years ago** The Atlantic breaks through at Gibraltar and the sea refills.
+- **1928** Herman Sörgel proposes Atlantropa.
 - **1950s and 60s** Seismic surveys find a strange, strong reflection buried beneath the seabed.
 - **1960s** Chumakov finds a hidden gorge under the Nile at Aswan.
 - **1970** The *Glomar Challenger* drills into the salt.

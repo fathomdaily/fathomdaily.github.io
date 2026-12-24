@@ -3,7 +3,7 @@ title: The Dog That Died 6,000 Years Ago and Is Still Alive
 dek: A cancer is supposed to die with its host. That's the deal. In a few animals, it broke the deal.
 field: Biology
 date: 2026-12-23
-word: deal
+word: allograft|allografts
 cover: contagious-cancer.jpg
 credit: Cover: one dog, echoing outward. Every ring is another body it has lived in.
 ---
@@ -25,7 +25,7 @@ The first is that cancer is a disease of the cell. A tumour is a clone: one cell
 
 The second is that cells can outlive the body they came from. Cells taken from Henrietta Lacks in 1951 are still growing in laboratories all over the world.
 
-The third is what normally keeps us safe. Almost every cell in your body carries molecules on its surface that act like an identity card. Your immune system checks them. It is why a transplanted kidney must be matched, and it is why cancer is not catching. A stranger's tumour cell is a tiny transplant, and it is destroyed.
+The third is what normally keeps us safe. Almost every cell in your body carries molecules on its surface that act like an identity card. Your immune system checks them. It is why a transplanted kidney must be matched, and it is why cancer is not catching. A transplant from another member of your own species is called an allograft. A stranger's tumour cell is a tiny allograft, and it is destroyed.
 
 Now put the three together. A tumour already copies itself without end. If it can also get past the identity check, it stops being only a disease. It becomes a parasite, made of dog.
 
@@ -81,7 +81,7 @@ Donated organs have occasionally carried a hidden cancer. Very rarely, a mother 
 
 And in 2013 doctors in Colombia were baffled by a man with untreated HIV, whose tumours were made of cells far too small to be human. After months of work the answer came back. The cells belonged to a tapeworm. His parasite had developed cancer, and the cancer had spread through him.
 
-These were accidents, though, and they ended where they began. The dog's cancer is something else: a line of cells that has made travelling its way of life.
+These were accidents, though, and they ended where they began. The dog's cancer is something else: the oldest allograft we know of, a line of cells that has made travelling its way of life.
 
 ## What nobody knows
 

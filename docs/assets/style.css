@@ -196,6 +196,5 @@ main .lost p{font-size:1.25rem;line-height:1.5;margin:0 0 1.4em}
 main .lost a{font:500 1.2rem Jost,sans-serif;color:var(--ink);text-decoration-color:var(--dot);text-decoration-thickness:2px;text-underline-offset:.35em}
 
 /* the signature word of each story, in the orange of the logo */
-.key{color:var(--dot);font-family:Source,Georgia,serif;font-style:italic;font-weight:600}
-h1 .key,h2 .key,summary .key,blockquote .key{font-weight:500}
+.key{color:var(--dot);font-family:Source,Georgia,serif;font-style:italic;font-weight:400}
 .facts .key{color:#ffb089}

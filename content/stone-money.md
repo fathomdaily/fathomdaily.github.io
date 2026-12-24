@@ -3,7 +3,7 @@ title: The Richest Family on the Island Owned a Rock Nobody Could See
 dek: Their fortune lay at the bottom of the Pacific. Everyone agreed it was theirs, and that was enough. It may be the clearest explanation of money ever told.
 field: Economics
 date: 2026-12-22
-word: stone|stones
+word: rai
 cover: stone.jpg
 credit: Cover: one small boat, and beneath it a fortune nobody has ever seen.
 ---
