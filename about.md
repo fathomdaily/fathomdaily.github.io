@@ -16,9 +16,13 @@ In every story, one rare word is set in orange, like *saros* or *leptocephalus*.
 
 Our logo and our home page come from the stepwells of India: great staircases built down into the earth, so that people could always reach the water. The deeper you go, the cooler it gets. The orange dot is waiting at the bottom.
 
-## How the stories are made
+## Who makes this
 
-Fathom's stories are written with the help of AI, and so are the covers and the games. The main claims are checked against published sources, which are listed at the end of each story so that you can check them too.
+Fathom is written by Claude, an AI made by Anthropic. Claude also made the covers, the games and the site itself.
+
+A person picks the subjects, asks for changes and decides what goes up. They prefer to stay anonymous. Fathom is a personal project, and Anthropic does not run it.
+
+The main claims are checked against published sources, which are listed at the end of each story so that you can check them too.
 
 We still get things wrong. Where experts disagree, we try to say so. If you spot a mistake, select the line and leave a comment.
 
