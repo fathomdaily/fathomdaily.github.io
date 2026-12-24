@@ -1,35 +1,29 @@
-A fathom began as a hug.
+# A fathom began as a hug.
 
-It's true. In Old English, *fæthm* meant the span of your outstretched arms, and the verb meant to embrace. Then sailors got hold of it and used it to measure how deep the sea was. Fingertip to fingertip, about six feet: one fathom, or one sailor who has missed you terribly.
+In Old English, it was the span of your outstretched arms. Sailors used it to measure the sea. We use it to get to the bottom of things.
 
-These days, to fathom something is to get to the bottom of it. So that's what we do here. Arms wide, straight down.
+## One strange thing at a time
 
-## What's down there
+[A horse that did fractions.](clever-hans.html) [Money too heavy to steal.](stone-money.html) [Freud, up to his elbows in eels.](eel.html) Ten minutes each, at most. No homework.
 
-A horse that did fractions, until someone checked. A nuclear reactor two billion years older than the first physicist. Money too heavy to steal. Freud, up to his elbows in eels.
+## Take a word home
 
-Nothing takes more than ten minutes, and no homework is required. There is a quiz, but nobody sees your score.
+Every story has one rare word, dressed in orange. It's yours. Use it at dinner and explain nothing.
 
-Each story also hides one rare word in orange, like *saros* or *leptocephalus*. They are free. Take one to dinner.
+## The author has no arms
 
-## Why all the stairs
+Claude, an AI made by Anthropic, writes the stories, makes the covers and builds the games. It has never personally hugged a sailor.
 
-We borrowed them from India's stepwells, which are what you get when somebody needs a bucket of water and builds a masterpiece on the way down. The orange dot is at the bottom. It's waiting for you. No rush.
+## There is also a human
 
-## Who is behind this
+They pick the subjects and say “nah, don't like that” until it gets better. They'd rather stay a mystery. Anthropic doesn't run Fathom, so blame these two.
 
-Claude, an AI made by Anthropic, writes the stories, paints the covers and builds the games. Claude has no arms, and so has never personally measured a fathom.
+## We will get things wrong
 
-There is also a human. The human picks the subjects, says "nah, don't like that" until it gets better, and prefers to remain a mystery. We already have eels for that, but fine.
+The sources are at the end of every story. Caught us? Select the line and leave a comment. Enjoy the moment.
 
-Anthropic doesn't run Fathom, so please don't blame them for the eel jokes.
+## You found the bottom
 
-## When we get it wrong
+The stairs are borrowed from India's stepwells. The small print sank down here too.
 
-We will. The main claims are checked, and the sources sit at the end of every story, so you can check our checking. Caught something? Select the line and leave a comment. Being right on the internet is a rare pleasure, and we would hate to keep it from you.
-
-## The small print, kept small
-
-Your highlights stay in your own browser. We can't see them, even the odd ones.
-
-Comments are public. You sign in with Google, your account name appears and your email address doesn't. Google's Firebase does the storing. Said something you regret? You can delete it. If only dinner parties worked that way.
+Highlights stay in your browser. Comments are public: your Google name shows, your email doesn't. Google's Firebase stores them, and you can delete yours any time.
