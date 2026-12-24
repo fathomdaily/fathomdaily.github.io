@@ -21,6 +21,8 @@ You have almost certainly shared a room with it today.
 
 One fact explains nearly everything *Wolbachia* does. It lives inside cells, and it passes from parent to child only in the egg. A sperm has no room for passengers.
 
+![Electron microscope picture of a cell with rounded bacteria inside it](photos/wolbachia-cell.jpg "*Wolbachia* at home, inside an insect cell. Photo: Scott O’Neill, PLoS Biology (2004), [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).")
+
 So look at the world from its side. A daughter is a ticket to the next generation. A son is a dead end. He can be healthy, handsome and loved by all, and the bacteria inside him will still die with him.
 
 Evolution does the rest. Any *Wolbachia* that finds a way to make more infected daughters will spread, even if it is terrible for the insect. It has found four ways to do it.

@@ -19,6 +19,8 @@ Aristotle opened eels, found no eggs and no milt, and concluded that they rose f
 
 The other half of the puzzle was hiding under a different name. Naturalists knew of a small, transparent sea creature shaped like a willow leaf, and had filed it as its own species, *Leptocephalus brevirostris*. The name means something like "slender head, short snout". In the 1890s, Italian researchers watched some of these leaves change shape in a tank. They became eels. An eel larva is still called a leptocephalus today.
 
+![A flat, transparent larva with a small dark-eyed head](photos/leptocephalus.jpg "A real *leptocephalus*. This one belongs to the conger, a cousin of the European eel. Photo: Uwe Kils, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), via Wikimedia Commons.")
+
 So the eel has at least four bodies: a glass leaf drifting in the ocean, a clear thread arriving at the coast, a yellow-brown resident of the river, and finally a silver traveller with enlarged eyes, built for the deep.
 
 > The eel was never hiding. It was changing costume between acts, and we kept mistaking each act for a different play.

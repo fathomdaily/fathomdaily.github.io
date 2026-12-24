@@ -23,6 +23,8 @@ What gave a stone its value was not only size. It was workmanship, age, and the 
 
 Once it arrived, a large stone often did not move again. When it changed hands in a marriage, a settlement or a trade, it stayed where it was, by a path or outside a house. The only thing that moved was the knowledge of whose it was.
 
+![Stone discs with holes in the middle leaning against a thatched house among palm trees](photos/yap-1971.jpg "Money leaning against a house on Yap, 1971. Photo: James P. McVey, NOAA Sea Grant, public domain.")
+
 > The stone was not the money. The agreement was the money. The stone was just where the agreement was kept.
 
 :::belief

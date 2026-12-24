@@ -23,6 +23,8 @@ Every sea has a budget. Rivers, rain and the ocean pay in. Evaporation takes out
 
 The Mediterranean runs at a loss. It sits in a hot, dry, windy belt, and each year the sun removes between half a metre and a metre more water than rivers and rain return. The only reason it does not shrink is that the Atlantic pours in through the Strait of Gibraltar. Fresh ocean water flows in at the surface, while heavy, salty Mediterranean water sinks and slides out along the bottom.
 
+![The narrow Strait of Gibraltar seen from orbit, with the Mediterranean opening out behind it](photos/gibraltar-nasa.jpg "The door, seen from the Space Shuttle in 1994. Spain is on the left, Morocco on the right, and the Atlantic at the bottom. Photo: NASA, cropped.")
+
 Cut that connection and the arithmetic is brutal. The sea holds about 3.7 million cubic kilometres of water, and would lose something like 1,000 to 2,500 of them every year. Within a few thousand years, an instant in geological time, most of it could be gone.
 
 > The Mediterranean is only a sea because a door is open.

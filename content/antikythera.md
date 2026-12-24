@@ -17,6 +17,8 @@ Among the treasure were some shapeless lumps of corroded bronze and wood. Nobody
 
 A gear like that should not exist. The next machines we know of with anything like its complexity are the astronomical clocks of medieval Europe, about 1,400 years later. Derek de Solla Price, the historian who did most to decode it, compared the discovery to opening a pyramid and finding an atomic bomb.
 
+![The largest surviving fragment: a corroded green bronze wheel with four spokes](photos/antikythera-fragment.jpg "The largest surviving piece, with its great four-spoked wheel, in the museum in Athens. Photo: Marsyas, [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/), via Wikimedia Commons.")
+
 !! 1,400 years | The gap before we find another machine this complicated.
 
 ## Three clocks that do not agree

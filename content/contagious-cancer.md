@@ -49,6 +49,8 @@ It is not a killer, as a rule. Many dogs begin to fight it off after some months
 
 Tasmanian devils bite each other's faces, over mates and over food. For a cancer, it is a perfect delivery service.
 
+![A healthy black Tasmanian devil standing in long grass](photos/tasmanian-devil.jpg "A healthy Tasmanian devil, on its best behaviour. Photo: JJ Harrison, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), via Wikimedia Commons.")
+
 In 1996 a photographer in the north-east of Tasmania took pictures of devils with terrible facial tumours. The disease began in a nerve-sheath cell of one female devil. It is almost always fatal, because the animals can no longer eat. Devil numbers have fallen from a peak of about 53,000 to around 17,000, with much worse losses in some places.
 
 Then came the shock. In 2014 a second contagious cancer was found in the same species. It had started separately, in a male. Two in one small animal, within twenty years, when none had ever been recorded there before.

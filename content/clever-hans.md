@@ -14,6 +14,8 @@ You probably needed a moment. In a Berlin courtyard in 1904, a horse was asked t
 
 His name was Hans. He could add, subtract, multiply and divide. He could manage fractions, tell the time, follow the calendar, recognise musical notes, and spell out German words with a code of taps. His owner, a retired maths teacher named Wilhelm von Osten, had taught him for about four years, with patience, a blackboard and carrots. He never charged anyone to watch. He truly believed he had shown that an animal could think.
 
+![A crowd in straw hats packed into a courtyard around a horse](photos/clever-hans-1904.jpg "Hans and his public in Berlin, 1904. From a book by Karl Krall, public domain, via Wikimedia Commons.")
+
 Naturally, people suspected a trick. So thirteen respectable people were gathered to find it. The Hans Commission included a psychologist, a vet, a cavalry officer, schoolteachers, a circus manager and the director of the Berlin Zoo. If anybody in Germany could spot a fraud with a horse, it was these people.
 
 In September 1904 they gave their verdict. There was no trick.
