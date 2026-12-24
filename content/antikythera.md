@@ -15,7 +15,7 @@ Elias Stadiatis had gone down in a canvas suit and a brass helmet, breathing air
 
 Among the treasure were some shapeless lumps of corroded bronze and wood. Nobody paid them any attention until 1902, when a visitor to the museum in Athens, the politician Spyridon Stais, noticed that one of them had a gear wheel in it. (Many books credit his cousin Valerios, who ran the museum. The historian Alexander Jones went back to the newspapers of the day, and they name Spyridon.)
 
-A gear like that should not exist. The next machines we know of with anything like its complexity are the astronomical clocks of medieval Europe, about 1,400 years later. It has been compared to opening a pyramid and finding an atomic bomb.
+A gear like that should not exist. The next machines we know of with anything like its complexity are the astronomical clocks of medieval Europe, about 1,400 years later. Derek de Solla Price, the historian who did most to decode it, compared the discovery to opening a pyramid and finding an atomic bomb.
 
 !! 1,400 years | The gap before we find another machine this complicated.
 
@@ -61,7 +61,7 @@ Then the whole assembly was mounted on a larger wheel that goes round once in ab
 
 What changed over the next century was not the machine. It was the instruments used to look at it.
 
-First there were only eyes, and a philologist, Albert Rehm, who read a 19 among the letters and guessed that it was an astronomical calculator. Then came X-rays. Derek de Solla Price spent two decades on the fragments, and with the radiologist Charalambos Karakalos he counted hidden teeth and found the Moon's 254 to 19. Then Michael Wright, a curator from London's Science Museum, proved that parts of Price's model were wrong, and built working replicas of his own.
+First there were only eyes, and a philologist, Albert Rehm, who read a 19 among the letters and guessed that it was an astronomical calculator. Then came X-rays. Price spent two decades on the fragments, and with the radiologist Charalambos Karakalos he counted hidden teeth and found the Moon's 254 to 19. Then Michael Wright, a curator from London's Science Museum, proved that parts of Price's model were wrong, and built working replicas of his own.
 
 In 2005 an eight-tonne X-ray scanner was brought into the museum, because the fragments were too fragile to travel to it. It showed words nobody had read for two thousand years. Tony Freeth and his colleagues decoded the Moon's pin and slot in 2006, and the calendar and the games in 2008. In 2021 a team at University College London used two inscribed numbers, 462 for Venus and 442 for Saturn, to propose how all five planets might have been driven.
 
@@ -140,3 +140,4 @@ Bronze is valuable, and it melts. A broken machine becomes a pot, or a coin, or 
 - [Woan and Bayley, An improved calendar ring hole-count (2024)](https://arxiv.org/abs/2403.00040)
 - [University of Glasgow: New light on the Antikythera mechanism (2024)](https://www.gla.ac.uk/news/headline_1086643_en.html)
 - [Freeth, Eclipse Prediction on the Antikythera Mechanism, PLOS ONE (2014)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4116162/)
+- [Jones, "Like opening a pyramid and finding an atomic bomb": Derek de Solla Price and the Antikythera Mechanism (2018)](https://www.amphilsoc.org/sites/default/files/2019-03/attachments/Jones.pdf)
