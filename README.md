@@ -15,6 +15,8 @@ If a narrow card crops the wrong part of a cover, add `focus: left` (or `right`)
 
 Inside an article: `:::name` places a hands-on piece from `assets/play.js`, `!! number | text` a big number, and `## Timeline`, `## Facts`, `## Quiz` and `## Sources` get their own look. The name readers see above the facts is `facts` in `SITE`, at the top of `build.js`.
 
+`word: Hans` in the header is the story's one signature word, set in the orange of the logo wherever it appears. Give other forms after a bar: `word: stone|stones`.
+
 Stories with the same date can be sorted with `order: 2` in the header; higher comes first.
 
 ## Quote of the day

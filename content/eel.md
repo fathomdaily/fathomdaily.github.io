@@ -3,6 +3,7 @@ title: Nobody Has Ever Seen an Eel Fall in Love
 dek: Aristotle blamed mud. A young Sigmund Freud cut open hundreds of them looking for answers. The most ordinary fish in Europe still keeps its biggest secret.
 field: Biology
 date: 2026-12-23
+word: mud
 cover: eel.jpg
 credit: Cover: an eel winding down to the one place where nobody has managed to follow it.
 ---

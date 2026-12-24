@@ -4,6 +4,7 @@ dek: In the mountains of New Guinea, a fatal shaking passed from one funeral to 
 field: Medicine
 date: 2026-12-23
 order: 1
+word: shape|shapes
 cover: kuru.jpg
 credit: Cover: a mind made of threads. One folds the wrong way, and its neighbours copy it.
 ---

@@ -3,6 +3,7 @@ title: The Dog That Died 6,000 Years Ago and Is Still Alive
 dek: A cancer is supposed to die with its host. That's the deal. In a few animals, it broke the deal.
 field: Biology
 date: 2026-12-23
+word: deal
 cover: contagious-cancer.jpg
 credit: Cover: one dog, echoing outward. Every ring is another body it has lived in.
 ---

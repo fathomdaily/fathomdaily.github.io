@@ -3,6 +3,7 @@ title: The Computer That Spent 2,000 Years at the Bottom of the Sea
 dek: Sponge divers thought they had found a heap of dead bodies. Among the statues was a lump of green bronze, and inside it was the sky.
 field: Technology
 date: 2026-12-23
+word: sky
 cover: antikythera.jpg
 credit: Cover: a diver goes down for sponges and finds a piece of the sky.
 ---

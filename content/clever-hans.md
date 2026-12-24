@@ -4,6 +4,7 @@ dek: Berlin, 1904. A horse does fractions, tells the time and fools a committee 
 field: Psychology
 date: 2026-12-23
 order: 3
+word: Hans
 cover: clever-hans.jpg
 credit: Cover: he never looked at the sum. He looked at the man who was asking.
 ---

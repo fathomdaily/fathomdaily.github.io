@@ -3,6 +3,7 @@ title: The Island That Ran Out of Males
 dek: In Samoa there were a hundred female butterflies for every male. The culprit was too small to see, and it has since been hired to fight dengue.
 field: Biology
 date: 2026-12-24
+word: Wolbachia
 cover: wolbachia.jpg
 credit: Cover: a butterfly on a string. Look who is holding it.
 ---

@@ -3,6 +3,7 @@ title: The Day the Mediterranean Became a Desert
 dek: Six million years ago the sea was cut off, dried down and turned to salt. Then the Atlantic broke back in, in what may be the largest flood in Earth's history.
 field: Earth
 date: 2026-12-23
+word: desert
 cover: desert-sea.jpg
 credit: Cover: a boat still floating where the surface used to be, its anchor resting on the desert.
 ---

@@ -3,6 +3,7 @@ title: The Night the Sky Sent a Telegram
 dek: In 1859 the Sun threw a punch at Earth. Telegraph lines ran with no batteries attached. If it happened tonight, we would lose far more than the telegraph.
 field: Space
 date: 2026-12-21
+word: storm|storms
 cover: sun.jpg
 credit: Cover: one wire from the Sun to Earth. The lights along it spell HELLO in Morse code.
 ---

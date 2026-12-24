@@ -5,7 +5,11 @@ const root=__dirname,out=path.join(root,'docs');
 const LOGO=fs.readFileSync(path.join(root,'assets/logo/inline.svg'),'utf8');
 const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const curl=s=>s.replace(/(^|[\s(\[*])"/g,'$1“').replace(/"/g,'”').replace(/(^|[\s(\[])'/g,'$1‘').replace(/'/g,'’');
-const inline=s=>curl(s).split(/(\[[^\]]+\]\([^)\s]+\))/).map(p=>{const m=p.match(/^\[([^\]]+)\]\(([^)\s]+)\)$/);const t=x=>esc(x).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\*(.+?)\*/g,'<em>$1</em>');return m&&/^https?:/.test(m[2])?`<a href="${esc(m[2])}">${t(m[1])}</a>`:t(p)}).join('');
+// The signature word of a story (`word:` in its header) is set in the orange of the logo wherever it appears. Only one story's word is lit at a time.
+let lit=null;
+const plain=f=>{const l=lit;lit=null;const r=f();lit=l;return r};
+const light=h=>lit?h.split(/(<[^>]+>)/).map(x=>x[0]==='<'?x:x.replace(lit,'<em class="key">$&</em>')).join(''):h;
+const inline=s=>light(curl(s).split(/(\[[^\]]+\]\([^)\s]+\))/).map(p=>{const m=p.match(/^\[([^\]]+)\]\(([^)\s]+)\)$/);const t=x=>esc(x).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\*(.+?)\*/g,'<em>$1</em>');return m&&/^https?:/.test(m[2])?`<a href="${esc(m[2])}">${t(m[1])}</a>`:t(p)}).join(''));
 const date=d=>new Date(d+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
 
 function quiz(lines){
@@ -16,7 +20,7 @@ function quiz(lines){
     else if(q&&l.startsWith('> '))q.why=v;
     else if(l.trim())throw Error('Quiz line not understood: '+l)}
   for(const q of qs)if(q.o.filter(o=>o.ok).length!==1)throw Error('Quiz question needs exactly one + answer: '+q.t);
-  return `<section class="quiz"><h2 id="quiz">Did it sink in?</h2>${qs.map(q=>`<fieldset><legend>${inline(q.t)}</legend>${q.o.map(o=>`<button type="button" data-ok="${o.ok?1:0}">${inline(o.t)}</button>`).join('')}<p class="why" role="status" data-why="${esc(curl(q.why))}"></p></fieldset>`).join('')}</section>`;
+  return `<section class="quiz"><h2 id="quiz">Did it sink in?</h2>${qs.map(q=>`<fieldset><legend>${inline(q.t)}</legend>${q.o.map(o=>`<button type="button" data-ok="${o.ok?1:0}">${plain(()=>inline(o.t))}</button>`).join('')}<p class="why" role="status" data-why="${esc(curl(q.why))}"></p></fieldset>`).join('')}</section>`;
 }
 // the hands-on pieces defined in assets/play.js
 const PLAY=[...fs.readFileSync(path.join(root,'assets/play.js'),'utf8').matchAll(/^([a-z]+)\(el\)\{/gm)].map(m=>m[1]);
@@ -27,7 +31,7 @@ function body(md){
     if(h==='Quiz')return quiz(sec.split('\n'));
     const html=sec.trim().split(/\n\s*\n/).map(b=>{
       const im=b.match(/^!\[([^\]]*)\]\((\S+?)(?: "(.*)")?\)$/);
-      if(im)return `<figure><img src="assets/${esc(im[2])}" alt="${esc(im[1])}" loading="lazy">${im[3]?`<figcaption>${inline(im[3])}</figcaption>`:''}</figure>`;
+      if(im)return `<figure><img src="assets/${esc(im[2])}" alt="${esc(im[1])}" loading="lazy">${im[3]?`<figcaption>${plain(()=>inline(im[3]))}</figcaption>`:''}</figure>`;
       const play=b.match(/^:::([a-z]+)$/);
       if(play){if(!PLAY.includes(play[1]))throw Error('No toy called '+play[1]);return `<div class="play" data-play="${play[1]}"></div>`}
       const big=b.match(/^!! (.+?) \| (.+)$/);
@@ -36,7 +40,7 @@ function body(md){
       if(myth)return `<details class="myth"><summary><span>${inline(myth[1])}</span></summary><p>${inline(myth[2])}</p></details>`;
       if(b.startsWith('### '))return `<h3>${inline(b.slice(4))}</h3>`;
       if(b.startsWith('> '))return `<blockquote>${inline(b.replace(/^> ?/gm,''))}</blockquote>`;
-      if(b.startsWith('- '))return `<ul>${b.split(/\n(?=- )/).map(x=>`<li>${inline(x.slice(2))}</li>`).join('')}</ul>`;
+      if(b.startsWith('- ')){const list=()=>`<ul>${b.split(/\n(?=- )/).map(x=>`<li>${inline(x.slice(2))}</li>`).join('')}</ul>`;return h==='Sources'?plain(list):list()}
       return b?`<p>${inline(b)}</p>`:'';
     }).join('\n');
     const cls=h==='Sources'?'sources':/^Facts/.test(h)?'facts':h==='Timeline'?'timeline':'';
@@ -51,7 +55,7 @@ const arts=fs.readdirSync(path.join(root,'content')).filter(f=>f.endsWith('.md')
   const a=Object.fromEntries(m[1].split('\n').map(l=>{const i=l.indexOf(':');return[l.slice(0,i).trim(),l.slice(i+1).trim()]}));
   for(const k of['title','dek','field','date','cover'])if(!a[k])throw Error(`${f}: missing "${k}"`);
   if(!fs.existsSync(path.join(root,'assets/covers',a.cover)))throw Error(`${f}: cover not found: ${a.cover}`);
-  a.url=f.replace('.md','.html');a.mins=Math.max(1,Math.round(m[2].split(/\s+/).length/220));a.html=body(m[2]);a.heads=heads(m[2]);return a;
+  a.url=f.replace('.md','.html');a.mins=Math.max(1,Math.round(m[2].split(/\s+/).length/220));lit=a.word?new RegExp(`(?<![\\p{L}\\p{N}])(?:${a.word})(?![\\p{L}\\p{N}])`,'giu'):null;a.html=body(m[2]);a.top=inline(a.title);a.lead=inline(a.dek);lit=null;a.heads=heads(m[2]);return a;
 }).sort((a,b)=>b.date.localeCompare(a.date)||(b.order||0)-(a.order||0));
 
 // How far down the well each story sits, from 0 to 1: every step is narrower than the last, however many there are.
@@ -84,5 +88,5 @@ fs.writeFileSync(path.join(out,'sitemap.xml'),`<?xml version="1.0" encoding="UTF
 fs.writeFileSync(path.join(out,'robots.txt'),`User-agent: *\nAllow: /\nSitemap: ${SITE.url}sitemap.xml\n`);
 // "Go deeper" offers the next two stories down, and starts again from the top after the last one.
 arts.forEach((a,n)=>{const more=[1,2].map(k=>arts[(n+k)%arts.length]).filter((b,k,l)=>b!==a&&l.indexOf(b)===k);
-  fs.writeFileSync(path.join(out,a.url),page(`${a.title} | ${SITE.name}`,a.dek,`<article class="essay"><div class="head"><div class="say">${meta(a)}<h1>${inline(a.title)}</h1><p class="dek">${inline(a.dek)}</p></div><figure class="sleeve"><button class="art" type="button" aria-label="See the cover art full size"><img src="assets/covers/${small(a)}" alt=""></button>${a.credit?`<figcaption>${inline(a.credit)}</figcaption>`:''}</figure></div><dialog class="full" aria-label="Cover art"><img src="assets/covers/${a.cover}" alt="" loading="lazy"><button type="button">Close</button></dialog><div class="well"><nav class="rail" aria-label="In this story"><div class="rope"><i class="bob-w"></i>${a.heads.map(h=>`<a href="#${h[0]}">${inline(h[1])}</a>`).join('')}<p class="deep"></p></div></nav><div class="prose">${a.html}</div><aside class="margin" aria-label="Notes and comments"><div class="hint"><b>Know something we missed?</b><p>${talk?'Select any line to highlight it, or start a conversation about it.':'Select any line to highlight it, or pin a note beside it.'}</p></div></aside></div></article>${more.length?`<aside class="more" style="--i:.45"><h2>Go deeper</h2><div class="pair">${more.map(b=>`<article>${card(b,'h3',1)}</article>`).join('')}</div></aside>`:''}`,'read',1,a))});
+  fs.writeFileSync(path.join(out,a.url),page(`${a.title} | ${SITE.name}`,a.dek,`<article class="essay"><div class="head"><div class="say">${meta(a)}<h1>${a.top}</h1><p class="dek">${a.lead}</p></div><figure class="sleeve"><button class="art" type="button" aria-label="See the cover art full size"><img src="assets/covers/${small(a)}" alt=""></button>${a.credit?`<figcaption>${inline(a.credit)}</figcaption>`:''}</figure></div><dialog class="full" aria-label="Cover art"><img src="assets/covers/${a.cover}" alt="" loading="lazy"><button type="button">Close</button></dialog><div class="well"><nav class="rail" aria-label="In this story"><div class="rope"><i class="bob-w"></i>${a.heads.map(h=>`<a href="#${h[0]}">${inline(h[1])}</a>`).join('')}<p class="deep"></p></div></nav><div class="prose">${a.html}</div><aside class="margin" aria-label="Notes and comments"><div class="hint"><b>Know something we missed?</b><p>${talk?'Select any line to highlight it, or start a conversation about it.':'Select any line to highlight it, or pin a note beside it.'}</p></div></aside></div></article>${more.length?`<aside class="more" style="--i:.45"><h2>Go deeper</h2><div class="pair">${more.map(b=>`<article>${card(b,'h3',1)}</article>`).join('')}</div></aside>`:''}`,'read',1,a))});
 console.log(`Built ${arts.length} articles into docs/`);
