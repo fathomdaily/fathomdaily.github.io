@@ -92,13 +92,13 @@ void main(){vec2 p=(gl_FragCoord.xy-.5*R)/R.y;float hz=-.385;
  if(gd>0.){float dp=max(bk-p.y,0.),z=1./(dp*7.+.22);vec2 g=vec2(p.x*27.,p.y*60.+p.x*5.)+.8*vec2(fbm(p*22.),fbm(p*22.+6.));
   float q0=bil(g),q1=bil(g+vec2(-.10,.16)),cl1=fbm(p*vec2(120.,190.)),cl2=n(p*vec2(300.,420.)),big=fbm(p*vec2(5.,15.)+12.),und=fbm(p*vec2(3.4,20.)+3.);
   float sl=clamp(.26+(q0-q1)*2.1+q0*.42+(cl1-.5)*.75+(und-.5)*.75,0.,1.3);
-  float row=(p.x-.08)/(dp+.30)*7.6+.62*(fbm(p*vec2(8.,20.))-.5)+.34*(fbm(p*vec2(38.,70.)+4.)-.5),fr=fract(row),rg=.5-.5*cos(fr*6.283),side=sin(fr*6.283)*sign(p.x-O.x);
+  float row=(p.x-1.50)/(dp+1.)*18.+.62*(fbm(p*vec2(8.,20.))-.5)+.34*(fbm(p*vec2(38.,70.)+4.)-.5),fr=fract(row),rg=.5-.5*cos(fr*6.283),side=-sin(fr*6.283);
   float wk=.55+.60*fbm(p*vec2(6.,17.)+40.);sl=clamp(sl*.86+(rg*.30-side*.13)*wk-.02,0.,1.3);
   vec3 so=mix(vec3(.115,.082,.058),vec3(.560,.415,.265),sl);so=mix(so,vec3(.480,.385,.240),S(.52,.74,big)*.40);so*=.82+.36*cl2;so*=(.74+.38*S(.05,.34,q0))*mix(1.,mix(1.,.44+.66*S(.0,.50,rg),wk),S(.0,.022,dp));
   float sun1=lk*exp(-max(ot-.30,0.)*.55)*S(.30,.62,fbm(vec2(atan(v.x,-v.y)*3.2,4.))+.12);so*=mix(.72,1.75,sun1);so+=vec3(.46,.29,.11)*sun1*S(.40,.95,sl)*.75;
   so+=vec3(1.,.70,.36)*S(.012,.0,dp)*(.10+.42*sun1);so*=mix(1.08,.68,S(.0,.12,dp));
   // stubble left standing along the rows
-  {float r0=floor(row),st=0.;for(int a=-1;a<=1;a++)for(int b1=0;b1<4;b1++){float ri=r0+float(a),dj=floor(dp/.010)+float(b1);float e1=h(vec2(ri,dj)),e2=h(vec2(ri+40.,dj));if(e1<.42)continue;float dq=(dj+.15+.7*e2)*.010,x1=.08+(ri+.5+.55*(fract(e1*7.)-.5))*(dq+.30)/7.6,y1=bank(x1)-dq,l1=(.007+.011*e2)*(1.+dq*4.);
+  {float r0=floor(row),st=0.;for(int a=-1;a<=1;a++)for(int b1=0;b1<4;b1++){float ri=r0+float(a),dj=floor(dp/.010)+float(b1);float e1=h(vec2(ri,dj)),e2=h(vec2(ri+40.,dj));if(e1<.42)continue;float dq=(dj+.15+.7*e2)*.010,x1=1.50+(ri+.5+.55*(fract(e1*7.)-.5))*(dq+1.)/18.,y1=bank(x1)-dq,l1=(.007+.011*e2)*(1.+dq*4.);
    st=max(st,S(.0013+dq*.004,.0003,seg(p,vec2(x1,y1),vec2(x1+(e2-.35)*.007,y1+l1)))*(.55+.45*e1));}
    so=mix(so,mix(vec3(.430,.340,.215),vec3(.860,.660,.380),sun1),st*.85);}
   // the tree's shadow, falling towards us
