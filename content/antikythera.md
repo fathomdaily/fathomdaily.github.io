@@ -1,73 +1,97 @@
 ---
 title: The Computer That Spent 2,000 Years at the Bottom of the Sea
-dek: Sponge divers thought they had found a heap of dead bodies. Among the statues was a lump of green bronze, and inside it was the sky.
+dek: Almost all the bronze of the ancient world was melted down. One machine escaped, because it sank, and it had the sky inside it.
 field: Technology
 date: 2026-12-23
 word: saros
 cover: antikythera.jpg
 credit: Cover: a diver goes down for sponges and finds a piece of the sky.
 ---
-The diver came up shaking. There were dead people down there, he said. A whole heap of them.
+Almost everything that was ever made of bronze has been made into something else.
 
-It was the spring of 1900. A boat of sponge divers from the island of Symi had been heading for North Africa when a storm forced it to shelter at Antikythera, a scrap of rock between the Peloponnese and Crete. To pass the time, they dived.
+It is a loyal metal, and it will be anything you ask. A goddess can become a cooking pot. The pot can become a hinge, or a handful of coins, or a sword, and each time the fire forgets what it was before. This is why there are so few ancient bronzes in the museums, and so many marble copies of them. Marble makes a poor saucepan. The Greeks filled their cities with bronze people, and we have cooked our dinners in them.
 
-Elias Stadiatis had gone down in a canvas suit and a brass helmet, breathing air pumped by hand from the boat. But what he had seen on the seabed were not bodies. They were statues. Bronze and marble, the cargo of a ship that had gone down in about 60 BC. With help from the Greek navy, the divers spent most of a year bringing them up, in what is often called the first great underwater excavation. It came at a price. One diver died, and two were paralysed by the bends.
+So if you wanted a bronze thing to last for two thousand years, you would have to put it where no one could get at it. You would have to lose it, thoroughly, in deep water.
 
-Among the treasure were some shapeless lumps of corroded bronze and wood. Nobody paid them any attention until 1902, when a visitor to the museum in Athens, the politician Spyridon Stais, noticed that one of them had a gear wheel in it. (Many books credit his cousin Valerios, who ran the museum. The historian Alexander Jones went back to the newspapers of the day, and they name Spyridon.)
+## What Elias saw
 
-A gear like that should not exist. The next machines we know of with anything like its complexity are the astronomical clocks of medieval Europe, about 1,400 years later. Derek de Solla Price, the historian who did most to decode it, compared the discovery to opening a pyramid and finding an atomic bomb.
+In the spring of 1900 a boat of sponge divers from the island of Symi was running for shelter from a storm. They found it at Antikythera, a scrap of rock between the Peloponnese and Crete. When the weather eased they thought they might as well look for sponges.
+
+Elias Stadiatis went down first, in a canvas suit and a brass helmet, breathing air that another man was pumping by hand. He was soon back. There were people down there, he told them, when they had got the helmet off. Dead people, rotting, and horses. A whole heap of them.
+
+The captain, Dimitrios Kontos, decided to see this for himself. He put on the suit and went over the side. When he came up, or so the story goes, he was holding an arm. It was made of bronze.
+
+A ship had gone down there in about 60 BC with a cargo of statues. The marble ones had lain for two thousand years with the sea gnawing at them, and it is easy to see how, in that green light, a man alone at the end of a hose might think what he thought. He had seen what was there. It was a crowd of people. They had been waiting a long time for somebody to come down.
+
+The divers worked through that winter and into the next summer, with the Greek navy standing by, and emptied the ship. It is often called the first great underwater excavation. One man died of it, and two were paralysed by the bends. When you stand in front of the statues in Athens, remember that somebody paid.
+
+## The lump
+
+With the gods and the horses came some lumps.
+
+Nobody was interested in the lumps. They were green, and crusted, and about as handsome as a piece of old bread. They were put to one side. For two years they sat in the museum in Athens while experts gathered round the statues, and as they dried, they began to crack.
+
+In 1902 a politician named Spyridon Stais was visiting the museum, and looked into one of the cracks. There was a gear wheel in it. (Many books credit his cousin Valerios, who ran the museum. The historian Alexander Jones went back to the newspapers of the day, and they name Spyridon.)
 
 ![The largest surviving fragment: a corroded green bronze wheel with four spokes](photos/antikythera-fragment.jpg "The largest surviving piece, with its great four-spoked wheel, in the museum in Athens. Photo: Marsyas, [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/), via Wikimedia Commons.")
 
+You have to know a little history to be properly frightened by that. There were not supposed to be any gears like this one. If you lay out in a row every machine we know of from the past, and walk along the row looking for the next thing as complicated, you will walk past the whole Roman Empire, and past Charlemagne, and past the Vikings. You will not stop until you come to the astronomical clocks of the medieval cathedrals.
+
 !! 1,400 years | The gap before we find another machine this complicated.
 
-## Three clocks that do not agree
+Derek de Solla Price, who gave twenty years of his life to the thing, said that it was like opening a pyramid and finding an atomic bomb.
 
-To see what it was for, you have to feel the problem it solved.
+## The sky does not add up
 
-Ancient people lived by three clocks. The day came from the Sun. The month came from the Moon, about 29.53 days from new moon to new moon. The year, about 365.24 days, brought the seasons. None of them fits neatly into the others. Twelve lunar months come to about 354 days, eleven short of a year. So Greek cities slipped in a thirteenth month every few years, and had to keep careful track of when. Festivals, contracts and the Olympic Games all depended on it.
+What was it for? To answer that you have to feel an old annoyance, one that we have paid other people to feel for us.
 
-The sky is untidy in other ways too. The Moon speeds up and slows down. Eclipses come only when the Moon crosses the right part of its tilted path. Planets seem to stop, and loop backwards.
+The day belongs to the Sun, the month to the Moon, and the year to the seasons, and no two of them agree. The Moon takes about 29 and a half days to come round. Twelve of those make 354 days, and the year is eleven days longer. If you go by the Moon, your harvest festival will slide slowly into the winter. If you go by the Sun, your new moons fall anywhere they like. Every Greek city was forever patching its calendar with an extra month here and there, like a tailor letting out a coat.
 
-The Babylonians had watched all this for centuries, and had found something wonderful in it: whole-number cycles, after which things repeat. In 19 years, the Moon travels round the zodiac 254 times, almost exactly.
+Yet somebody had noticed that the quarrel ends. The Babylonians watched the sky for centuries, and wrote it down, and handed the tablets on, and in the end they saw that if you wait long enough everything comes back into step. In nineteen years the Moon goes round the zodiac 254 times, almost exactly. The heavens do keep a promise. It is only a very long one.
 
-And a ratio of whole numbers is precisely what a pair of gears is.
+Now think of two gears, one with more teeth than the other. Turn them until they are back where they started. That too is two whole numbers, keeping a promise to each other.
 
-> Turn a wheel for the year, gear it to a wheel for the Moon, and arithmetic becomes bronze.
+> Somebody saw that the sky and a pair of wheels were the same idea. It may be the best thing that anyone has ever noticed.
 
-## A box with the sky inside
+## The box
 
-The machine sat in a wooden case about the size of a shoebox, with a handle on the side. Bronze dials covered the front and back, crowded with thousands of tiny engraved letters: a user manual, written on the device itself. What is left is 82 fragments, about a third of the original, holding 30 hand-cut gears.
+It was about the size of a shoebox, in a wooden case, with a handle at the side. There were 30 gears that we know of. Its faces were bronze, and nearly every part of them was covered in tiny Greek letters, which turned out to be the instructions.
 
-You turned the handle to choose a date. Then everything moved together.
+You turned the handle, and time went by.
 
-On the front, pointers showed the Sun and Moon against the zodiac, and probably the five known planets. A little ball, half silver and half dark, turned to show the phase of the Moon.
+On the front, a Sun and a Moon went round the zodiac, probably with the five planets that people knew. A little ball, half silver and half dark, rolled over to show how much Moon there would be tonight. On the back were two spirals. One counted out the nineteen years, and had a small dial inside it for the great games, so that the owner could look up in the same instant the position of the heavens and the year of the next Olympics. (There was no reason to be solemn about it. We keep both on our telephones.)
 
-On the back were two spirals. The upper one was a calendar of 235 lunar months, which is almost exactly 19 years. The pointer had a pin that followed the spiral groove, like the needle of a record player, so that a very long cycle could fit on a small face. Inside it sat a dial for the athletic games: Olympia, Nemea, the Isthmus, Delphi, and two smaller festivals.
+The other spiral was the dark one. Eclipses, too, have their promise: after 223 moons, a little more than eighteen years, they come round again in the same order. This is called the saros. Along the spiral, here and there, small marks gave warning. In this month the Sun may go out, at this hour.
 
-The lower spiral foretold eclipses. After 223 lunar months, a little over 18 years, the Sun, Moon and Earth return to nearly the same arrangement, and eclipses repeat. This cycle is called the saros. Marks in the cells warned of a possible eclipse of the Sun or Moon, and gave the hour.
+And because the saros runs over by about eight hours each time, the maker had added one more dial, a very small one, which did nothing but tell you to add eight hours, or sixteen, or none. I find that little dial more moving than all the rest. Nobody would have complained if it had been missing. Somebody could not have slept.
 
-There was one snag. The saros is about a third of a day too long, so each repeat falls some eight hours later. The makers added another small dial, just to tell you whether to add nothing, eight hours or sixteen. It is a correction built on top of a correction.
+## A pin in a slot
 
-## The trick with the pin
+The Moon is not steady. It hurries through one part of its path and dawdles through another. A handle turns evenly, and so do gears. How do you teach a wheel to hesitate?
 
-The cleverest part is almost hidden. How do you make a steady handle move a Moon that is never steady?
+He took two gears of the same size and placed one on top of the other, with their centres about a millimetre apart. (I say "he". We don't know.) On the lower one he set a pin, and in the upper one he cut a slot for the pin to ride in. As they turn together, the pin slides a little inwards, and then a little outwards, and the upper wheel, gently, falls behind and catches up. If you watched it you would swear that it was thinking.
 
-The maker took two gears with the same number of teeth and set their centres about a millimetre apart. A pin on the first gear rides in a slot on the second. As they turn, the pin slides back and forth along the slot, and the second gear gently speeds up and slows down. It is the theory of the astronomer Hipparchus, translated into metal.
-
-Then the whole assembly was mounted on a larger wheel that goes round once in about nine years, because the place where the Moon runs fastest also drifts slowly around the sky. Gears, riding on gears, about a hundred years before the birth of Christ.
+Then, since the place where the Moon hurries also moves around the sky, about once every nine years, he mounted the whole arrangement on a larger wheel, and let that turn too. All this was about a hundred years before the birth of Christ. It was then closed up inside the box, where the customer would never see it.
 
 :::heavens
 
-## The same object, seen five times
+## Learning to look
 
-What changed over the next century was not the machine. It was the instruments used to look at it.
+It took us a century to find that pin. The machine lay in its case in Athens and did not change. We had to become the sort of people who could see it.
 
-First there were only eyes, and a philologist, Albert Rehm, who read a 19 among the letters and guessed that it was an astronomical calculator. Then came X-rays. Price spent two decades on the fragments, and with the radiologist Charalambos Karakalos he counted hidden teeth and found the Moon's 254 to 19. Then Michael Wright, a curator from London's Science Museum, proved that parts of Price's model were wrong, and built working replicas of his own.
+First there were only eyes. A scholar of old languages, Albert Rehm, made out a number, 19, among the letters, and guessed what it meant. Then there were X-rays, and Price with the radiologist Charalambos Karakalos, counting the teeth of wheels that were still locked inside the stone. Then there was a curator from London, Michael Wright, who proved that Price had been wrong about a good deal, and did it by making the thing himself, in his own workshop, by hand. In 2005 an eight-tonne scanner was brought into the museum, since the fragments were too weak to go out to it, and thousands of letters that nobody had read since the ship went down came up out of the dark. The Moon's pin was understood the next year, and the games two years after that. In 2021 a team in London proposed how all five planets might have been driven, from two numbers in the inscriptions.
 
-In 2005 an eight-tonne X-ray scanner was brought into the museum, because the fragments were too fragile to travel to it. It showed words nobody had read for two thousand years. Tony Freeth and his colleagues decoded the Moon's pin and slot in 2006, and the calendar and the games in 2008. In 2021 a team at University College London used two inscribed numbers, 462 for Venus and 442 for Saturn, to propose how all five planets might have been driven.
+And then a machinist called Chris Budiselic, who was building a copy for his YouTube channel, measured the row of tiny holes beneath a broken ring. Two astronomers in Glasgow, whose usual business is ripples in space, worked out how many holes there must have been before it broke. There were most likely 354, the days of a year of moons. They had been placed with an average error of 0.03 millimetres. That is less than half the thickness of a hair, and there was nothing to do it with but a hand.
 
-The latest instrument was statistics. Chris Budiselic, a machinist who builds a replica on his YouTube channel, Clickspring, measured the holes beneath a broken ring on the front. Two gravitational-wave astronomers in Glasgow analysed the measurements. The full ring most likely had 354 holes, one for each day of a lunar year, and not the 365 most people had expected. The holes had been placed with an average error of about 0.03 millimetres. By hand.
+## The one that sank
+
+I said that somebody could not have slept. I wish I knew who it was. The lettering is in the style of about 150 to 100 BC. The workshop may have been on Rhodes, or in Corinth, or in Epirus. There is no name on it anywhere.
+
+But this was not a first attempt. Nobody gets the Moon right to a millimetre on a first attempt. There must have been others before it, clumsier ones, and a teacher, and a teacher's teacher. Cicero writes of such devices as things that a cultivated man might have seen. There may have been a shelf of them. And each of the others stayed safely on land, was loved, was inherited, broke, and could not be mended, because the man who could mend it had died. Then one day somebody weighed it in his hand and thought about the price of bronze.
+
+We like to believe that knowledge is a staircase, and that we are standing at the top of it because we have climbed. This one goes up, very high, in the dark, and then there are no more stairs. It might have been a war. It might only have been an old man in a workshop, with no apprentice, putting down his file.
+
+The sea kept one. It was not taking care of it. It broke it into eighty-two pieces and ate two thirds of it. But it did not know what bronze was worth, and so it left us the rest.
 
 ## What people get wrong
 
@@ -78,14 +102,6 @@ The latest instrument was statistics. Chris Budiselic, a machinist who builds a 
 **That it came from nowhere.** Cicero describes devices like it, made by Archimedes and by Posidonius of Rhodes. What is missing is the survivors.
 
 **That it was perfectly accurate.** Hand-cut triangular teeth are not precise, and the pointers would have wandered. The genius is in the design.
-
-## What nobody knows
-
-We do not know when it was made. Its eclipse dial seems to count from the spring of 205 BC, but that may be a starting point chosen from the past. The style of the lettering suggests 150 to 100 BC, give or take. We do not know where, either. Rhodes, Corinth and Epirus all have supporters. One suggestion is that it was made on Rhodes for a customer from north-western Greece.
-
-The hardest question is why it led nowhere. Perhaps it was never the beginning of anything. Perhaps it was the high point of a craft handed down in workshops, and then one day not handed down.
-
-Bronze is valuable, and it melts. A broken machine becomes a pot, or a coin, or a sword. This one escaped for a single reason: the ship carrying it sank. We tend to think of knowledge as a staircase, each age a little higher than the last. The lump in Athens suggests that people can climb a very long way, and then the stairs can disappear.
 
 ## Timeline
 

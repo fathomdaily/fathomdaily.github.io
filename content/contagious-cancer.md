@@ -1,99 +1,103 @@
 ---
 title: The Dog That Died 6,000 Years Ago and Is Still Alive
-dek: A cancer is supposed to die with its host. That's the deal. In a few animals, it broke the deal.
+dek: It had a short dark coat and probably lived in Asia. A little of it has been travelling ever since.
 field: Biology
 date: 2026-12-23
 word: allograft|allografts
 cover: contagious-cancer.jpg
 credit: Cover: one dog, echoing outward. Every ring is another body it has lived in.
 ---
-Somewhere tonight, part of a dog that died thousands of years ago is still alive. It is still growing.
+There was once a dog, and part of it is still alive.
 
-The proof came from two tumours. In 2014 a team led from Cambridge read their DNA. One came from a camp dog in Australia's Northern Territory. The other came from a cocker spaniel in Brazil. Two animals, two continents, no close relation.
+We know a surprising amount about it. It was of medium size, and its coat was short and dark. It looked something like a husky. It lived, probably, in Asia, about six thousand years ago, when there were already fires to lie beside, and people who threw bones. It must have had a voice, and a smell, and a place where it liked to sleep. It may have had a name, though if it did, the language that the name was in has gone too.
 
-The tumours belonged to each other. They shared an enormous set of the same mutations. And neither matched the dog it was growing on.
+At some point in its life, a cell in its body made a mistake in copying itself, and began to grow.
 
-Work backwards from that and you arrive somewhere strange. The cells did not begin in the Australian dog, or in the Brazilian one. They came from a third dog, which lived and died thousands of years ago. One of its cells never did. That cell is still dividing. It has been passed from animal to animal, mostly during mating, in an unbroken chain, and it has crossed oceans on ships.
+That is an old, sad story, and it generally has one ending. The dog gets thin, and one day does not get up. The cancer has won, and because it has won, it dies. It is the stupidest victory in nature. It burns down the only house it has.
 
-A cancer normally dies with its host. That's the deal. This one broke the deal, and it turns out that it is not alone.
+And the dog did die. But some of those cells were not at home that day.
 
-## How a tumour becomes a creature
+## Two strangers
 
-Three facts you half know already collide here.
+In 2014, scientists in Cambridge read the genes of two tumours. One had been taken from a dog in an Aboriginal community in the north of Australia, and the other from a cocker spaniel in Brazil.
 
-The first is that cancer is a disease of the cell. A tumour is a clone: one cell breaks the rules on dividing, and its descendants crowd out everything around them. Nothing about it strictly needs the rest of the body.
+The two dogs had nothing to do with one another. They were not related, and they lived on opposite sides of the world. A tumour is made out of the body that it grows in. So the spaniel's should have matched the spaniel, and the camp dog's should have matched the camp dog.
 
-The second is that cells can outlive the body they came from. Cells taken from Henrietta Lacks in 1951 are still growing in laboratories all over the world.
+Neither did. They matched each other.
 
-The third is what normally keeps us safe. Almost every cell in your body carries molecules on its surface that act like an identity card. Your immune system checks them. It is why a transplanted kidney must be matched, and it is why cancer is not catching. A transplant from another member of your own species is called an allograft. A stranger's tumour cell is a tiny allograft, and it is destroyed.
+Think what that means. The lump on that spaniel was not a part of the spaniel. It belonged to somebody else. And as the scientists worked backwards through the long list of its mutations, like people reading the stamps in an old passport, they came at last to its owner, who had been dead for thousands of years.
 
-Now put the three together. A tumour already copies itself without end. If it can also get past the identity check, it stops being only a disease. It becomes a parasite, made of dog.
-
-> It is a billion years of evolution running backwards in one cell: from part of an animal to a creature living alone.
-
-There is a neat way to test for it. Read the DNA of the tumour, and the DNA of the animal. In an ordinary cancer they match, apart from the mutations. In a contagious one, the tumour's DNA is a stranger's.
+It had gone from dog to dog, mostly when they mated, a few living cells rubbing off from one on to the next. It had been at it, very likely, since before the pyramids. All the dogs that had ever carried it had grown old and died, and it had stepped off each of them in time, like a man changing horses.
 
 :::jump
 
-## The dog
+## Why this does not happen
 
-The illness is called canine transmissible venereal tumour, or CTVT. In the 1870s a Russian vet, Mstislav Nowinsky, showed that it could be transplanted from one dog to another, a century before anybody understood what that meant. The proof that it was a single ancient clone came in 2006.
+It should be impossible, and it is worth knowing why, because the reason is on your side.
 
-From the tumour's DNA, scientists have sketched the dog it came from. It was probably of medium size, with a short, dark coat, and closest to today's malamutes and huskies.
+A cancer cell is a cell that has stopped listening. All through your life, some trillions of cells have agreed to do what is good for you and not for themselves, to grow only when they are told to, and to die when they are asked. It is the oldest and largest act of cooperation that you will ever be part of. A tumour is what happens when one of them resigns.
 
-You may have read that it is 11,000 years old. That was the first estimate. In 2019 a study of 546 tumours from around the world revised it to somewhere between about 4,000 and 8,500 years. For most of that time it seems to have stayed in one part of the world, probably Asia. Then, within the last 2,000 years or so, it went everywhere. It reached the Americas about 500 years ago, with European ships, and its family tree still follows the old trade routes.
+But even a cell that has resigned carries your papers. Nearly every cell you have wears a set of molecules on its surface, like an identity card, and there are guards who go round and check them. This is why a kidney has to be matched before it can be given. A piece of one body placed in another of the same kind is called an allograft, and without help the guards will destroy it. If a stranger's cancer were to get into you, it would only be a very small allograft. It would be dead in days.
 
-It is not a killer, as a rule. Many dogs begin to fight it off after some months, and it responds very well to chemotherapy. A well-behaved parasite does not destroy its home.
+So to do what that dog's cell did, two things are needed. You have to refuse to die. Others have done that. Some cells taken from a woman named Henrietta Lacks in 1951 are growing in laboratories to this day, all over the world, long after her funeral. And then you have to get past the guards.
 
-## The devils
+> It is a billion years of evolution running backwards in one cell: from part of an animal to a creature living alone.
 
-Tasmanian devils bite each other's faces, over mates and over food. For a cancer, it is a perfect delivery service.
+## The well-behaved lodger
+
+It is known as canine transmissible venereal tumour, which is no name for anything so old. A Russian vet, Mstislav Nowinsky, was passing it from dog to dog in the 1870s without having any idea what he had in his hands. For a long time it was a standard tool in cancer laboratories. Nobody stopped to ask whose it was.
+
+It lived quietly for most of its life, in one part of the world. Then, within the last two thousand years, it began to travel. It went where people went, because dogs do. About five hundred years ago it crossed the Atlantic, in the hold of some European ship or on its deck, and if you draw its family tree on a map today, what you have drawn is the old trade routes. We were carrying silk, and pepper, and slaves, and gods. The dog was carrying the dog.
+
+And it had learned some manners on the way. It rarely kills. In many dogs it grows for some months, and then the guards wake up and begin to push it back, and a vet can usually cure it. It had burned down one house, a long time ago. It does not seem to do that any more.
+
+## The young ones
+
+For most of a century scientists thought that the dog was a freak, the only time that this had ever happened. Then, in 1996, a photographer in the north-east of Tasmania saw some devils with something wrong with their faces.
 
 ![A healthy black Tasmanian devil standing in long grass](photos/tasmanian-devil.jpg "A healthy Tasmanian devil, on its best behaviour. Photo: JJ Harrison, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), via Wikimedia Commons.")
 
-In 1996 a photographer in the north-east of Tasmania took pictures of devils with terrible facial tumours. The disease began in a nerve-sheath cell of one female devil. It is almost always fatal, because the animals can no longer eat. Devil numbers have fallen from a peak of about 53,000 to around 17,000, with much worse losses in some places.
+Tasmanian devils bite. They bite over food, and over love, and mostly on the face. One female, whom nobody ever saw, had a tumour there, and somebody bit her, or she bit them. It was all it needed. Her cancer is new to this, and has no manners whatever. The tumours grow until the animal cannot eat. There were once about 53,000 devils, and there are now about 17,000, and in some places there are hardly any left to make the noise that gave them their name.
 
-Then came the shock. In 2014 a second contagious cancer was found in the same species. It had started separately, in a male. Two in one small animal, within twenty years, when none had ever been recorded there before.
+In 2014 they found a second one, a different cancer, from a different devil, a male. It had happened twice, on one island, in twenty years.
 
-## The clams
+Why there? An island is a small place. The devils have been marrying their cousins for a long time, and their papers have come to look very much alike. The guards look at a stranger's cell and see somebody they nearly know. And the first of the two cancers has another trick. It has simply put its card away, and shows nothing at all. The card is not lost, only hidden, and there are people trying to teach the devils' guards to be suspicious of anyone who will not show one.
 
-The third case is the one almost nobody has heard of. Since the 1970s, soft-shell clams on the east coast of North America have suffered from something like leukaemia, which turns their clear blood milky. For decades people suspected a virus.
+They may not need to be taught. In 2008 many experts thought that the devils were finished. But some have hung on. The females have begun to have their young at the age of one, before the disease can find them. Something in the genes of their guards is changing. One forecast has them settling at around 12,000. It is too soon to be sure, but it may be that we are watching the beginning of a long marriage, as somebody might have done in Asia, six thousand years ago, if they had been looking at the dogs.
 
-In 2015 Michael Metzger and Stephen Goff showed that the clams were catching each other's cells. There was no mating and no biting. The animals filter seawater for a living, and the cancer was drifting in it.
+## The sea
 
-Since then, at least eight such lines have been found in clams, mussels and cockles. One has even jumped between species. The one in soft-shell clams is at least 200 years old.
+And then there were the clams.
 
-## Getting past the guards
+Along the east coast of North America, since the 1970s, people had been finding soft-shell clams whose clear blood had turned to milk. It was a sort of leukaemia. In 2015 two scientists, Michael Metzger and Stephen Goff, read its genes. It did not match the clams.
 
-How do they avoid the immune system? It seems to take several tricks at once.
+Clams do not bite, and hardly touch one another. They sit in the mud, and drink the sea and let it go. The cancer was in the water. One animal had shed it, and it had drifted, alone, a single cell in the cold salt dark, until somebody breathed it in.
 
-They hide the card. The first devil cancer simply stops displaying its identity molecules. The genes are not lost, only silenced, and in the laboratory they can be switched back on. That is one of the hopes for a vaccine.
+They have found at least eight of these by now, in clams and mussels and cockles. One had crossed from one species into another. Every time that somebody has gone to look, there has been one more. We used to say that this thing had happened once. We may only have meant that we had looked once.
 
-They choose their hosts well. Devils live on an island and are unusually alike, so a stranger's cells look nearly like their own. The first dog also seems to have come from a small, inbred population. The early jumps may have been almost like moving between relatives.
+## Us
 
-And they arrive by quiet doors, such as wounds, where they can dampen the body's defences around them.
+You will want to know, and it is a fair question. The answer is no. You can sit with someone who has cancer, and hold them, and wash them, and sleep beside them, and you will not catch it. Your papers and theirs are too different, and your guards are very good.
 
-## Could it happen to us?
+But I promised you the whole story, and there have been accidents. A German surgeon in the 1990s cut his hand while he was removing a tumour, and five months later there was a lump in that place, and it was his patient's. It was taken out, and two years later he was well. It has happened, very seldom, with a donated organ. It has happened, more seldom still, between a mother and the child she was carrying.
 
-You cannot catch cancer by caring for someone. Humans are too varied, and our immune systems too good at spotting strangers. But "never" would be wrong. There have been accidents.
+And in 2013 some doctors in Colombia had a patient whose own guards had been destroyed by HIV, and who was dying of tumours that they could not understand. The cells were too small. They were cancer, without question, but they were not human. It took months to find out whose they were. The man had a tapeworm, and it was the tapeworm that had cancer.
 
-In the 1990s a German surgeon cut his palm while removing a tumour from a patient. Five months later a lump three centimetres wide had grown in exactly that spot. Genetic tests showed that it was the patient's cancer. It was cut out, and two years later he was well.
+I do not know what to do with that except to tell it to you.
 
-Donated organs have occasionally carried a hidden cancer. Very rarely, a mother has passed one to her unborn child.
+These were all dead ends. The cancer had stepped off one horse, and there was not another. It is what makes the dog so extraordinary.
 
-And in 2013 doctors in Colombia were baffled by a man with untreated HIV, whose tumours were made of cells far too small to be human. After months of work the answer came back. The cells belonged to a tapeworm. His parasite had developed cancer, and the cancer had spread through him.
-
-These were accidents, though, and they ended where they began. The dog's cancer is something else: the oldest allograft we know of, a line of cells that has made travelling its way of life.
-
-## What nobody knows
-
-Are the devils doomed? In 2008 many experts thought so. Since then some populations have held on. Females have begun to breed at one year old, before the disease can reach them, and immune genes are changing. One model expects numbers to level off at about 12,000. Other scientists think it is too soon to relax.
-
-How common is this? Before 1996, the honest answer was "once, in dogs". Then came the devils, twice, and then the clams, again and again. Perhaps it needs a rare coincidence. Or perhaps we had never looked, and the sea is full of it.
+## Good dog
 
 !! 2 million | Mutations in the dog's cancer. A typical human tumour has thousands.
 
-And there is the mystery written inside the dog's cancer itself. Some of its oldest mutations were left by a cause that has never been seen in any other cancer. Scientists call it Signature A. Something in the world of those early dogs damaged that DNA for a long time, and then it stopped. Nobody knows what it was. It is a fossil of a vanished poison, kept in a cell that is still alive.
+It has been copied so many times now that there is hardly a page of it without a mistake. It could not make a dog again. It has no eyes, and no voice, and it has forgotten how to do nearly everything except go on.
+
+But in among the mistakes there is one more thing. The oldest of them have a particular pattern, a kind of scar, which has never been seen in any other cancer in any other animal. Something did that. There was something in the world of those early dogs, in the food, or the smoke, or the light, that went on damaging them for a long time, and then stopped. The scientists have named it Signature A, and they do not know what it was. No person remembers it. It is written down in only one place.
+
+So there it is. Somewhere tonight there is a dog asleep in a doorway, in Mumbai or Quito or Darwin, and there is a small lump on it, which will probably go away. And in the lump is what remains of another dog, one that was warm once and lay beside a fire, and perhaps came when it was called.
+
+It is still following us about. They do that.
 
 ## Timeline
 

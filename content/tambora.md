@@ -1,101 +1,107 @@
 ---
 title: The Volcano That Cancelled Summer
-dek: In 1815 a mountain in Indonesia blew its top off. A year later it snowed in June in New England, and four bored people on a wet holiday invented a monster.
+dek: In 1815 a mountain blew up in Indonesia, and the world lost a summer. Hardly anyone ever learned its name. This is about them, and about one word.
 field: Climate
 date: 2026-12-25
 word: taintu
 cover: tambora.jpg
 credit: Cover: a hand made of ash, holding back the light from a field on the other side of the world.
 ---
-On 5 April 1815, the British in Java heard cannon fire. They sent out soldiers and boats to find the battle. There wasn't one.
+Somebody once held out a hand, and asked what it was called.
 
-Five days later the guns came back, louder. They were heard in Sumatra, 2,600 kilometres away. That is like hearing a noise in Istanbul from your bed in London. Then ash began to fall, and the day went dark.
+It must have happened more or less like that. It was in the first years of the nineteenth century, on the slopes of a mountain in Indonesia. We don't know who was asking, though he had a pen, and would hand his list to the British. We don't know who answered. But you can see how it went, because it is what everybody does when they have no language in common. You point to your foot. You hold up one finger, and two, and three. You point at the sky, and lay your head on your hands and close your eyes. And the other person laughs, and says the word, and says it again, slowly, while you spell it as well as you can.
 
-It was a mountain called Tambora, on the island of Sumbawa, east of Bali. It had just begun the biggest eruption in recorded history.
+You hold out your hand.
 
-Within two years there was snow in New England in June, famine in Switzerland, and a teenager on Lake Geneva writing a book about a monster. Hardly any of the people caught up in it ever heard the mountain's name.
+*Taintu*, said the other.
 
-Hold on to one word before we go: *taintu*. We will need it at the end.
+It went down on the list, between other words. Then the visitor went away, and the people of Tambora went back to their honey and their horses. They were traders. Their language was not like that of any of their neighbours. In it, the word for God sounded very much like the word for father.
 
-## A mountain loses its head
+Keep that hand in mind. We are going to go a long way from it.
 
-Tambora had stood about 4,300 metres tall. When it was over, it stood at about 2,850. The top had not simply been thrown away. So much molten rock had poured out from underneath that the summit fell into the hole.
+## Guns
+
+On 5 April 1815, the British in Java heard cannon fire. They thought that somebody was attacking, or that a ship was in trouble, and sent out soldiers and boats to look. The sea was empty.
+
+Five days later the guns began again. This time they were heard in Sumatra, 2,600 kilometres off, which is as if you lay in bed in London and heard a noise in Istanbul. Then a fine grey powder began to come down, and the day went out like a lamp.
+
+It was the mountain, on the island of Sumbawa. It was the greatest eruption in the whole of written history. Tambora had stood about 4,300 metres high, and when the smoke cleared it was 2,850. So much had poured up from below that the top had nothing left to stand on, and it fell in.
 
 ![A vast round crater seen from directly above, half in sunlight and half in deep shadow, with grooved green slopes around it](photos/tambora-nasa.jpg "What is left of the summit, seen from the International Space Station in 2009. The hole is about six kilometres wide. Photo: NASA.")
 
-About 150 cubic kilometres of ash and rock came out. Burning clouds ran down the slopes to the sea. More than ten thousand people died at once, and many more afterwards, because ash had buried the fields and spoiled the water. A careful estimate is 71,000 dead on Sumbawa and the island next door. Some put it higher.
+More than ten thousand people were dead by the next day. The rest had it worse. The ash lay on the fields so that nothing could grow, and it lay in the wells. When word reached the British of what was happening, they sent a ship with rice, under a lieutenant named Owen Phillips. He landed, and rode across the island, and reported "extreme misery". By the side of the road he saw "the remains of several corpses". The villages were almost empty. The people had gone to look for food.
 
-That would be the whole story, if the mountain had not also reached the sky.
+A careful estimate is that 71,000 died, there and on the island next door. Some say more. Their neighbours counted what they could. The people of Tambora itself did not have to be counted.
 
-## Ash falls. Sulphur stays.
+## What went up
 
-Here is the surprise. The ash did not steal the summer. It is only powdered rock, and rock falls. Most of it was down within weeks.
+Most of what a volcano throws at the sky comes down again. Ash is only rock, ground very small, and within a few weeks it had fallen and been swept from the doorsteps.
 
-The thief was a gas. Tambora breathed out more than fifty million tonnes of sulphur dioxide, and its plume was tall enough to push it into the stratosphere, the calm, dry layer above the weather. Up there it turned into a mist of tiny acid droplets, each far thinner than a hair, and just the right size to bounce sunlight back into space.
+But the mountain had also let out its breath, more than fifty million tonnes of a gas called sulphur dioxide, and it had done it so violently that the gas went up through the clouds, and through the place where weather ends, and into the high thin calm above. There it became a mist. The drops of it were so small that they could not fall, and there is no rain up there to bring them down. They hung in the light. Then, very slowly, they began to spread, away from the equator and towards both ends of the Earth.
 
-And above the weather there is no rain to wash it out.
-
-> It was not a cloud across the Sun. It was a very thin pair of sunglasses, and the whole planet had to wear them.
-
-Where the volcano stands matters too. High in the stratosphere, the air rises slowly over the tropics and drifts towards both poles. So a volcano near the equator can veil the entire Earth, while one in the far north mostly spoils things for its neighbours.
+> It was not a cloud across the Sun. It was a veil, so fine that nobody noticed being given it to wear.
 
 :::veil
 
-The droplets take about a year to thin out. Tambora erupted in April 1815. The summer it ruined was the next one.
+People did notice the evenings. The high mist reddened the sunsets, and painters used more red. You can still see it in their pictures.
 
 ## Half a degree
 
 !! 0.5 °C | Roughly how much the northern summer of 1816 cooled, on average. It sounds like nothing.
 
-But nobody lives in an average. England had its coldest July in a record that goes back to 1659. Parts of western Europe were three degrees colder than usual, and it rained as if it had been paid to.
+Nobody has ever lived in an average, though. People live in Vermont.
 
-In New England the trouble was not steady cold. It was ambush. Warm days would lull the farmers into planting, and then the frost came back: in May, in June, in July, in August. On 6 June it snowed in Albany. Two days later, one town in Vermont reported snow eighteen inches deep. People called the year "Eighteen Hundred and Froze to Death".
+In Vermont, the spring of 1816 came late but it came, and the farmers planted. Then there were warm days, which was the cruel part. On 6 June it snowed in Albany. Two days afterwards one town in Vermont had snow eighteen inches deep, over the young corn, and over the leaves on the trees. They waited, and planted again, and there was a frost in July. They planted what they had left, and there was a frost in August. It was not that it was cold. It was that it kept seeming to be over.
 
-Crops can put up with a cool summer. They cannot put up with being murdered once a month.
+They called that year Eighteen Hundred and Froze to Death, which is a joke, and you can hear what kind. Then a great many of them loaded their wagons, and went west, and did not come back.
 
-So thousands of families gave up and went west, to Ohio and beyond. In Europe, the price of bread climbed and people rioted. Switzerland had its last great famine. One historian called it the last great subsistence crisis of the Western world.
+England had its coldest July since anyone had begun to keep a record, and the record began in 1659. In France, and in the German states, it rained until the grain rotted where it stood. Bread went up, and there were riots. Switzerland had the last great famine of its history.
 
-In Asia, the thing that broke was the rain. Hundreds of millions of people lived by the monsoon, and the monsoon lost its rhythm. In India the rains came late, after a drought, and then they came as floods. In Yunnan, in the south-west of China, cold winds and heavy rain ruined one rice crop after another, and people starved.
+And in Asia the rain itself lost its way. Hundreds of millions of people were waiting for the monsoon, as they did every year, as they would for the visit of a rich relation. In India it came late, when the ground had already cracked, and then it came all at once and drowned what was left. In Yunnan, in the south-west of China, there were cold winds over the rice, for one harvest after another, and people starved in a country that had always fed them. We remember a lost summer because the people who lost it kept diaries that we can read. It was a lost monsoon as well, and hardly anyone has given that a name.
 
-The West remembers a lost summer. Much of Asia lost its harvest too, and hardly anyone gave that a name.
+## A wet week in Switzerland
 
-## The worst holiday in literature
+One household had nothing to complain of but the weather.
 
-In June 1816, some young English people had taken houses by Lake Geneva. One was Lord Byron. With him were his doctor, John Polidori, the poet Percy Shelley, and Mary Godwin, who was eighteen, and would soon be Mary Shelley.
+They were young, and English, and had taken houses for the summer beside Lake Geneva. There was Lord Byron, who was running away from a scandal, and his doctor, John Polidori, whom he teased. There was the poet Percy Shelley, and with him was Mary Godwin, who was eighteen years old, and had already lost a child. It rained every day. They sat by the fire in June, and read each other ghost stories out of a book. When they had finished the book, Byron said that each of them should write one.
 
-It rained, and rained. They stayed indoors and read each other ghost stories. When those ran out, Byron said that they should each write one.
+The two great poets got bored and gave it up. The doctor took a scrap that Byron had thrown away, and made out of it a pale nobleman with excellent manners who lived on blood. Every vampire since then, Dracula too, is a relation of his.
 
-The two famous poets soon got bored and gave up. Mary did not. Her story became *Frankenstein*. The doctor borrowed a scrap that Byron had thrown away, and turned it into *The Vampyre*. Until then, a vampire had been a bloated thing that crawled out of a village graveyard. Polidori gave him a title, good manners and a pale face. Dracula is his descendant.
+Mary could not think of anything. They asked her every morning, and every morning she had to say no. Then one night she lay awake, and saw it: a student kneeling beside the thing that he had put together, and the thing opening its eyes.
 
-So one wet week produced both of our favourite monsters. The weather should have had a share of the royalties.
+She wrote a book about something made by accident and by pride, that goes out into the world and does harm, and is hated by people who have no idea where it came from. It has always been taken for a book about science. I sometimes think that the weather got into it.
 
-## How far does the thread go?
+## The thread
 
-It is tempting to keep pulling.
+It is a pleasure to go on pulling at a thread like that, and people do.
 
-In Mannheim, in 1817, Karl Drais rode out on a wooden machine with two wheels, pushing himself along with his feet. It was the ancestor of the bicycle. Oats had become very expensive, and so had horses. Was that why he built it? Perhaps it helped. But he had been trying to build a carriage without horses for years before the mountain went up.
+In the summer of 1817, in Mannheim, Karl Drais went for a ride on two wheels joined by a plank, pushing himself along with his feet. It was the first ancestor of the bicycle. Oats had become terribly dear, so horses had too, so that is where the bicycle comes from. It is a charming idea, and may be partly true. But he had been trying to build a carriage without a horse for years before that.
 
-In 1817, after the broken monsoon, a deadly cholera spread out from Bengal and went on to travel most of the world. In Yunnan, farmers who had lost their rice turned to growing opium. Some historians draw a line from Tambora to both. Others say that we are fitting a wonderful villain to crimes that had several culprits.
-
-Both are worth hearing. A volcano can load the dice. It does not throw them.
+And in the same year, after the broken monsoon, cholera came out of Bengal and began to walk around the world. In Yunnan, farmers who had lost their rice began to grow poppies, for opium. Did the mountain do that? Some historians say so. Others say that every one of these things had many parents, and we have only noticed the famous one. They may be right. It is the trouble with a really large villain. After a while you find his fingerprints on everything, even your own cup.
 
 ## Nobody knew
 
-This may be the strangest part. While it was happening, nobody could explain it. People blamed sunspots, icebergs, earthquakes and God. The farmer in Vermont and the baker in Zurich had never heard of Sumbawa.
+What strikes me most is that they never found out.
 
-Benjamin Franklin had come close. In the 1780s he had wondered whether a dry fog, perhaps from a volcano in Iceland, had brought a bitter winter. It was well into the twentieth century before scientists tied 1816 firmly to Tambora. The proof was in the ice. Snow that fell on Greenland and Antarctica in those years still holds a layer of the mountain's sulphur, at both ends of the Earth.
+They asked. They asked all through that summer, in churches and in learned societies. There were spots on the Sun that year which you could see with the naked eye, and some people blamed those. Others blamed icebergs, or earthquakes, or God. Benjamin Franklin had once wondered in print whether smoke from a volcano in Iceland might have caused a bitter winter, but he was dead, and hardly anyone remembered it. The farmer standing in the snow in his corn, the mother in Zurich with no bread, the eighteen-year-old by the window: not one of them ever connected it with an island whose name they had never heard. They thought that it was their own bad luck. They lived the rest of their lives, and told their grandchildren about that year, and never knew who had done it.
 
-## The hand
+It was well into the twentieth century before it was proved. The mist did come down in the end. It fell with the snow on Greenland, and it fell with the snow on Antarctica, and it is there now, a thin sour line in the ice at both ends of the Earth, in the snow of the same years.
 
-People lived on the slopes of that mountain. They traded in honey, horses and sandalwood. They had a language of their own, quite unlike those of the islands around them.
+There is another such line just below it. Six years or so before Tambora, late in 1808, some other mountain in the tropics blew up with enormous force. It must have been a dreadful thing. Nobody has any idea which one it was.
 
-A British word list, made before the eruption, is nearly all we have of it. It has numbers, parts of the body, the everyday things you ask a stranger to name when you point. The word for *hand* was *taintu*.
+It will happen again, of course. One estimate says that there is about one chance in six, in this century. That is a roll of a die. And there are serious people who wonder if we should do it ourselves, on purpose and by the spoonful, and send up a little sulphur to cool a world that has grown too warm. It would probably work. By about half a degree, perhaps, on average.
 
-In 2004, archaeologists dug into a gully on Tambora, through three metres of ash and pumice, and found a house. There were bowls in it, and pots. There was a woman in the kitchen. Her hand lay beside some glass bottles, melted by the heat.
+## The house
 
-We remember 1816 for what happened to the weather, to Europe, to Mary Shelley. But the thread has another end. A whole people held it, and all that is left of their speech is a short list of words.
+In 2004, some archaeologists were digging in a gully on the side of the mountain. They went down through three metres of ash and pumice, and came to a house.
 
-*Taintu*. Now you know one.
+It was as it had been left. There were bowls in it, and pots. There was a woman there, in her kitchen. Beside her there were some glass bottles, which had melted in the heat, and beside them was her hand.
+
+She may have been too young to have met the visitor with the list. She may have known the one who answered him. It does not matter. We have a few dozen words of what she spoke, which some stranger wrote down one afternoon because he was curious, and that is all there is, and all there is ever going to be. Nobody has sung in that language for two hundred years, or called anybody in to eat.
+
+But we have the numbers, up as far as they were asked for. We have foot, and blood, and night, and sleep. We have God and father. And we have that.
+
+You can say it, if you like. Hold it out in front of you, and look at it. *Taintu*.
 
 ## What people get wrong
 
@@ -106,16 +112,6 @@ We remember 1816 for what happened to the weather, to Europe, to Mary Shelley. B
 **The whole world froze.** Some places had a fairly normal year. The damage came from sudden frosts and endless rain in particular places at the worst possible time.
 
 **Tambora did it alone.** The world was already chilly. Another great volcano had gone off about six years before, and the Sun was going through a quiet spell. Tambora was the last push.
-
-## What nobody knows
-
-We do not know which volcano that was. Late in 1808, something in the tropics threw up perhaps half as much sulphur as Tambora. It is there in the ice, at both poles. Somewhere a mountain blew up with enormous force, and nobody has worked out which one.
-
-We do not know how much of the rest to blame on the mountain. The cold, yes. But one study found that Europe might have had its rain anyway. As for the cholera and the bicycle, people are still arguing.
-
-And we do not know when it will happen again. One estimate puts the chance of an eruption this size at about one in six this century. That is a roll of a die.
-
-Meanwhile, some people wonder whether we should do it on purpose: spray a little sulphur up there to cool a warming world. It would probably work. But 1816 is a reminder that "half a degree cooler on average" can hide a ruined harvest.
 
 ## Timeline
 
@@ -165,6 +161,8 @@ Meanwhile, some people wonder whether we should do it on purpose: spray a little
 
 ## Sources
 
+- [Jones, Awfully Present, London Review of Books, with Lieutenant Phillips’s report](https://www.lrb.co.uk/the-paper/v37/n03/thomas-jones/awfully-present)
+- [The Tambora language](https://en.wikipedia.org/wiki/Tambora_language)
 - [Scientific American: Tambora erupts in 1815 and changes world history](https://www.scientificamerican.com/article/1816-the-year-without-summer-excerpt/)
 - [Raible et al., Tambora 1815 as a test case for high impact volcanic eruptions (2016)](https://climate.envsci.rutgers.edu/pdf/RaibleTambora_wcc407.pdf)
 - [NASA Earth Observatory: Mount Tambora](https://earthobservatory.nasa.gov/images/39412/mount-tambora-volcano-sumbawa-island-indonesia)

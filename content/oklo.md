@@ -1,6 +1,6 @@
 ---
 title: The Nuclear Reactor That Nobody Built
-dek: In 1972 a tiny amount of uranium went missing from a sample of rock. The search for the thief led back two billion years.
+dek: In 1972 somebody saw that a number was very slightly wrong, and did not shrug. The search for the thief led back two billion years.
 field: Physics
 date: 2026-12-23
 order: 2
@@ -8,83 +8,87 @@ word: Oklo
 cover: oklo.jpg
 credit: Cover: an ember in the rock, one crack, and a cooling tower made of steam, two billion years early.
 ---
-In the summer of 1972, a French laboratory noticed that some uranium was missing. Not much. But uranium is not a thing you want to misplace.
+The difference was three thousandths of one per cent.
 
-An analyst named Henri Bouzigues was making a routine check at the enrichment plant at Pierrelatte. Natural uranium contains a small share of a special form, uranium-235, the kind that can keep a chain reaction going. That share is one of the most dependable numbers in nature. Dig in Canada, dig in Australia, pick up a rock on the Moon, and it is the same: 0.7202%.
+In the summer of 1972, at a plant in Pierrelatte in the south of France, an analyst named Henri Bouzigues was making a routine check on some uranium. He was looking for a number that he already knew. Natural uranium contains a small share of a rarer kind, uranium-235, and the share is always the same. It is 0.7202 per cent if you dig it up in Canada, and 0.7202 per cent in Australia, and 0.7202 per cent in a stone brought back from the Moon. There are not many things in this world that you can rely on like that.
 
-His sample said 0.7171%.
+His sample said 0.7171.
 
-You and I would have blamed the machine. But in the nuclear business, missing uranium-235 raises an ugly possibility: somebody is taking it. So the French Atomic Energy Commission followed the trail back, through the factories, to a mine called Oklo, in Gabon, in central Africa. The closer they came to the heart of the deposit, the more was missing. One batch was down to 0.44%.
+I would like you to think about what you would have done. It was summer. It was the third decimal place. The machine might have been a little off, or the sample a little dirty, and there would certainly have been other work to do. Nearly everything that nearly everybody has failed to discover was missed at a moment like this one, by a sensible person, on an ordinary day.
 
-No thief had been there. The uranium was gone because it had already been used.
+Bouzigues did not let it go.
 
-About two billion years ago, the ground had switched itself on.
+## The thief
 
-## Four things you need
+Uranium-235 is what you make bombs from. If some of it is missing, then somebody has it. So the French Atomic Energy Commission took the matter very seriously indeed, and began to follow the uranium backwards, looking for the place where the thief had got in.
 
-A nuclear reactor sounds like the peak of human engineering. In fact, it needs only four things.
+They followed it back through the factory. It had already been missing when it arrived. They followed it back through the mill, and across the sea to Gabon, in central Africa, and up the road to the mine, at a place called Oklo. It had been missing when it left the mine. And the closer they came to the heart of the ore, the more of it was gone. There was one batch with only 0.44 per cent.
 
-You need fuel that is rich enough: about 3% uranium-235. You need enough of it in one place. You need something to slow down the flying neutrons, because slow ones are much better at splitting the next atom, and ordinary water does that nicely. And you need an absence of spoilers, elements such as boron that swallow neutrons and kill the reaction.
+There was nowhere further back to go. They were standing in front of a wall of rock, and the rock itself had been robbed.
 
-In 1956 a chemist in Arkansas, Paul Kuroda, wrote that nature might once have put these four together by itself. Almost nobody followed it up.
+You know the kind of story in which the detective looks up at last, and sees that it was never a theft at all. The uranium had not been taken. It had been used. Something had burned it, there, in the ground, in just the way that we burn it, and had finished long before there was anyone to steal from.
 
-There was an obvious objection. Natural uranium today is 0.72% uranium-235, not 3%. No rock on Earth is rich enough.
+About two billion years ago, that hillside had been a nuclear reactor.
 
-But that is today.
+## How to build one without being there
 
-## The world used to be more radioactive
+We are proud of our reactors. We surround them with concrete and guards and committees. But when you write down what they need, the list is quite short.
 
-Uranium slowly decays. Uranium-235 does it faster: half of it is gone every 704 million years. Ordinary uranium-238 takes almost four and a half billion. So the special kind has been running out more quickly than the rest, for as long as there has been an Earth.
+You need uranium with enough of the rare kind in it, about three parts in a hundred. You need a good deal of it in one place. You need something to slow down the flying neutrons, so that they split the next atom and do not merely rush past it, and ordinary water will do. And there must be nothing about that swallows neutrons.
 
-Now run the film backwards. The further you go, the richer the uranium gets. Two billion years ago, it was between 3% and 4% uranium-235.
+In 1956 a chemist in Arkansas, Paul Kuroda, had looked at this list and seen that there was no person on it. The Earth might have done it, he wrote, once, by accident. Hardly anyone took it up.
 
-That is about what we put into a modern power station. We build enormous plants to enrich uranium to that level. Back then, it simply lay in the ground.
+There was an obvious difficulty, after all. You need three parts in a hundred, and uranium has less than one. It is the same in Canada, in Australia and on the Moon.
+
+But it was not always. Uranium dies, very slowly, and the rare kind dies faster. Half of it is gone every 704 million years. So that dependable number, the one that you could set your watch by, is only the number for today. It has been falling since the Earth was made. We happen to have come along at 0.72.
+
+Run it backwards, and it climbs. When the first animals crawled, it was higher. When there was nothing alive but single cells, it was higher still, and two billion years ago it was more than three. We have built some of the largest factories on Earth to make uranium as rich as that. It used to be lying about.
 
 :::reactor
 
-## Life lit the match
+## The slime
 
-One thing was still missing. The uranium had to be gathered in one place, and that took help from something alive.
+One thing was still missing, and I am fond of it, because it is so undignified.
 
-Uranium dissolves in water only when there is oxygen about. For the first half of Earth's history there was almost none. Then microbes in the sea learned to live on sunlight, and gave off oxygen as waste. About 2.4 billion years ago it began to build up in the air. Water with oxygen in it could now pick up uranium, carry it along, and drop it where the chemistry changed. Drop by drop, it built up rich seams of ore.
+The uranium had to be brought together. It was scattered through the rock, a speck here and a speck there. Water could collect it, but uranium will not dissolve in water unless there is oxygen, and for the first half of the Earth's history there was almost none to be had.
 
-So the first reactor on Earth had no engineer, but it did have a fuel supplier. It was slime.
+Then something in the sea began to live on sunlight. It was no more than a film, a kind of living scum, and it let go of oxygen as we let go of breath, because it had no use for it. It did this for a very long time. About 2.4 billion years ago the oxygen began to gather in the air. The rain took it down into the ground, and there the water began to pick up uranium, grain by grain, and to carry it along, and to put it down again in the same few places.
 
-> We think of nuclear power as the opposite of nature. Nature did it first, and with better manners.
+So the first nuclear reactor in the world did not have an engineer, but it did have a supplier. It took a few hundred million years to deliver.
 
-## The reactor that breathed
+## Breathing
 
-Here is the most beautiful part. Why did it not blow up?
+And then, one day, there was enough.
 
-Groundwater seeped into the ore and slowed the neutrons, and the reaction began. The rock grew hot. The water boiled away. Without water the neutrons were too fast, and the reaction stopped. The rock cooled down, water seeped in again, and it all began once more.
+Nobody was there, so you must imagine it. There was no flash. Somewhere under the ground, in the dark, where the ore lay thick and the water had soaked in, one atom split and set off another, and that one another, and it did not die away. The rock grew warm.
+
+It ought to have gone wrong. In our reactors we have rods, and pumps, and people sitting up all night, because a fire of this kind has a way of getting out of hand. But look at what happened. The rock grew hot, and the water in it boiled off as steam. Without the water, the neutrons flew too fast to catch, and the fire went out. In the stillness the rock cooled. The water came creeping back. And when there was enough of it, the fire lit itself again.
 
 ![Animated drawing: water trickles down cracks in the rock, a seam of ore glows orange, steam escapes, and it goes dark again](photos/oklo-breathing.svg "One breath of the reactor, greatly sped up. Water in, fire on. Steam out, fire off.")
 
-Nobody was holding the switch. The reactor held its own.
-
-We even know the rhythm. In 2004 a team at Washington University in St. Louis studied xenon gas trapped in tiny grains of mineral from Oklo. The gas could only settle there when the rock was cool, and different kinds of xenon form at different speeds after the atoms split. From that pattern, they worked out the timing.
+We even know how fast it breathed. In 2004 some scientists in St. Louis took a grain of mineral from Oklo and measured the xenon that was locked inside it, a gas left over from split atoms, which could only have settled there while the rock was cool. The pattern of it was a kind of pulse, still there after two billion years.
 
 !! 30 minutes | On. Then about two and a half hours off, again and again, for hundreds of thousands of years.
 
-It was not mighty. The average power was perhaps 100 kilowatts, about the engine of a family car. But it ran for longer than our species has existed.
+It was never very strong. It gave about as much power as the engine of a family car. If you had been able to stand on that hillside you might have noticed only that the ground was warm, and that now and then, in some places, there was steam.
 
-## How do you prove such a thing?
+> We think of nuclear power as the opposite of nature. Nature did it first, and with better manners.
 
-A claim like that needs fingerprints, and splitting atoms leaves very good ones.
+## What it left behind
 
-Take neodymium, a metal found in ordinary rock. About 27% of it is a type called neodymium-142. Splitting uranium makes other types of neodymium, but not that one. At Oklo, neodymium-142 was less than 6%. The rest had come from somewhere else, and there was only one thing it could be. It matched the waste of a nuclear reactor.
+In September 1972 it was announced to the Academy of Sciences in Paris, and you can imagine the eyebrows. But splitting atoms leaves a kind of ash that nothing else leaves. There is a metal called neodymium, for example, which comes in several sorts. In ordinary rock about 27 per cent of it is one particular sort that a reactor never makes. At Oklo it was less than 6. The rest had come from another source, and there was only one known. In the end they found about sixteen places in the ore where the fire had burned.
 
-In September 1972, Francis Perrin announced it to the French Academy of Sciences. The first reactor on Earth was not the one that Enrico Fermi built under a Chicago sports stand in 1942. It was in Gabon, and it was older than the animals. In the end, about sixteen reactor zones were found there.
+It has turned out to be the most patient experiment that anyone ever inherited. We are at a loss to know what to do with our own nuclear waste, which must be kept safe for longer than there have been cities. Well, here was some that had been left in the ground with no steel, no concrete and no guard, for two billion years. Some of it had wandered off. But the plutonium, and a good deal else, had hardly moved the length of a room.
 
-## A two-billion-year experiment
+And in 1976 a Soviet physicist, Alexander Shlyakhter, saw that it could answer a question that sounds like something a child would ask in bed. Were the rules always the same? He knew that one of the reactions at Oklo hung by a hair on the strength of a basic force. Had that force been even slightly different then, the ash would be different now. It isn't. Physicists still argue about how fine the test is. But as far as that hillside can tell us, when the lights are out and nobody is looking, the universe goes on keeping its own rules.
 
-A dead reactor turns out to be very useful.
+## The third decimal
 
-First, it left its waste lying in the ground, with no steel, no concrete and no guards. What happened to it? Some of it, such as caesium and the gases, escaped. But a good deal, including the plutonium, hardly moved: centimetres or metres, over two billion years. People who design stores for nuclear waste study Oklo closely, because nobody else has ever run the experiment for that long.
+I said that nobody was there. It is the thing I cannot get used to. It burned for longer than our kind has existed, and warmed no hands. Then the rare uranium ran low, and there came a time when the water crept back in and nothing happened. The hillside cooled. The continents went on their way. Everything that you have ever heard of took place on top of it.
 
-Second, it can test the universe. In 1976 a Soviet physicist, Alexander Shlyakhter, saw that one of the reactions at Oklo depended very delicately on the strength of electromagnetism. If that force had been even slightly different two billion years ago, the leftovers in the rock would be different too. They are not. As far as Oklo can tell, the laws of physics were the same then as they are now. Physicists still argue about how strict the test is. But it is a remarkable thing to learn from a hole in the ground.
+And we nearly missed it. The mine was already working when Bouzigues looked at his sample. Part of the oldest reactor in the world had been dug out by then, and crushed, and sent to France with the rest of the ore, to feed the new ones. Other places like it may have gone the same way, before or since, in other mines, past other people, who saw that a number was a very little wrong. Nothing like it has ever been found outside that one corner of Gabon.
 
-And all of it hung on 0.003 of a percentage point. Somebody saw a number that was very slightly wrong, and did not shrug.
+It is pleasant to think that somewhere in France, one evening in the early seventies, somebody may have put on the kettle with it.
 
 ## What people get wrong
 
@@ -93,12 +97,6 @@ And all of it hung on 0.003 of a percentage point. Somebody saw a number that wa
 **It was a natural atomic bomb.** A bomb needs very pure fuel, and it needs everything to happen at once. This was a kettle that kept boiling dry.
 
 **It could happen again.** Not with ordinary water. Too much uranium-235 has decayed. The window closed well over a billion years ago.
-
-## What nobody knows
-
-Why only there? Other rich deposits must have existed at the same time. Perhaps they were worn away, or are still buried. Or perhaps they were dug up and used before anyone thought to check the numbers.
-
-That very nearly happened here. The mine was already running when Bouzigues looked at his sample. Part of the oldest reactor in the world had been dug out, processed, and sent off to feed the new ones.
 
 ## Timeline
 

@@ -1,89 +1,95 @@
 ---
 title: The Day the Mediterranean Became a Desert
-dek: Six million years ago the sea was cut off, dried down and turned to salt. Then the Atlantic broke back in, in what may be the largest flood in Earth's history.
+dek: Take a walk across the floor of a missing sea. Six million years ago a door closed, and the Mediterranean dried up in the sun.
 field: Earth
 date: 2026-12-23
 word: Atlantropa
 cover: desert-sea.jpg
 credit: Cover: a boat still floating where the surface used to be, its anchor resting on the desert.
 ---
-There is a desert under the Mediterranean. Every summer, millions of people swim right over it.
+Suppose that you could walk there.
 
-Nobody knew until the late summer of 1970. The drillship *Glomar Challenger* was boring holes in the floor of the Mediterranean, south of the Balearic Islands, under roughly three kilometres of water. The scientists on board expected ordinary deep-sea mud.
+You set out from somewhere near Barcelona, on a morning about five and a half million years ago, and you go downhill. There is no beach. There is only a slope, going down and down into the haze where the sea should be, and the river that you are following has cut itself a gorge as deep as the Grand Canyon in its hurry to get to the bottom.
 
-What came up was salt. There was gypsum and anhydrite too, minerals that form when seawater evaporates. There were river gravels, and red and green silts from a floodplain. There were fossil mats of algae, of a kind that only grows in shallow, sunlit water.
+By noon it is hotter than anywhere on Earth is now. The air has weight. It thickens as you go down, as water does for a diver, and it smells of salt. Nothing is growing. The last of the green was a long way back. Behind you, high up, is a pale line where the world used to begin, and those blue mountains over there, standing by themselves in the shimmer, will be islands one day, with ferries.
 
-They were looking at sunbaked salt flats and dry riverbeds, lying beneath one of the deepest seas in Europe.
+At the bottom it is white. It is so bright that you cannot look at it. The ground cracks under your feet like the crust on a pie, and it goes on to the horizon, flat and glittering, with here and there a dark pool of brine too thick to splash. There is no sound at all. If you could look straight up, two or three kilometres above your head, you would be looking at the place where one day some people will lie on their backs in the water with their eyes closed, and think of nothing.
 
-The co-chief scientists, Kenneth Hsü and William Ryan, came to a conclusion that sounded absurd. About six million years ago the Mediterranean had been cut off from the Atlantic and had largely evaporated. It became a scorching basin, kilometres below the level of the world's oceans, with lakes of brine on its floor. Hsü later told the story in a book whose title says it all: *The Mediterranean Was a Desert*.
+You could not walk there, of course. You would be dead before the afternoon. And there is a real argument, which we shall come to, about how deep and how dry it was. But it was there. The Mediterranean was once a desert, or something very like one. We have been swimming over it all this time, and nobody knew until 1970.
 
-## A sea that cannot support itself
+## What came up the pipe
 
-Every sea has a budget. Rivers, rain and the ocean pay in. Evaporation takes out.
+In the late summer of that year a ship called the *Glomar Challenger* was drilling holes in the bottom of the Mediterranean, south of the Balearic Islands, in some of the deepest water there.
 
-The Mediterranean runs at a loss. It sits in a hot, dry, windy belt, and each year the sun removes between half a metre and a metre more water than rivers and rain return. The only reason it does not shrink is that the Atlantic pours in through the Strait of Gibraltar. Fresh ocean water flows in at the surface, while heavy, salty Mediterranean water sinks and slides out along the bottom.
+You drill blind, in that work. You let down three kilometres of pipe and wait, and what comes up is a thin column of mud with the past inside it, the newest at the top. The two scientists in charge, Kenneth Hsü and William Ryan, expected more mud. What they got was gravel, from a river. There were red silts from a flood plain. There were the mats that algae make in warm shallows, where you could stand and the water would come up to your knees. And there was salt, gypsum and anhydrite, the stuff that is left in the pan when all the water has boiled away.
+
+It was as though you had dug a hole in the floor of a cathedral, and found a beach.
+
+They looked at it for as long as they decently could. Then they said what it was. About six million years ago the door to the Atlantic had closed, and the sea had dried up in the sun.
+
+A great many geologists thought that this was absurd. Hsü called his book about it *The Mediterranean Was a Desert*, which I have always thought is a good way to begin an argument.
+
+## The door
+
+It is easier to believe when you learn that the sea is trying to do it still.
+
+The Mediterranean lives beyond its means. It lies in a hot and windy place, and every year the sun takes away between half a metre and a metre more water than all the rivers and all the rain can put back. The Nile cannot save it, nor the Rhône, nor the Po. There is only one thing that does. At the western end there is a gap 14 kilometres wide, and through it, day and night, the Atlantic comes pouring in to pay the debt.
 
 ![The narrow Strait of Gibraltar seen from orbit, with the Mediterranean opening out behind it](photos/gibraltar-nasa.jpg "The door, seen from the Space Shuttle in 1994. Spain is on the left, Morocco on the right, and the Atlantic at the bottom. Photo: NASA, cropped.")
-
-Cut that connection and the arithmetic is brutal. The sea holds about 3.7 million cubic kilometres of water, and would lose something like 1,000 to 2,500 of them every year. Within a few thousand years, an instant in geological time, most of it could be gone.
 
 > The Mediterranean is only a sea because a door is open.
 
 :::strait
 
-Six million years ago the door was not at Gibraltar. There was no strait there. The Atlantic came in through two other passages, one across southern Spain and one across Morocco. But Africa was pushing slowly into Iberia, and the crust between them was rising. The passages grew shallow, then narrow, then choked. Falling ocean levels, as ice sheets grew, probably helped to finish the job.
+Close it, and the whole blue business would be over in a few thousand years. All of it is on loan: Venice, and the *Odyssey*, and the smell of sun cream.
 
-## The salt that doesn't add up
+Six million years ago the door stood in a different place. There were two passages then, one across the south of Spain and one across Morocco. And Africa was moving north, as it still is, by a few millimetres in a year. Nobody would have noticed anything. The channels grew a little shallower in every thousand years. There must have been a last tide.
 
-Seawater gives up its minerals in a fixed order. First come the carbonates. Gypsum follows once about 80 per cent of the water has gone, and rock salt at about 90 per cent. Last of all, close to total dryness, come the bitter salts of potassium and magnesium. Geologists can read a stack of these layers like a gauge, showing how strong the brine had become. The Mediterranean's layers follow the sequence, and often repeat it.
+## Too much salt
 
-Then somebody does the sum, and the story changes.
+The best part of a detective story is when the solution turns out to be too small for the crime.
+
+If you boiled away the whole of the Mediterranean, you would have a good deal of salt. It would make a thick layer. But the layer that is actually down there is a million cubic kilometres, and it weighs more than three million trillion kilograms. Once the geologists had measured it, somebody did the sum.
 
 !! 20 times over | That is how often you would have to dry out the whole sea to leave this much salt.
 
-There are roughly a million cubic kilometres of these deposits, weighing more than three million trillion kilograms. All the salt dissolved in today's Mediterranean would make only a small fraction of that.
+So it did not die once. The Atlantic must have come over the sill again and again, or trickled in for tens of thousands of years, always too little, and always losing to the sun. In some places the drill went through salt, and then through the ooze of a deep sea, and then through salt. It had been a sea, and a desert, and a sea, and a desert. It had kept on trying.
 
-So it was not sealed once and left to dry. It was refilled again and again, or fed by a trickle of Atlantic water over a sill while the sun worked at full blast. Some cores even show deep-sea ooze sandwiched between layers of salt: flood, desert, flood.
+The rivers remembered as well. A river cuts down towards wherever the sea is, and when the sea sank the rivers went after it. In the 1960s a Soviet geologist, Ivan Chumakov, was looking at the ground beneath the Aswan High Dam, a thousand kilometres from the coast, and found under the Nile another valley, a deep and narrow one cut in solid granite, and filled to the top with mud. It made no sense to anyone. The Nile had once been running down into something, and there was nothing there to run down to. He had found the handwriting of a missing sea. The letter it belonged to arrived a few years later, up a pipe.
 
-## The canyon under the Nile
+## The return
 
-When a sea falls, its rivers start digging. They cut down towards the new, lower shore. The Nile and the Rhône carved gorges to compare with the Grand Canyon, and both are still there, filled in and hidden.
+It lasted for about 640,000 years, which is more than twice as long as there have been people like us. And then, 5.33 million years ago, at a place where there had never been a strait, the Atlantic found a way through.
 
-Near Cairo, the floor of the buried canyon lies about 1,500 metres below the surface. Near the coast of the delta it is about 3,000 metres down. In the 1960s the Soviet geologist Ivan Chumakov, studying the foundations of the Aswan High Dam, about 1,000 kilometres upstream, found a deep gorge cut into the granite beneath the river and packed with younger sediment. At the time it made no sense. A few years later, the salt explained it.
+It may have begun with something that you could have stepped across. There was a ridge of land at Gibraltar, with an ocean on one side of it, and on the other side a drop. A little water ran over. It wore a groove. The groove let in more water, and more water made it deeper, and that went on quietly, perhaps for some thousands of years, until the moment when it could no longer be stopped.
 
-## The day the ocean came in
+In 2009 Daniel García-Castellanos and his colleagues worked out what may have followed from the shape of the channel that it left, 200 kilometres long. Nearly all of the water, they think, came in the last few months, or at most in two years. At its height it was hundreds of Amazons, going downhill at more than 140 kilometres an hour. The sea rose by perhaps ten metres in a day. When the western half was full it went over a great cliff near Sicily, and down into the eastern half, in a waterfall for which we do not have a word. All round the world, on beaches that had nothing to do with it, the tide went out by ten metres, and did not come back.
 
-The crisis had begun 5.96 million years ago, at almost the same moment right across the basin. It lasted about 640,000 years. It ended 5.33 million years ago, at Gibraltar.
+I think about the noise. It would have gone on day and night for months, and shaken the ground in Africa and Europe both. There were animals to hear it, antelopes and small early horses, lifting their heads. And then one day it began to be quieter. The two waters were level. There was a wind, and a wave, and the wave broke on a beach.
 
-In 2009 Daniel García-Castellanos and his colleagues studied a channel some 200 kilometres long, cut through the rock on either side of the strait, and modelled how it might have formed. It may have started as a trickle, spilling over the sill for up to several thousand years. But running water wears away rock. A deeper channel carries more water, and more water cuts a deeper channel.
+## The argument
 
-Then it ran away with itself. In their model, about 90 per cent of the water arrived within a few months to two years. At its peak the flow was around 100 million cubic metres a second, hundreds of Amazons at once, moving at more than 140 kilometres an hour. The Mediterranean may have risen by more than ten metres a day.
+I took you down there on foot, at the beginning, and I should tell you that not everybody would have let me.
 
-The water then had to reach the eastern half of the sea. Research led by Aaron Micallef suggests that it poured over a great submarine cliff off Sicily, in a cascade far taller than Niagara, and left a colossal heap of jumbled sediment at the bottom. As the basin filled, the rest of the world's oceans fell by about ten metres. A flood in one sea had moved every shoreline on the planet.
+How far did the water really fall? In the great version of the story it is by two kilometres or so, and the salt settles in burning pools on a floor that lies open to the sky. But a study of the Nile's buried canyon in 2022 says 600 metres, with deep dark brine over the salt. Another in 2024, on the chlorine in the salt itself, says nearly two kilometres in the east after all, and less than one in the west. And if the sea was still half full, then the flood that ended it was a smaller flood.
+
+Each side has something on its hands that it can't explain. Algae do not grow in the dark. Some of the salt does not look as though it formed in the light. It may be that both of them are right, in different places and in different thousand years. It was more than half a million years, and there was time for everything.
+
+## On purpose
+
+You would think that nobody could look at that story and want to be in it.
+
+In 1928, long before anyone knew that it had happened, a German architect named Herman Sörgel proposed to close the door. He called it Atlantropa. There would be a dam across Gibraltar, and the sea would be allowed to sink by a hundred metres or two, and there would be electricity for everyone, and new land all along the shore. He meant it kindly. He thought that it would bring peace. He worked on it for the rest of his life, and he had beautiful drawings, and it does not seem to have struck him that a sea is a thing you could lose.
+
+It was never built, and so the door is open. If you go to Tarifa, at the southern tip of Spain, you can stand and watch the Atlantic going in. It does not look like much. It is only some water, passing between two hills, a little faster than you would expect.
+
+The Romans told a story about that place. Pliny wrote it down. Hercules, people said, had broken through the mountains there with his own hands, and let in the sea. Nobody had seen it. There had been nobody there to see it, by more than five million years. They had stood on the shore and looked at the two hills, and the water going by between them, and had felt that something must have happened here.
 
 ## What people get wrong
 
 **That it was a dusty, empty plain.** Even Hsü's version had hypersaline lakes on the floor, like a giant Dead Sea, surrounded by salt flats.
 
 **That it dried once and flooded once.** The salt shows repeated cycles. Near the end there was even a brackish stage, known as *Lago Mare*, or "lake-sea", with creatures from the ancestor of the Black and Caspian seas.
-
-## What scientists still argue about
-
-The big question is how far the water really fell. In the classic picture it dropped by more than 1.5 or 2 kilometres, and salt formed in shallow pools on a deep floor. A 2022 study of the Nile's buried canyon argues for only about 600 metres, with salt settling out of brine that was still deep. A 2024 study of chlorine in the salt points back towards a drop of around two kilometres in the east, and less than one in the west.
-
-Neither side has it easy. Algal mats and floodplain silts are hard to explain in deep water. Some of the salt's textures are hard to explain without it. Many researchers now suspect the answer changed from basin to basin, and over time.
-
-That also decides how dramatic the ending was. The channel and the seabed deposits support a megaflood. But if the sea was already fairly full, there was less room to fill, and the flood was smaller.
-
-## The crisis is not quite over
-
-The salt still matters. It makes an almost perfect lid, because gas cannot leak through it, and some of the largest gas fields in the eastern Mediterranean, including Israel's Leviathan and Tamar, lie beneath it. In Sicily, miners dig out salt that crystallised from the vanishing sea.
-
-The same arithmetic is running today in smaller places: the Aral Sea, the Dead Sea, and Kara-Bogaz-Gol in Turkmenistan, a lagoon that all but dried out after its inlet was dammed in 1980.
-
-And somebody once wanted to do it all again. In 1928 the German architect Herman Sörgel proposed Atlantropa: dam Gibraltar, let the sea sink by 100 to 200 metres, make electricity from the falling water and farm the new land. Atlantropa would have rerun the greatest environmental disaster in the region's history, on purpose.
-
-Ancient writers, Pliny among them, repeated a legend that Hercules had broken through the mountains and let the ocean in. They could not have known. It is only a story, and an accident, and very nearly right.
 
 ## Timeline
 

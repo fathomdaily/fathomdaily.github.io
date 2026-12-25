@@ -1,101 +1,109 @@
 ---
 title: The Island That Ran Out of Males
-dek: In Samoa there were a hundred female butterflies for every male. The culprit was too small to see, and it has since been hired to fight dengue.
+dek: In Samoa there were a hundred female butterflies for every male. A crime story, with a motive, a protection racket, and a gangster who goes straight.
 field: Biology
 date: 2026-12-24
 word: Wolbachia
 cover: wolbachia.jpg
 credit: Cover: a butterfly on a string. Look who is holding it.
 ---
-In 1927 a naturalist in Samoa went looking for blue moon butterflies and found almost nothing but females. For every male, there were about a hundred of them.
+In 1927 a naturalist went out in Samoa to look for butterflies, and came back with something that sounded like a joke.
 
-And 1927 was not an odd year. Things stayed that way for the rest of the century.
+He had been looking at the blue moon, which is a handsome dark insect with a violet shine to it. There were plenty of them. But they were all females. He looked in the gardens, and at the edge of the forest, and for about every hundred ladies he found one gentleman, who must have been exhausted.
 
-Then, in the early 2000s, the males came back. On the island of Savaii they went from 1% of the butterflies to about 39% in ten generations, which for a butterfly is less than a year. It is one of the fastest bursts of evolution ever watched in the wild.
+It was no freak of that summer. It went on for the rest of the century. You could have been born in Samoa, and grown old there, and never have seen a male. What had become of the sons?
 
-Something had been killing the sons, and the butterflies had finally evolved a way to stop it. The killer was not a bird, or a wasp, or a poison. It was a bacterium called *Wolbachia*. It lives inside the cells of perhaps half of all insect species, and it may be the most successful infection on Earth.
+I shall tell it as a crime story, since it is one. There is a victim, or several million. There is an accomplice, and a protection racket, and a man in Burma with 5,000 mosquitoes. And there is a culprit who has been in the room with you the whole time. I mean that quite literally. It is probably in the fly on the window.
 
-You have almost certainly shared a room with it today.
+## The suspect
 
-## It travels only through mothers
-
-One fact explains nearly everything *Wolbachia* does. It lives inside cells, and it passes from parent to child only in the egg. A sperm has no room for passengers.
+It is called *Wolbachia*. It is a bacterium, and you will not have heard of it, which is how it likes things. It lives inside the cells of insects, in something like half of all the species on Earth, and that may make it the most successful infection there has ever been.
 
 ![Electron microscope picture of a cell with rounded bacteria inside it](photos/wolbachia-cell.jpg "*Wolbachia* at home, inside an insect cell. Photo: Scott O’Neill, PLoS Biology (2004), [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).")
 
-So look at the world from its side. A daughter is a ticket to the next generation. A son is a dead end. He can be healthy, handsome and loved by all, and the bacteria inside him will still die with him.
+Every crime needs a motive, and this one has a beauty. *Wolbachia* cannot go from one animal to another by a sneeze or a bite. It can only be inherited, and it can only be inherited in the egg. A sperm is too small. It has no luggage space.
 
-Evolution does the rest. Any *Wolbachia* that finds a way to make more infected daughters will spread, even if it is terrible for the insect. It has found four ways to do it.
+So put yourself in its position. You are living in a butterfly, and she is going to have children. In each daughter you will live again, and in her daughters, and so on for ever. But a son is a sealed room. He may be healthy and handsome and adored by everyone, and it makes no difference. When he dies, you die in there with him.
 
-It can kill the sons as embryos, which leaves more food for their sisters. That is what happened in Samoa. It can turn genetic males into fully working females. It can let females have daughters with no father at all.
+From where you sit, sons are a waste of food.
 
-The fourth trick is the strangest, and by far the most common.
+In Samoa it killed them in the egg. Their sisters hatched, and ate what was left. In other animals it has been more inventive. It can turn a young male into a female, a perfectly good one, who will lay eggs. It can persuade a female to have daughters with no father at all.
+
+And then there is the thing that it does most often, which is the cleverest, and I think that a person would be sent to prison for it.
+
+## The racket
+
+There is one use for a son, after all. You can send him out to do harm.
+
+*Wolbachia* puts a poison in his sperm. When he mates, everything depends on whom he has met. If she is infected too, her egg contains the antidote, and there is a healthy family. If she is not, then at the very first division of the egg, something goes wrong with the father's half, and it dies.
+
+She has done nothing. She has only failed to be a customer.
 
 > It does not need to help its host. It only needs to make life worse for everyone without it.
 
-## The poisoned gift
+Scientists call this cytoplasmic incompatibility. Down at the docks they would call it insurance. It is a nice clean egg you have there, madam. It would be a pity if something happened to it.
 
-An infected male cannot pass the bacterium on. But he can still be useful to it, as a saboteur.
+In 2017, two teams found the genes that do it, one for the poison and one for the antidote. They did not even belong to the bacterium. It had them from a virus. There is a virus inside the bacterium, and the bacterium is inside a cell, and the cell is inside a fly, and the fly, if you remember, is on your window.
 
-*Wolbachia* leaves a kind of poison in his sperm. If the egg he meets carries the same bacterium, the egg has the antidote, and all is well. If the egg does not, his chromosomes fall behind at the very first division, and the embryo dies.
+Like all rackets, though, it has a weakness when it is starting out. Protection costs money, and an infected female may lay fewer eggs. If hardly anyone in the neighbourhood is infected, then there is nobody to be afraid of, and she is paying for nothing. The infection dwindles and disappears. But let it once become common, and the streets are full of poisoned young men, and it is the ones who have not paid who are ruined.
 
-Think about what that means. An infected female can have young with any male she likes. An uninfected female is playing a lottery, and every infected male in the neighbourhood is a losing ticket.
-
-Biologists call it cytoplasmic incompatibility. A gangster would call it protection.
-
-In 2017 two teams found the genes behind it, one for the poison and one for the antidote. They were not even the bacterium's own. They belong to a virus, which lives inside the bacterium, which lives inside a cell, which is inside an insect.
-
-## The tipping point
-
-There is a catch. Carrying *Wolbachia* has a price. Infected females may lay fewer eggs.
-
-When the infection is rare, there are few infected males around, so the lottery is nearly always safe, and the price is not worth paying. The infection fades away. When it is common, the lottery becomes deadly, and paying the price is a bargain. Now the infection cannot be stopped.
-
-Somewhere between the two is a line. If carrying the bacterium costs a female a fifth of her eggs, the line is at about a fifth of the population.
+Somewhere in between there is a line.
 
 :::tipping
 
-Below the line, nothing you do will last. Above it, you can go home. It will finish the job by itself.
+It is worth remembering where that line is. The rest of the story turns on it.
 
-## The eggs that never hatched
+## The man in Burma
 
-In the 1950s a German biologist, Hannes Laven, noticed that some mosquitoes from different places could not have young together. He traced the cause to the mother's side, but he could not say what it was.
+The first person to see what could be done with this did not know what it was.
 
-He saw what it could do, though. In 1967 he went to Okpo, a village near Rangoon, in Burma, and released 5,000 males of the wrong kind every day. They mated with the local females, and the eggs did not hatch. By the second week of May, not one of the eggs collected there was alive. (Whether the village stayed clear is another matter. Mosquitoes do not respect village limits.)
+Hannes Laven was a German biologist, and he had noticed in the 1950s that mosquitoes from different towns could not always have children together. It was something that came down through the mother. That was as far as he could get. But you can use a gun without having made it. In 1967 he went to Okpo, a village near Rangoon, and every day he let go 5,000 males of the wrong kind.
 
-Nobody knew yet that a bacterium was behind it. That came in the early 1970s, when Janice Yen and Ralph Barr gave the mosquitoes antibiotics and the curse was lifted.
+It must have looked like madness, a man arriving with mosquitoes. The females of Okpo did what they had always done. They laid their eggs, on the same dark water, in the same place. By the second week of May, not one of the eggs that were collected there was alive. (How long the village stayed free of them is another question. Mosquitoes do not respect village limits.)
 
-## Hiring the gangster
+A few years later Janice Yen and Ralph Barr gave some mosquitoes an antibiotic, and the curse was lifted. So it was alive. It had been somebody all along.
 
-The mosquito *Aedes aegypti* carries dengue, which is also called breakbone fever, because that is how it feels. It does not normally carry *Wolbachia*.
+## Turning the suspect
 
-Then researchers noticed something in fruit flies. One strain of *Wolbachia*, known as wMel, protected the flies against certain viruses, and dengue belongs to the same broad group. So a team in Australia did something that took years of patience: with a very fine needle, they moved the bacterium from fruit flies into mosquito eggs.
+In every story of this kind there comes a moment when the police stop trying to arrest the gangster, and offer him a job.
 
-It worked. The virus struggled to grow in those mosquitoes. And because it was *Wolbachia*, it came with its own delivery service.
+There is a mosquito called *Aedes aegypti*, and it carries dengue. They call that breakbone fever, and those who have had it do not think the name is an exaggeration. As it happens, this mosquito is one of the insects that *Wolbachia* never got round to. And somebody had seen something odd in fruit flies. There was a strain of *Wolbachia* that seemed to guard its flies against viruses, very jealously, as if it did not care to share the house. Dengue is a virus of much the same kind.
 
-In January 2011 the team began releasing these mosquitoes in two suburbs of Cairns, with the agreement of the people who lived there. A cyclone hit halfway through. By May the infection had gone from zero to over 80% in one place and over 90% in the other. Then the releases stopped, and the infection stayed. In later studies it was above 90% in both.
+So a team in Australia tried to move it from the one to the other. They did it by hand, with a needle finer than a hair, into the eggs of mosquitoes, one egg after another after another. It took them years.
 
-The great test came in Yogyakarta, in Indonesia. The city was divided into 24 areas, and chance decided which 12 would get the new mosquitoes. In those 12, there were far fewer cases of dengue.
+And then there was a mosquito with *Wolbachia* in her, and she had daughters, and so did they. Dengue could hardly grow in them. The rest you know. She did not have to be persuasive. She came with her own racket.
+
+In January 2011, in two suburbs of Cairns, they began to let them go. They had been from door to door first, and the people who lived there had agreed to it. Halfway through there was a cyclone. They swept up, and carried on. They went on counting. In May it was over 80 per cent in one place and 90 in the other, and they stopped, and went home. They were past the line. It finished the job without them.
+
+Then there was Yogyakarta, in Indonesia, a real city with real dengue. They divided it into 24 parts, and drew lots, and gave the new mosquitoes to 12.
 
 !! 77% | The drop in dengue cases where the *Wolbachia* mosquitoes were released. Hospital stays fell by 86%.
 
-You can also turn the trick around, as Laven did. Release only males with a strain the local females lack, and the eggs fail. On two islands in the Pearl River, in Guangzhou, a Chinese team released about 200 million such males. The wild mosquitoes fell by more than 80%.
+You have to put your hand on that number to feel it. It is a child who did not wake in the night. It is a great many children, and nobody will ever know which.
 
-So there are two ways to use it. You can get rid of the mosquitoes, or you can keep them and take away their weapon.
+Laven's way has come back too. On two islands in the river at Guangzhou they let go some 200 million males with the wrong strain in them, and the mosquitoes fell by more than four fifths. And in 2025 a factory was opened in Curitiba, in Brazil, that can turn out 100 million mosquito eggs in a week. It must be one of the few places in the world where somebody can say so with pride.
 
-In 2025 a factory opened in Curitiba, in Brazil, able to make 100 million mosquito eggs a week. It must be one of the very few places on Earth where somebody is proud of that.
+It won't be enough. Dengue is spreading in Brazil faster than the factory can work. Nobody is quite sure how the thing stops a virus, either: it may starve it, or it may only keep the insect's own defences awake. And it has a weakness that we should think about. It does not like the heat. One forecast says that it should serve us well through the 2030s, and that from the 2050s it may begin to fail. Dengue loves a warm summer. The informer may not live to testify.
 
-## The microbe that moved in for good
+## The lodger
 
-Live inside someone for long enough, and it gets hard to say where they end and you begin.
+There remains the question of what you do with a gangster who has got old.
 
-In 2007 researchers looking at a fruit fly from the tropics could not get rid of its *Wolbachia*. They gave the flies antibiotics, and the genes were still there. They suspected that the bacterium had become resistant. In fact, there were no bacteria left. Almost its whole genome had been copied into the fly's own chromosomes.
+In 2007 some scientists were trying to clear the *Wolbachia* out of a fruit fly from the tropics. They gave it antibiotics. They tested it, and it was still infected. They gave it more. At last they understood that there were no bacteria in it at all, and had not been for a long time. It had moved in. Very nearly the whole of its genes were there in the fly's own chromosomes, copied out in the fly's own hand.
 
-In the common pillbug, the little grey thing that rolls into a ball under your flowerpots, it went further. *Wolbachia* had been turning males into females for so long that in some families the original female chromosome disappeared. Later, a piece of the bacterium's DNA landed in one of the pillbug's own chromosomes, and took over the job. A piece of a bacterium had created a new sex chromosome.
+And in the pillbug, the little grey fellow that rolls up into a ball when you lift the flowerpot, it had gone further still. It had been turning their males into females for so many generations that in some families the proper way of being female had been lost. Nobody was using it. Then one day a piece of *Wolbachia* came loose, and landed among the pillbug's chromosomes, and stuck. It is what makes them female now. They have no other way. The racketeer had become the law.
 
-You have something like this yourself. The mitochondria that power your cells were once free bacteria, from the same great branch of life. They moved in well over a billion years ago. They too are passed down only by the mother.
+Before you feel sorry for the pillbug, put a finger on your wrist. That beat, and the warmth in your hand, are the work of some small things in your cells called mitochondria. They were free once. They were bacteria, from the same great family as *Wolbachia*, and well over a billion years ago they got into somebody's cell. We don't know what they did when they got there. I should not think that it was very polite. You have them from your mother, and she had them from hers. If you are a man, they will die in there with you.
 
-Perhaps that is the real lesson of *Wolbachia*. We like to sort the living world into friends and enemies, hosts and guests. But a guest that stays long enough starts to rearrange the furniture. And in the end, it is part of the house.
+## The sons
+
+I haven't told you how it came out.
+
+Around the turn of this century there was still about one male in a hundred on the island of Savaii. Then somebody noticed a male. And another. In ten generations, which for a butterfly is less than a year, they went from one in a hundred to nearly forty. It is one of the fastest pieces of evolution that anyone has ever watched. A gene had arrived that could stop the killing, and it may have blown in from another island, on somebody's wings. Think of the sons who carried it. They were almost the only ones, and there was a whole island of females waiting.
+
+So the sons came home. When the scientists looked inside them they found that the bacterium had not gone away. It was in every one. It is there today, in the males and the females, doing nothing. It has only been told, by somebody in the family, that this is not how we behave in this house.
+
+I would not turn your back on it. When they mated one of those females with a male from another island, who did not have the gene, she had only daughters.
 
 ## What people get wrong
 
@@ -106,16 +114,6 @@ Perhaps that is the real lesson of *Wolbachia*. We like to sort the living world
 **It could infect people.** It is not known to infect people, or any other mammal. We have been bitten by insects that carry it, such as the common house mosquito, for as long as there have been people.
 
 **It is the end of dengue.** Not by itself. In Brazil the disease is spreading faster than the mosquitoes can be bred.
-
-## What nobody knows
-
-We do not know exactly how it blocks a virus. It may compete with the virus for fats inside the cell, or it may keep the insect's defences awake. It may do both.
-
-We do not know how many species carry it. A study in 2008 said about 66% of insects and their relatives. A better one in 2012 said about 40%. Either way, it is a huge number.
-
-And we do not know how it will take the heat. In the laboratory, wMel weakens when the days get very hot, and can vanish. One forecast says the method should hold through the 2030s, but may struggle from the 2050s. Dengue likes a warmer world. Its new enemy may not.
-
-The virus may also adapt. So may the mosquito. In Samoa the bacterium held all the cards for a century, and then lost most of them in a year.
 
 ## Timeline
 
@@ -166,6 +164,7 @@ The virus may also adapt. So may the mosquito. In Samoa the bacterium held all t
 
 ## Sources
 
+- [National Geographic on the butterflies’ revenge](https://www.nationalgeographic.com/science/article/butterflies-evolve-resistance-to-male-killing-bacteria-in-record-time)
 - [Utarini et al., the Yogyakarta trial, NEJM (2021)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8103655)
 - [Hornett et al., The evolution of sex ratio distorter suppression in the blue moon butterfly (2014)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4256269)
 - [Scientific American on the return of Samoa's males](https://www.scientificamerican.com/article/but-madam-butterfly-where/)

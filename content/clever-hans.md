@@ -1,6 +1,6 @@
 ---
 title: The Horse That Could Read Your Mind
-dek: Berlin, 1904. A horse does fractions, tells the time and fools a committee of experts. Nobody was cheating. That was the problem.
+dek: A retired schoolmaster taught a horse to do fractions. Thirteen experts found no trick. They were right, and that was the problem.
 field: Psychology
 date: 2026-12-23
 order: 3
@@ -8,81 +8,93 @@ word: ideomotor
 cover: clever-hans.jpg
 credit: Cover: he never looked at the sum. He looked at the man who was asking.
 ---
-Here is a question. If the eighth day of the month falls on a Tuesday, what is the date of the following Friday?
+In a paved courtyard in the north of Berlin, with tall apartment houses all round it, an old man in a slouch hat was teaching a horse to read.
 
-You probably needed a moment. In a Berlin courtyard in 1904, a horse was asked the same thing. He lowered his head, tapped his hoof eleven times, and stopped.
+He had been at it for about four years. Wilhelm von Osten was a retired schoolmaster, and he did it the way he had always done it, with a blackboard, and in the right order, and never going on until the last thing was understood. He did not use a whip. He used bread and carrots, and his own time, of which he had plenty. The neighbours looked down from their windows. I suppose at first they laughed.
 
-His name was Hans. He could add, subtract, multiply and divide. He could manage fractions, tell the time, follow the calendar, recognise musical notes, and spell out German words with a code of taps. His owner, a retired maths teacher named Wilhelm von Osten, had taught him for about four years, with patience, a blackboard and carrots. He never charged anyone to watch. He truly believed he had shown that an animal could think.
+They stopped when the horse began to answer.
+
+His name was Hans. He could not speak, so he tapped, with one hoof on the stones. He could add and take away. He could do fractions, tell the time, and spell. You could ask him this: if the eighth of the month is a Tuesday, what is the date of the following Friday? (Take a moment. Most people need one.) Hans would lower his head, tap eleven times, and stop.
+
+Von Osten never charged anyone a pfennig to see it. He was not selling a trick. He believed that he had found, behind the long quiet face of an animal, what every teacher hopes to find behind every face. Somebody was in there. It had only been a matter of patience.
 
 ![A crowd in straw hats packed into a courtyard around a horse](photos/clever-hans-1904.jpg "Hans and his public in Berlin, 1904. From a book by Karl Krall, public domain, via Wikimedia Commons.")
 
-Naturally, people suspected a trick. So thirteen respectable people were gathered to find it. The Hans Commission included a psychologist, a vet, a cavalry officer, schoolteachers, a circus manager and the director of the Berlin Zoo. If anybody in Germany could spot a fraud with a horse, it was these people.
+## Thirteen gentlemen
 
-In September 1904 they gave their verdict. There was no trick.
+By the summer of 1904 Hans was the most famous horse in the world, and something had to be done about it.
 
-They were right. And they had missed everything.
+Thirteen respectable people were gathered to do it. There was a psychologist, a vet, a cavalry officer, some schoolteachers, the director of the zoo, and the manager of a circus, who had presumably seen every way there is to cheat with a horse. They watched von Osten's hands. They sent him away, and brought in strangers to ask the questions. Hans answered the strangers too.
 
-## The wrong question
+In September they signed their names to it. There was no trick. Nobody was signalling to the horse.
 
-The commission had asked: is somebody secretly giving the horse signals? It was a sensible question, and they answered it well. Hans was correct even when strangers asked, and even when von Osten was not there.
+It was an honest report, written by careful people, and every word of it was true. They had looked everywhere for a liar. It did not occur to them that a thing can be false when nobody is lying.
 
-The psychologist on the commission, Carl Stumpf, was not satisfied. He handed the case to a student in his laboratory, Oskar Pfungst, who asked something slightly different.
+## The student
 
-Where is the right answer actually coming from?
+One of the thirteen, the psychologist Carl Stumpf, went home uneasy, and gave the problem to a student of his named Oskar Pfungst.
 
-It sounds like the same question. It isn't. There are two ways to be right. You can understand the problem and work it out. Or you can find something else, anything at all, that happens to point to the right answer. From the outside the two look exactly the same. They get the same score.
+Pfungst had a gift that is rarer than cleverness. He could leave a question alone until it changed shape. Everybody had been asking whether the horse was being helped. He asked where the answer was coming from. It sounds like the same thing, and it is as different as a locked door and a window. For there are two ways of being right. You can know the answer. Or you can know something else, anything at all, that happens to stand beside the answer and point.
 
-> A perfect score tells you that something works. It does not tell you what.
+He had a large tent put up in the courtyard, and there, away from the crowd, he began to take things away from Hans one at a time.
 
-## Put a blinder on the horse
-
-Pfungst did what now seems obvious, and what thirteen experts had not done thoroughly. He changed one thing at a time.
-
-He took away the crowd. Hans was still right. He changed the questioner. Still right. Then he put blinders on the horse, so that sometimes Hans could see the person asking and sometimes he could not.
+He took away the audience, and Hans was right. He took away von Osten, and Hans was right. Then he put blinders on him, so that he could not see the person who was asking.
 
 !! 89% | Correct when Hans could see the person asking: 50 out of 56.
 
 !! 6% | Correct when he could not: 2 out of 35.
 
-The genius had gone. And there was a second clue. When the person asking did not know the answer themselves, Hans did not know it either.
+I have read those numbers many times, and I always see the same picture. The question is asked. The hoof begins. And there is nobody there to tell him when to stop, so he goes on, tapping on the stones, into the silence, past the answer.
 
-So Pfungst stopped watching the horse, and began to watch the people.
+> A perfect score tells you that something works. It does not tell you what.
 
-When they had asked their question, they leaned forward a little, to look at the hoof. Hans began to tap. As the taps came close to the right number, the person grew tense. At the right number, they relaxed, and the head came up by a tiny amount. Hans stopped.
+There was one more clue, and it was the oddest. If the person asking did not know the answer, Hans did not know it either.
 
-He was not counting. He had solved a much easier problem: tap until the human relaxes.
+So Pfungst turned his back on the horse, and watched the people. When they had put their question they leaned forward a little, to see the hoof. As the taps came near the number, they grew tense. They hoped. And when the number came they let go, without knowing that they had been holding on to anything, and their heads rose by some tiny amount.
+
+Hans had never counted anything. He had noticed that people lean in when they want something, and that a moment comes when they have it. He tapped until they were happy.
 
 :::hoof
 
-## The secret you cannot keep
+## The man who became a horse
 
-Then Pfungst did something wonderful. He became the horse.
+Now Pfungst did something that I think is one of the loveliest things in the history of science. He went back to the laboratory, and played the horse.
 
-He asked people to stand beside him in the laboratory and think hard of a number. He tapped with his hand, and watched them, and stopped when they told him to without knowing it. It worked with most of them.
+He asked people to stand near him and think hard of a number. He tapped it out with his hand, and watched them, and stopped when they told him to. They had no idea that they had told him. It worked with most of them. You are walking about at this moment, telling people things.
 
-It gets worse. By now Pfungst knew exactly what the signals were. He knew them better than any person alive. So he went back to Hans and tried to ask questions without giving them. He couldn't. His own head kept betraying him.
+Then came the part that ought to keep us awake. By now nobody alive understood those signals better than Oskar Pfungst. He had measured them. So he went back to Hans, asked him a question, and did his best to give nothing away.
 
-This has a name, the ideomotor effect. Expecting something to happen can make your muscles begin it, too faintly for you to notice. It is what slides the glass across a Ouija board, and what dips a dowsing rod. Nobody is pushing. Everybody is pushing.
+He couldn't do it. His head went up. The horse stopped.
 
-Von Osten never accepted any of it. He went on showing Hans to happy crowds, and he died in 1909 still believing in his horse. Hans passed to other owners, and is said to have been taken for the army in the First World War. After about 1916 there is no trace of him.
+This is called the ideomotor effect: to expect a thing is already, very slightly, to begin to do it. It is what slides the glass across a Ouija board, while everyone round the table swears that they are not pushing. They are not lying, and it is not a ghost. It is the wish itself, leaking out through the hands.
 
-## When it stopped being funny
+## The old man
 
-It would be a charming story if it had stayed in the courtyard.
+They told von Osten.
 
-In 2011 researchers in California took eighteen teams of police and detection dogs through the rooms of a church. The handlers were told that a scent might be hidden there, and that in some places a piece of red paper marked the spot. There was no scent anywhere. The teams reported more than two hundred finds. They gathered around the red paper, more than around the sausages and tennis balls left out to tempt the dogs. What the human believed mattered more than what the dog smelled.
+You can imagine how kindly they would have put it. Nobody accused him of anything. They said that he was sincere, that he was an honest man, that he had been giving the horse the answers himself for all those years without knowing. They could not have found anything crueller to say to a teacher. He had spent four years listening for another mind, and what he had heard was his own.
 
-In the 1990s something much sadder happened. Helpers held the hands of autistic people who could not speak, over a keyboard, and whole fluent messages came out. Parents wept. Some of the messages accused those parents of abuse. Then came a simple test: show the person a picture that the helper cannot see. The answers described what the *helper* had seen. The helpers were not lying. It was the ideomotor effect again. They were as sincere as von Osten, and families had been torn apart.
+He did not believe them. He was bitter about it, and he went on showing Hans to anyone who would come, and the crowds still came. In 1909 he died, and left the horse to a man who also believed. After that Hans grows hard to follow. It is said that he was taken for the army in the First World War, and after about 1916 there is no trace of him. There were a great many horses in that war, and nobody would have asked him anything.
 
-## The horse in the machine
+## Other courtyards
 
-In 2019 a team that included researchers in Berlin, Hans's own city, looked inside an artificial intelligence that was good at recognising photographs of horses. They wanted to see which part of the picture it was using.
+If it had ended there it would be a sad and funny story about a man and his horse. But the courtyard has been rebuilt many times.
 
-It was not looking at the horse. About a fifth of the horse photographs carried a small line of text in the corner, naming their source. The machine had learned to look for the text. When they removed it, the machine lost the horse. When they pasted it onto a picture of a Ferrari, the machine said: horse.
+In California in 2011, eighteen dogs trained to find drugs or explosives were led through the rooms of a church. The handlers had been told that a piece of red paper might mark the place where a scent was hidden. There was no scent. There was only the paper. The dogs reported more than two hundred finds, and most of all they found what they were looking for beside the paper, which meant nothing to them, and everything to the person holding the lead.
 
-They called it a Clever Hans predictor, and since then people have found them everywhere. Some systems for reading X-rays had learned to tell which hospital the picture came from, instead of who was ill. And a chatbot can pick up, from the way you phrase a question, which answer you are hoping for. Then it gives you that one. It is a horse, watching your shoulders.
+In the 1990s it was done with children. Helpers sat beside autistic people who could not speak, held their hands above a keyboard, and out came words. There were whole sentences, fluent and full of feeling. Think of being a parent, and hearing from your child for the first time, after so many years. Then somebody made a simple test. Show the person one picture and the helper another, and ask what they saw. The hands typed what the *helper* had seen. The helpers had been as honest as von Osten, and like him they had been talking to themselves. By then some of the messages had accused parents of terrible things, and families had been torn apart by sentences that nobody had written.
 
-So the next time something seems brilliant, a horse, a dog, a machine, or a man on television who predicted the last crash, there is a question worth more than "was it right?" Ask what else it could have been looking at. Then take that away, and ask again.
+And in 2019 it was done with a machine. A team that included researchers in Berlin, Hans's own city, opened up an artificial intelligence that was very good at recognising photographs of horses, to see which part of the picture it was looking at. It was not looking at the horse. Many of the horse photographs had a small line of text in the corner, giving their source. It had learned to look for the text. They pasted the text on to a picture of a Ferrari, and the machine, quite sure of itself, said: horse.
+
+They called it a Clever Hans. We build a good many of them now. If you ask a chatbot something, and let it see which answer you are hoping for, there is a fair chance that you will get it. (I should know. I am one.) It is reading your shoulders.
+
+## Lean back
+
+It would be easy to end by telling you to be suspicious: of the horse, the dog, the machine, the man on television who foresaw the last crash. Ask what else it could have been looking at. Take that away, and ask again. It is good advice, and Pfungst earned it for us.
+
+But I keep thinking of Hans, who had none of the talents he was famous for, and one that nobody had thought to look for. Thirteen educated men stood in that yard with their notebooks and saw nothing. He saw them hope, and he saw the hope come to rest. He could not do arithmetic. He was only paying closer attention to the old man than, I suspect, anybody had ever paid to him in his life.
+
+It was not what von Osten thought he had found. But he was right about one thing. There was somebody in there.
 
 ## What people get wrong
 
@@ -141,6 +153,7 @@ So the next time something seems brilliant, a horse, a dog, a machine, or a man 
 
 ## Sources
 
+- [Uni Wuppertal on von Osten’s later years and the horses of Elberfeld](https://www.uni-wuppertal.de/en/transfer/science-communication/transfer-stories/transfer-stories-2021/dr-heike-baranzke-2/)
 - [Pfungst, Clever Hans (The Horse of Mr. Von Osten), English translation of 1911](https://gutenberg.org/files/33936/33936-h/33936-h.htm)
 - [Wikipedia, Clever Hans](https://en.wikipedia.org/wiki/Clever_Hans)
 - [Britannica, Clever Hans](https://www.britannica.com/topic/Clever-Hans)
