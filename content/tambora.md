@@ -5,7 +5,7 @@ field: Climate
 date: 2026-12-25
 word: taintu
 cover: tambora.jpg
-credit: Cover: a dropped ice cream. Look for the ship.
+credit: Cover: the smoke of a small mountain, and a word that means hand.
 ---
 On 5 April 1815, the British in Java heard cannon fire. They sent out soldiers and boats to find the battle. There wasn't one.
 
