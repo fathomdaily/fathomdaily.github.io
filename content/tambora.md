@@ -5,7 +5,7 @@ field: Climate
 date: 2026-12-25
 word: taintu
 cover: tambora.jpg
-credit: Cover: the smoke of a small mountain, and a word that means hand.
+credit: Cover: a hand made of ash, holding back the light from a field on the other side of the world.
 ---
 On 5 April 1815, the British in Java heard cannon fire. They sent out soldiers and boats to find the battle. There wasn't one.
 
@@ -55,6 +55,10 @@ Crops can put up with a cool summer. They cannot put up with being murdered once
 
 So thousands of families gave up and went west, to Ohio and beyond. In Europe, the price of bread climbed and people rioted. Switzerland had its last great famine. One historian called it the last great subsistence crisis of the Western world.
 
+In Asia, the thing that broke was the rain. Hundreds of millions of people lived by the monsoon, and the monsoon lost its rhythm. In India the rains came late, after a drought, and then they came as floods. In Yunnan, in the south-west of China, cold winds and heavy rain ruined one rice crop after another, and people starved.
+
+The West remembers a lost summer. Much of Asia lost its harvest too, and hardly anyone gave that a name.
+
 ## The worst holiday in literature
 
 In June 1816, some young English people had taken houses by Lake Geneva. One was Lord Byron. With him were his doctor, John Polidori, the poet Percy Shelley, and Mary Godwin, who was eighteen, and would soon be Mary Shelley.
@@ -71,7 +75,7 @@ It is tempting to keep pulling.
 
 In Mannheim, in 1817, Karl Drais rode out on a wooden machine with two wheels, pushing himself along with his feet. It was the ancestor of the bicycle. Oats had become very expensive, and so had horses. Was that why he built it? Perhaps it helped. But he had been trying to build a carriage without horses for years before the mountain went up.
 
-In Bengal, the rains went wrong, and in 1817 a deadly cholera broke out that would travel most of the world. In Yunnan, in China, the rice failed for three years. Some historians draw a line from Tambora to both. Others say that we are fitting a wonderful villain to crimes that had several culprits.
+In 1817, after the broken monsoon, a deadly cholera spread out from Bengal and went on to travel most of the world. In Yunnan, farmers who had lost their rice turned to growing opium. Some historians draw a line from Tambora to both. Others say that we are fitting a wonderful villain to crimes that had several culprits.
 
 Both are worth hearing. A volcano can load the dice. It does not throw them.
 
@@ -119,6 +123,7 @@ Meanwhile, some people wonder whether we should do it on purpose: spray a little
 - **5 April 1815** Tambora begins. In Java it is mistaken for cannon.
 - **10 April 1815** The great eruption. The summit falls in.
 - **June 1816** Snow in New England. Ghost stories on Lake Geneva.
+- **1816** In India the monsoon comes late, and then in floods.
 - **1817** Drais rides his running machine. Cholera breaks out in Bengal.
 - **1818** *Frankenstein* is published.
 - **1819** *The Vampyre* follows.
