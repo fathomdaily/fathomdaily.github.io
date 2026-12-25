@@ -10,6 +10,21 @@ const tween=(from,to,ms,f,done)=>{if(calm){f(to);done&&done();return()=>{}}let i
 const n=x=>Math.round(x).toLocaleString('en-GB');
 
 const PLAY={
+veil(el){
+  const rows=Array.from({length:24},(_,i)=>`<rect class="v" x="235" y="${20+i*12.5}" width="330" height="12.500" shape-rendering="crispEdges" fill="#f3e6c4" opacity="0"/>`).join('');
+  const s=svg('0 0 800 340',`<rect width="800" height="340" fill="#0a3a44"/><circle cx="-34" cy="170" r="120" fill="#ffb35c"/><g class="rays" stroke="#ffb35c" stroke-width="5" stroke-linecap="round">${[-2,-1,0,1,2].map(k=>`<path d="M118 ${170+k*52}H${k===0?226:Math.abs(k)===1?236:276}"/>`).join('')}</g><defs><clipPath id="gl"><circle cx="400" cy="170" r="150"/></clipPath></defs><circle cx="400" cy="170" r="150" fill="#1c7f86"/><g clip-path="url(#gl)"><g fill="#7a9a5a"><path d="M300 60C340 30 420 40 440 70S400 130 370 120 280 100 300 60Z"/><path d="M420 150C470 140 500 180 480 230S430 280 415 240 390 160 420 150Z"/><path d="M262 190C290 180 320 200 312 240S270 250 255 225Z"/><path d="M480 70C520 70 560 110 540 130S480 110 480 70Z"/></g><g class="ash" fill="#2a1610" opacity="0"></g>${rows}</g><path d="M250 170H550" stroke="#fff" stroke-opacity=".5" stroke-width="1.500" stroke-dasharray="4 7"/><path class="mt" d="M-17 12L-5 -11L5 -11L17 12Z" fill="#ff6a3d" stroke="#2a0d04" stroke-width="2"/><g font-family="Jost,sans-serif" font-weight="500" fill="#fff" text-anchor="end"><text class="mo" x="776" y="52" font-size="${small()?36:26}"></text><text class="te" x="776" y="${small()?100:88}" font-size="${small()?36:26}" fill="#ffc3a8"></text></g>`,'The Earth beside the Sun, with a veil spreading from a volcano');
+  const {c,o}=shell(el,'Cancel summer yourself','Choose what your volcano throws up, and where it stands. Then set it off.',s),q=x=>s.querySelector(x),v=[...s.querySelectorAll('.v')];let gas=false,trop=true,stop=()=>{};
+  q('.ash').innerHTML=Array.from({length:70},(_,i)=>{const a=i*2.4,r=9*Math.sqrt(i);return`<circle cx="${(r*Math.cos(a)).toFixed(1)}" cy="${(r*.7*Math.sin(a)).toFixed(1)}" r="4"/>`}).join('');
+  const Y=()=>trop?170:62,X=()=>trop?456:420;
+  const draw=m=>{const up=gas?(1-Math.exp(-m/2.5))*Math.exp(-m/13)*1.45:0,w=.05+.95*(1-Math.exp(-m/4));
+    v.forEach((x,i)=>{const la=(i-11.5)/12;x.setAttribute('opacity',(up*.62*(trop?Math.exp(-Math.pow(la/(w*1.25),2)):Math.exp(-Math.pow((la+.72)/(.1+w*.42),2)))).toFixed(3))});
+    q('.ash').setAttribute('opacity',m>0?Math.max(0,1-m/1.6)*.9:0);q('.ash').setAttribute('transform',`translate(${X()} ${Y()}) scale(${.4+Math.min(m,1.6)*.6})`);
+    q('.rays').setAttribute('opacity',(1-up*.65).toFixed(2));q('.mo').textContent=m>0?`Month ${Math.round(m)}`:'';const t=up*(trop?.6:.25);q('.te').textContent=m>0?(t<.05?'No change':`−${t.toFixed(1)} °C`):''};
+  const set=()=>{stop();q('.mt').setAttribute('transform',`translate(${X()} ${Y()})`);draw(0);bs.forEach(([b,f])=>b.setAttribute('aria-pressed',f()));o.textContent=`${gas?'Mostly sulphur':'Mostly ash'}, ${trop?'on the equator':'in the far north'}. What will it do to next summer?`};
+  const bs=[['Ash',()=>!gas,()=>gas=false],['Sulphur',()=>gas,()=>gas=true],['Equator',()=>trop,()=>trop=true],['Far north',()=>!trop,()=>trop=false]].map(([t,on,f])=>[button(c,t,()=>{f();set()}),on]);
+  button(c,'Erupt',()=>{stop();o.textContent='There it goes…';stop=tween(0,36,calm?0:5200,draw,()=>{o.textContent=!gas?'A terrible week for the neighbours, and then the ash fell down. Next summer went ahead as planned.':trop?'The veil spread to both poles and hung there for more than a year. Next summer is cancelled. This one is Tambora.':'The north shivered. The south never noticed. For the whole planet, you need the equator.';if(calm)draw(gas?8:1)})}).style.background='#f3e6c4';
+  const note=document.createElement('p');note.className='play-n';note.textContent='Simplified. The figure is a rough change in the world’s average.';el.append(note);set();
+},
 tipping(el){
   const S=small(),C=S?10:20,Rw=100/C,G=S?38:40,W=C*G+20,H=Rw*G*1.12+20;
   const order=Array.from({length:100},(_,i)=>i).sort((a,b)=>(a*61+17)%101-(b*61+17)%101),rank=[];order.forEach((x,i)=>rank[x]=i);
