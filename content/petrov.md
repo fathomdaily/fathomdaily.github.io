@@ -1,119 +1,133 @@
 ---
 title: Five Missiles Made of Sunlight
-dek: Just after midnight in September 1983, a Soviet computer announced that America had started a nuclear war. One man had a telephone, a few minutes, and a doubt.
+dek: One night in 1983 a Soviet computer announced that the end of the world had begun. A man looked at it, and thought, and did nothing.
 field: History
 date: 2026-12-26
 word: Oko
 cover: petrov.jpg
-credit: Cover: five missiles climbing over the clouds, and one man with a telephone. Look again. It is only the sun.
+credit: Cover: the whole world asleep, and one light on the edge of it. It could be the morning.
 ---
-He had a telephone in one hand, an intercom in the other, and the end of the world on the wall in front of him.
+The word on the wall is *Start*, and it is flashing.
 
-It was a little after midnight on 26 September 1983, in a bunker outside Moscow. Lieutenant Colonel Stanislav Petrov had the night watch. It was a job in which nothing was supposed to happen. A siren had gone off, and a screen had lit up with a word, and the word was *launch*. It meant that a missile had left the ground in the United States and was coming over the top of the world.
+It is a few minutes past midnight, 26 September 1983, in a bunker outside Moscow. A siren is going, and it is not a drill. On the panel in front of Lieutenant Colonel Stanislav Petrov a red button has begun to pulse. By one account it was not even meant to be his shift. A missile has been launched from the United States.
 
-He was still looking at it when there was another. Then a third, and a fourth, and a fifth. The computer took back the word *launch*, and put up a longer one, *missile strike*. It had also been asked to say how sure it was. It said that it was as sure as it could be.
+He is forty-four years old. He has a telephone in one hand and an intercom in the other, and there are people at the other end of both of them, waiting for him to tell them what he sees.
 
-On the other end of the telephone, people were waiting for him to tell them what he saw.
+Then the siren begins again. There is a second missile. There is a third, and a fourth, and then a fifth, and the machine has stopped saying *start*. It says *missile strike*. It is asked how reliable this information is, and it replies that the reliability is of the highest order.
 
-## The eye
+"I'll admit it," he said, a long time afterwards. "I was scared."
 
-The thing that had seen the missiles was called Oko. It is an old Russian word, one that you would find in a poem and not in a conversation, and it means *eye*.
+He has about fifteen minutes. Everything that you have ever loved is on the other side of them.
 
-It was a ring of satellites, and it was quite new. Each one went out nearly 40,000 kilometres into space, turned, hung there for hours as if it were thinking, and fell back past the Earth again. All that while it was looking at a few fields in the middle of America, where there were farms, and cows, and lids of concrete with missiles underneath. It was waiting for a flame.
+## How to build such a room
 
-A flame is not easy to see against a whole bright planet. So the satellites were made to look slantwise, past the rim of the Earth, where a rocket would show up against the black. It was a clever way round the difficulty. It meant that the eye was always squinting along the edge of the world, at the very place where the sun comes and goes.
+It took two countries thirty years to put him in that chair, and the terrible thing is that every step had been reasonable.
 
-Why did it have to be so quick? Because a missile takes about half an hour to cross from one country to the other. Both countries were afraid that the first blow would destroy everything they had to strike back with. So each had made itself ready to fire as soon as it saw the other's missiles in the air, and before they came down. It was called launch on warning. It is a way of answering a letter before you have opened it.
+If my enemy can destroy me, I had better be able to destroy him back, for then he will leave me alone. That is reasonable. But a missile crosses the world in half an hour. He might destroy my missiles where they stand, before I can use them, and then I should have nothing to frighten him with. So I must be ready to fire while his are still in the air. That is reasonable too, if you say it quickly. And to fire while they are still in the air, I must see them go up. I must have an eye that never shuts.
 
-By one Russian account, the men who governed the Soviet Union would have had 28 minutes at most between a launch and a decision. Fifteen of those belonged to Petrov.
+They called it Oko, which is an old Russian word, a word out of songs and prayers, and means exactly that. It was a flock of satellites. They swung out almost 40,000 kilometres into the dark, and hung there, staring past the rim of the Earth at some wheat fields in the middle of America where there were missiles under the ground. The eye watched for a flame. When it saw one it told a computer, and the computer told a man. The man picked up the telephone and told his generals, and the generals told a sick old leader in the Kremlin, who would be woken, and helped to sit up, and asked if he wished to end the world. By one Russian account he would have had less than half an hour to think about it.
 
-## A bad month
+Follow it from one end to the other. Each part has been made to pass the message on. There is only one place where it goes through a human being who might stop and look at it, and even he has been put there to be quick.
 
-You have to know what sort of September it was.
+And that month everybody was afraid. Three weeks before, a Korean airliner had strayed over Soviet territory in the night, and a Soviet pilot had shot it down, with 269 people in it. The American president had called Petrov's country an "evil empire". For two years, in every Western capital, KGB officers had been under orders to look for signs of the coming attack, and to report how many windows were lit in the ministries at night. Many of them thought that it was nonsense. They counted the windows anyway, and sent in the number. In Moscow somebody added it to all the other numbers, and saw that there was a pattern.
 
-On the first of the month a Korean airliner had lost its way at night and flown over Soviet territory, and a Soviet fighter had shot it down. There were 269 people aboard. In the spring President Reagan had called the Soviet Union an "evil empire", and announced that he was going to build a shield in space. If you have a shield, they thought in Moscow, it is because you mean to use the sword.
+> When you order people to look for the thing you are most afraid of, they will find it for you. It is only a matter of when.
 
-They had been thinking so for some time. Since 1981 every KGB station in the West had been under orders to look for signs that an attack was being prepared. Were the lights on late in the ministries? Were the blood banks filling up? Most of the officers did not believe in it. But they had been told to send reports, and they were paid to send reports. So on a wet evening in some foreign capital a bored man counted the lit windows, and wrote down the number, and in Moscow the number was added to the other numbers, and it grew.
+So the message that came to Petrov that night was not a surprise. It was much worse than that. It was what everybody had been expecting.
 
-It is a dreadful thing to ask people to find what you are afraid of. They always do.
+## What he had to go on
 
-> Everyone had been told to look for the beginning of a war. It was only a question of who would be the first to see one.
+He has the telephone against his ear. He could simply read out what is written on the wall. No one would ever blame him. In all likelihood, there would be no one left to do it.
 
-## Five
+He doesn't, and at first he can hardly say why. "I had a funny feeling in my gut," is how he put it. But a feeling like that is usually a thought that has run on ahead, and if you go after it you can see where it was going.
 
-So nobody in the building would have blamed him. He had only to read out what was written on the wall.
+It was going towards the number five. He had been taught what the end would look like. It would be hundreds of missiles, rising all together, because the only reason to strike first is to leave nobody alive to strike back. If you are going to do the most dreadful thing that has ever been done, you do not do a little of it. Who would begin a war like that with five?
 
-He did not like it, though, and what he did not like was the number.
+Then there was the machine. He knew it well, as you know a colleague. It was new, and it had been hurried, and it had faults, and now it was telling him that it had never been so certain of anything. He did not find that reassuring. A thing that is never in doubt has not understood the question.
 
-He had been taught what an American attack would look like. It would be hundreds of missiles, all at once, because the only sense in striking first is to leave nothing standing. Here were five. Who sets out to destroy the largest country on Earth, and brings five?
+And there was the radar. The stations on the ground could see the missiles themselves, and not just their light, but only when they had climbed above the curve of the Earth. He asked, and there was nothing there. It might mean that there was nothing. It might mean that there was nothing yet.
 
-And he knew the machine. It had been hurried into service, and he did not trust it. When it told him that its confidence was the highest possible, this did not comfort him. He had worked with it for long enough to know that it had no business being so sure of anything.
-
-He asked for the radar. The radar stations on the ground looked for the thing itself, and not only for its light. But they could not see over the curve of the Earth, and it would be some minutes before a missile rose into their view. They reported nothing. That might mean that nothing was there. It might mean that nothing was there yet.
+That is all he had: an odd number, a bad opinion of a computer, and a silence. It does not amount to knowing. He never claimed that it did. Thirty years later he was asked how sure he had been, and he said fifty-fifty.
 
 :::alarm
 
-You would like to hear, I expect, that he knew. He said for the rest of his life that he had not known. Asked about it thirty years afterwards, he put it at fifty-fifty.
+Think about what it would be to say it, then, with a coin still turning over in the air. If he reports an attack, and there is none, he may have killed everyone. If he reports a false alarm, and he is wrong, then he has held the door open for the men who are coming to murder his family, and the last thing that his country ever does will be to do nothing, because he told it to.
 
-He told them that it was a false alarm. He said it into the telephone in the voice of a man reporting a broken lamp. Then he put it down, and there was nothing to do but wait, and find out if he was right in the only way that there was.
+He speaks into the telephone. It is a false alarm, he says.
 
-The minutes went by. I am not going to pretend that I can describe them. At the end of them it was still night outside, and Moscow was still there, with everybody asleep in it.
+## Twenty-three minutes
 
-## What the eye saw
+And now he has to wait, to find out if it is true.
 
-It had been the sun.
+I have tried to imagine those minutes, and I always end by going outside. It is a mild night at the end of September. Moscow is asleep, eight million people and more, with their windows open a little and tomorrow's clothes on the chair. In Kansas it is still Sunday afternoon, and somebody is mowing a lawn. There is someone being born. There are two people having a stupid argument in a kitchen, and they will make it up by Thursday, if there is a Thursday. If you were alive that day, you are in this too. You were doing something. You have no idea what it was, because it was an ordinary day, and nothing happened.
 
-It was a few days after the equinox. It was midnight in Moscow, but over the northern plains of America it was a September afternoon, and there were some very high clouds with the sun on them. And for a little while, the sun, and the tops of those clouds, and a satellite far out over the edge of the world came into a line. The light struck the cloud and glanced off, straight into the eye. It was bright and it was hot, and it was just where a flame would be.
+If you were not alive yet, then you were waiting as well.
 
-![Animated drawing: a ray of light from the Sun strikes a cloud at the edge of the Earth and bounces up into a satellite, which then reports a missile](photos/oko-glint.svg "How to mistake an afternoon for a war. The satellite looks along the edge of the Earth, and the light comes off a cloud at exactly the wrong angle. Not drawn to scale.")
+And in the bunker, a man is looking at a clock. If he is wrong it will not come as a message. There will only be a light, and he will not have time to be sorry.
 
-That is the best explanation that we have. The Soviet investigators never published theirs.
+"Twenty-three minutes later I realised that nothing had happened," he said. "It was such a relief."
 
-It must have been a beautiful day, over there. Somebody may have been out in a yard in North Dakota, taking in the washing, and looked up.
+## The sun
 
-## The logbook
+It was the sun that had done it.
 
-At first they said that he had done well. Then there was an inquiry, and somebody noticed that he had not filled in the logbook.
+It was midnight where he was, but in the American north it was a bright September afternoon, and there were thin clouds, very high up, over the missile fields. It was a few days after the equinox. For a little while the sun, and the tops of the clouds, and a satellite far away over the edge of the world came into line. The light touched the cloud, and slid off it, and went straight into the open eye.
 
-He had not written things down as they happened. Why not? He told them that he had had a telephone in one hand and the intercom in the other, and that he did not have a third hand.
+![Animated drawing: a ray of light from the Sun strikes a cloud at the edge of the Earth and bounces up into a satellite, which then reports a missile](photos/oko-glint.svg "How an afternoon was mistaken for a war. The satellite looks along the edge of the Earth, and the sunlight comes off a cloud at exactly the wrong angle. Not drawn to scale.")
 
-They gave him a reprimand. It was for the paperwork.
+That is the best explanation anyone has. The Soviet inquiry was never published. But I believe it, because it is so exactly what we are like. We had put a great eye into the heavens, and it had looked down on the whole shining Earth, on a fine day, and seen the thing that we had told it to look for.
 
-You can see how it must have looked from where they sat. If he was a hero, then the great new system was a fool, and people would have to be asked about that, important people. It was much better that nothing had happened. So nothing had. He left the army the next year, and worked as an engineer until his wife fell ill, and then he looked after her until she died. He lived in a small flat in a small town, on a small pension, and grew potatoes. For fifteen years hardly anyone knew. He was not told that he had saved the world, and it does not seem to have crossed his mind to mention it.
+## A third hand
 
-## The second time
+At first they praised him. Then came the questions.
 
-I should like to say that everyone had learned something. But they could not learn from it, because they did not know that it had happened.
+They went on for a long time. What the investigators could not get over was the logbook. A duty officer writes down what happens, as it happens, and Petrov's page was blank. Why was that? He said that he had had a telephone in one hand and an intercom in the other, and he did not have a third hand.
 
-Six weeks later, NATO held an exercise called Able Archer. It was a rehearsal, done every year, of how one would go about asking for permission to use nuclear weapons. That autumn there was rather more of it than usual. Nineteen thousand American soldiers were flown to Europe in aircraft that kept their radios silent. Commanders moved out of their ordinary headquarters into the ones that were meant for war. To those who were taking part it was a drill, and probably a dull one, with sandwiches.
+They reprimanded him for it.
 
-But there were people on the other side with a list in their hands, and they had been told to watch for exactly this. Some Soviet air units in Central Europe were put on an unusual alert.
+You could laugh. But I think that they had seen the problem quite clearly. If this man had done right, then the system had done wrong, the whole of it, the billions of roubles and the important men who had put their names to it. It could not be thanked and shamed on the same night. And there was something worse, which nobody would have cared to write down. The whole enormous machine of fear only worked if everyone in it could be counted on to pass the message along. The enemy had to believe that. They had to believe it of themselves. And here was somebody who had been handed the message, and had looked at it, and thought.
 
-An American general in Germany, Leonard Perroots, was told about it. The proper thing would have been to raise his own side's alert in reply. Then they would have raised theirs, and he his. He thought about it, and did nothing. He had no idea how frightened they were. A secret report to the President said afterwards that it had been a "fortuitous, if ill-informed" decision, and that the two countries may have been on a "hair trigger" without the Americans having noticed.
+He had saved them, and he was exactly what they could not afford to have.
 
-So it happened twice in one autumn. Something came down the wire that wanted to be answered with something larger, and a man looked at it, and did not send it on.
+He left the army the next year. His wife grew ill, and he looked after her until she died. He lived in a small flat, on a small pension, and grew potatoes.
 
-## How close?
+## The same autumn, again
 
-Not everybody thinks that it was very close, and they may be right.
+Nobody else had been told, so nobody had learned anything.
 
-There was no button in front of Petrov. If he had passed on the warning it would have gone to the General Staff, and then to a sick old man in the Kremlin, and somebody along the way might well have asked about the radar. Somebody might have noticed that it was only five. As for Able Archer, there are historians who believe that the Soviet leaders were never as frightened as they let it be thought. They argue about it still. It is a hard thing to measure, a war that did not take place.
+Six weeks later NATO rehearsed the end of the world. It did this every year, and the exercise was called Able Archer, but this time it was done with more care. Nineteen thousand American soldiers were flown in with their radios silent. The commanders moved into their wartime headquarters, and practised asking for permission to use the bomb. It was all pretence. But on the far side of the border there were people whose orders were to look for precisely this, and they looked, and there it was. Soviet aircraft in Central Europe were put on an unusual alert.
 
-But I notice that whenever people explain why we were not really in danger, it comes down to the hope that at the next desk there would have been another person who stopped to think. Petrov himself was not hopeful about that. He believed that any of his fellow officers would have picked up the telephone and reported an attack. They were soldiers, and it was what soldiers were trained to do. His own training, he used to say, had been a civilian one.
+An American general in Germany, Leonard Perroots, was told of it. He was supposed to answer. An alert is answered with an alert, which is answered with a higher one, and so on up the stairs. He decided to leave it alone. He did not know how frightened they were on the other side. Hardly any Americans did. A secret report to the President, years later, said that the two countries might have been on a "hair trigger" that autumn, and called what he did "fortuitous, if ill-informed".
 
-## The next desk
+That is twice, then, in one season. Both times the message arrived, and both times the way was clear, and somebody with every reason to send it on held it in his hand a moment longer than he was supposed to.
 
-We have better eyes now, and quicker ones. There are new missiles that would leave us less time than he had. So it is often suggested, by serious people, that the person at the desk is the slow part, and that things would go more smoothly without one.
+## Was it as close as that?
 
-A machine will tell you what it has seen, and how sure it is. It cannot tell you that it is late, that it has been a bad month, that nobody in his right mind would send five. When your smoke alarm goes off you do not run into the street in your pyjamas. You go and look at the toaster. You know something about your kitchen that the alarm doesn't. It was no more than that. He knew something about the world, and he went on knowing it, for a quarter of an hour, with a siren going.
+There are sensible people who say that it was not. The generals would have asked about the radar, they say, and the radar would have been empty. Somebody higher up would have noticed that it was only five. And there are historians who think the Kremlin was never so afraid, that autumn, as it let the world believe.
 
-In 1998 his old commander published some memoirs, and the story got out. A few lines about it were printed in a German newspaper. They were read by an undertaker named Karl Schumacher, who knew about death in the way of business, and could not get over it. He found Petrov, in his small flat, and made sure that other people heard. There were prizes, after that, and a film. They called him a hero, and he told them that he had only been doing his job. I don't think he was being modest. I think he was being exact.
+I hope they are right. But look at what they are hoping for. It is another Petrov, a little further along the wire. When you take the argument to pieces, there is nothing inside it but the belief that sooner or later the message would have reached a person who would stop. He was not so sure. He said that if any of the others had been on duty that night, he thought that they would have reported it.
 
-In September 2017 Schumacher rang him up to wish him a happy birthday.
+It matters, because we are taking the chairs away. The newest missiles leave less time than he had, and the machines that watch for them are far cleverer than Oko, and it is becoming quite respectable to say that a human being only slows things down. That is true. It is what he was for. The eye had seen a light, and the computer had done its sums, and neither of them had made a mistake that it could have found. To find it you had to know something that was not on the screen. You had to have some idea of what people are like, even your enemies, even at midnight, and to feel that five was wrong.
 
-It was his son who came to the telephone. Petrov had died in May, he said. It had been four months. Nobody had thought to tell the newspapers. A man who had once stopped the end of the world had come to the end of his own, and it had simply not been reported.
+## Nothing
 
-He would have understood. The most important thing that he ever did was to pick up a telephone, and say that there was nothing to report.
+For ten years he did not tell his wife.
+
+When it came out, in the end, she wanted to know what it was all about. So what did you do, she asked him.
+
+"Nothing," he said. "I did nothing."
+
+The fame came later, when she was gone. His old commander put him in a book of memoirs. A German undertaker, of all people, read a few lines about it in a newspaper, and went to find him, and wouldn't let the matter rest. There were prizes, and there was a film with him in it. He was courteous about it all. It was his job, he told them. He seems to have been the only person in the whole affair who did not think that he had done something remarkable.
+
+He died in May 2017. No newspaper reported it. In September the undertaker rang him up to wish him a happy birthday, and his son answered the telephone, and that was how the world found out, four months late.
+
+We are not good at this. We know how to remember a war. We build arches for it, and cut the names in stone. But I don't know of any arch for the twenty-sixth of September, and it is hard to think what you would put on it. There would have to be a lawn, half mown. There would have to be a kitchen, and two people making up a quarrel. There would have to be you, on whatever day it is, with your cup of tea going cold beside you, reading about something that did not happen.
+
+*So what did you do?*
+
+*Nothing.*
+
+It is all still here.
 
 ## What people get wrong
 
@@ -121,7 +135,7 @@ He would have understood. The most important thing that he ever did was to pick 
 
 **He disobeyed orders.** His work was to judge what the satellites saw and to report it. He judged it, and he reported it.
 
-**He had his finger on the button.** He didn't have one. He had a telephone, which turned out to be the more important instrument.
+**He had his finger on the button.** There was a red button on his panel. He said later that it had never been made to work, because nobody wanted to leave such a thing to one person. The telephone was the dangerous instrument.
 
 **It was a computer bug.** The satellite saw a real light. It was only wrong about what the light was.
 
@@ -181,6 +195,7 @@ He would have understood. The most important thing that he ever did was to pick 
 - [Meduza: The man who prevented nuclear war (in Russian)](https://meduza.io/feature/2017/09/16/chelovek-kotoryy-predotvratil-yadernuyu-voynu)
 - [Toronto Star on Petrov and the logbook (2017)](https://www.pressreader.com/canada/toronto-star/20170923/282866551036676)
 - [APS News: September 1983](https://www.aps.org/apsnews/2026/09/1983-averting-potential-nuclear-war)
+- [Washington Post: "I had a funny feeling in my gut" (1999)](https://www.washingtonpost.com/wp-srv/inatl/longterm/coldwar/soviet10.htm)
 - [Oko, Wikipedia](https://en.wikipedia.org/wiki/Oko)
 - [National Security Archive: the 1983 war scare, declassified](https://nsarchive.gwu.edu/legacy-posting/1983-war-scare-declassified-real)
 - [National Security Archive: the Soviet side](https://nsarchive.gwu.edu/briefing-book/aa83/2018-11-05/soviet-side-1983-war-scare)
