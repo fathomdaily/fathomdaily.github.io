@@ -1,4 +1,4 @@
-"""Makes the two animated drawings in assets/photos: prion.svg (Kuru) and oklo-breathing.svg (Oklo)."""
+"""Makes the animated drawings in assets/photos: prion.svg (Kuru), oklo-breathing.svg (Oklo) and oko-glint.svg (the false alarm of 1983)."""
 from math import sin, cos, pi, hypot
 import random
 OUT = 'assets/photos/'
@@ -63,3 +63,20 @@ open(OUT + 'oklo-breathing.svg', 'w').write(f'''<svg xmlns="http://www.w3.org/20
 <ellipse class="pool" cx="600" cy="430" rx="246" ry="72" fill="#2f8f96"/>
 <g class="water" fill="none" stroke="#7fd0cf" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">{cracks}</g>
 <ellipse class="heat" cx="600" cy="430" rx="440" ry="190" fill="url(#h)"/></svg>''')
+
+# --- 1983: how sunlight on a cloud looked like a missile
+random.seed(83)
+sky = ''.join(f'<circle cx="{random.randint(10, 1190)}" cy="{random.randint(8, 300)}" r="{random.choice([1, 1.4, 2])}"/>' for _ in range(60))
+open(OUT + 'oko-glint.svg', 'w').write(f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560"><defs><radialGradient id="s"><stop offset="0" stop-color="#ffd58a"/><stop offset=".3" stop-color="#ffb35c"/><stop offset="1" stop-color="#ff7a3d" stop-opacity="0"/></radialGradient><radialGradient id="f"><stop offset="0" stop-color="#fff6df"/><stop offset=".4" stop-color="#ffb35c" stop-opacity=".8"/><stop offset="1" stop-color="#ff7a3d" stop-opacity="0"/></radialGradient></defs><style>
+.ray{{fill:none;stroke:#ffb35c;stroke-width:6;stroke-linecap:round;stroke-dasharray:640;stroke-dashoffset:640;animation:a 9s linear infinite}}.two{{stroke:#fff0cf;animation-name:b}}
+@keyframes a{{0%,6%{{stroke-dashoffset:640;opacity:1}}26%,80%{{stroke-dashoffset:0;opacity:1}}90%,100%{{stroke-dashoffset:0;opacity:0}}}}
+@keyframes b{{0%,30%{{stroke-dashoffset:640;opacity:1}}48%,80%{{stroke-dashoffset:0;opacity:1}}90%,100%{{stroke-dashoffset:0;opacity:0}}}}
+.flash{{transform-origin:640px 292px;animation:f 9s ease-in-out infinite}}@keyframes f{{0%,25%{{opacity:0;transform:scale(.3)}}31%{{opacity:1;transform:scale(1.15)}}40%,80%{{opacity:.95;transform:scale(1)}}90%,100%{{opacity:0;transform:scale(.6)}}}}
+.ghost{{animation:g 9s linear infinite}}@keyframes g{{0%,50%{{opacity:0}}56%,80%{{opacity:1}}90%,100%{{opacity:0}}}}
+{CALM.replace('*{animation:none!important}', '.ray{animation:none;stroke-dashoffset:0}.flash,.ghost{animation:none}')}</style><rect width="1200" height="560" fill="#04202a"/><g fill="#f7e6cb" opacity=".55">{sky}</g>
+<circle cx="70" cy="200" r="190" fill="url(#s)"/><circle cx="70" cy="200" r="46" fill="#ffd58a"/>
+<circle cx="470" cy="1130" r="860" fill="#0d5560"/><circle cx="470" cy="1130" r="842" fill="#1c7f86"/>
+<path class="ray" d="M124 209L628 291"/><path class="ray two" d="M650 289L1012 134"/>
+<circle class="flash" cx="640" cy="292" r="74" fill="url(#f)"/><g fill="#f7e6cb"><ellipse cx="640" cy="304" rx="56" ry="11"/><ellipse cx="620" cy="297" rx="24" ry="11"/><ellipse cx="655" cy="295" rx="28" ry="13"/></g>
+<g transform="translate(1050 116) rotate(-23)"><rect x="-86" y="-15" width="58" height="30" fill="#3aa0a6"/><rect x="28" y="-15" width="58" height="30" fill="#3aa0a6"/><rect x="-28" y="-22" width="56" height="44" rx="5" fill="#f7e6cb"/><path d="M-14 22H14L20 40H-20Z" fill="#d9b98a"/></g>
+<g class="ghost"><g transform="translate(1050 218)"><rect x="-66" y="-2" width="132" height="116" rx="12" fill="#f7e6cb"/><path d="M0 16C13 30 14 48 12 70H-12C-14 48 -13 30 0 16Z" fill="#d5381b"/><path d="M-12 54L-25 76H-12ZM12 54L25 76H12Z" fill="#d5381b"/><path d="M-8 76H8L0 100Z" fill="#ff9a4d"/></g></g></svg>''')

@@ -11,6 +11,47 @@ float seg(vec2 p,vec2 a,vec2 b){vec2 d=b-a;return length(p-a-d*clamp(dot(p-a,d)/
 float stars(vec2 p,float k,float th){vec2 g=p*k,i=floor(g);float r=h(i);vec2 c=vec2(h(i+3.),h(i+9.))*.7+.15;return r>th?S(.11,.0,length(fract(g)-c))*(r-th)/(1.-th):0.;}
 `;
 const art={
+petrov:`float box(vec2 p,vec2 c,vec2 b,float r){vec2 d=abs(p-c)-b+r;return length(max(d,0.))+min(max(d.x,d.y),0.)-r;}
+float cap(vec2 p,vec2 a,vec2 b,float ra,float rb){vec2 d=b-a;float t=clamp(dot(p-a,d)/dot(d,d),0.,1.);return length(p-a-d*t)-mix(ra,rb,t);}
+void main(){vec2 p=(gl_FragCoord.xy-.5*R)/R.y;vec2 s=vec2(.10,-.175);vec2 q=p-s;float r=length(q);
+ // sky: night above, morning below
+ float g=S(-.20,.50,p.y);vec3 c=mix(vec3(.62,.36,.24),vec3(.10,.22,.29),S(.0,.42,g));c=mix(c,vec3(.018,.045,.085),S(.32,1.,g));
+ c+=vec3(1.,.62,.30)*(.62*exp(-r*r*16.)+.20*exp(-r*3.2));
+ c+=vec3(.9,.95,1.)*stars(p,46.,.955)*S(.12,.45,p.y)*.8;
+ c=mix(c,c*vec3(1.10,.96,.90)+vec3(.05,.02,.01),S(.50,.75,fbm(vec2(p.x*1.6+3.,p.y*7.)))*.55*S(.42,-.1,p.y));
+ // five climbing lights
+ for(int i=0;i<5;i++){float k=float(i)-2.;float a=k*.235+.02*sin(k*7.);vec2 d=vec2(sin(a),cos(a));float top=i==2?.585:i==1?.505:i==3?.525:i==0?.425:.445;float t=dot(q,d),x=abs(dot(q,vec2(d.y,-d.x)));float u=clamp(t/top,0.,1.);
+  float wob=(fbm(vec2(t*16.,k*9.+x*22.))-.5)*.016*(1.-u);float w=mix(.017,.0017,pow(u,.7));
+  float m=exp(-pow((x+wob)/w,2.))*S(top+.004,top-.006,t)*S(.02,.16,t);
+  c+=mix(vec3(1.,.55,.24),vec3(1.,.93,.78),u)*m*mix(.34,1.05,u*u)*(.78+.44*fbm(vec2(t*26.,k*5.+x*60.)));
+  c+=vec3(1.,.70,.40)*exp(-x/(w*5.))*.12*S(top+.02,top-.10,t)*S(.0,.2,t);
+  float al=dot(q-d*(top-.006),d);float bd=length(vec2(x,max(abs(al)-.0085,0.)))-.0021*(1.-S(.004,.012,al)*.7);c+=vec3(1.,.96,.88)*S(.0012,-.0008,bd);float hd=length(q-d*(top-.014));c+=vec3(1.,.80,.52)*.000045/(hd*hd+.00016);}
+ // the edge of the sun itself, just over the cloud
+ c=mix(c,vec3(1.,.90,.62),S(.0035,-.0035,length(q-vec2(0.,.004))-.050));
+ // sea of cloud
+ for(int i=0;i<6;i++){float z=float(i);float y0=-.150-.036*z-.010*z*z*.35;float f=3.4-z*.42;float top=y0+(fbm(vec2(p.x*f+z*13.,z*5.))-.5)*(.085+.018*z);
+  float e=top-p.y;float in_=S(-.0025-.0012*z,.0035+.001*z,e);float near=exp(-pow((p.x-s.x)*1.65,2.));
+  float body=fbm(vec2(p.x*f*2.2+z*4.,p.y*f*4.2));vec3 cl=mix(vec3(.085,.13,.18),vec3(.30,.27,.29),body*near*.9)*(1.-.11*z);
+  cl+=vec3(1.,.60,.30)*exp(-max(e,0.)*(46.-3.*z))*(.12+.80*near)*(1.-.13*z);cl+=vec3(.9,.45,.22)*near*S(.42,.72,body)*.16*(1.-z*.12);
+  c=mix(c,cl,in_);}
+ // the desk, the man, the telephone, on a dark ledge
+ vec2 m=(p-vec2(-.30,-.395))/1.28;vec3 ink=vec3(.012,.020,.030);
+ float ld=-.395+(fbm(vec2(p.x*2.2+40.,3.))-.5)*.035*S(.05,.35,abs(p.x+.30))-.16*S(.30,1.1,abs(p.x+.25));float d=p.y-ld;
+ float o=1.;
+ o=min(o,box(m,vec2(.112,.073),vec2(.066,.0045),.002));o=min(o,box(m,vec2(.163,.035),vec2(.0055,.038),.001));o=min(o,box(m,vec2(.062,.035),vec2(.0055,.038),.001));o=min(o,box(m,vec2(.142,.052),vec2(.024,.020),.001));
+ o=min(o,box(m,vec2(-.012,.052),vec2(.030,.0045),.002));o=min(o,cap(m,vec2(-.012,.05),vec2(-.012,.010),.0035,.0035));o=min(o,cap(m,vec2(-.040,.006),vec2(.016,.006),.004,.004));o=min(o,cap(m,vec2(-.044,.056),vec2(-.052,.128),.0042,.0035));
+ float b=cap(m,vec2(-.014,.068),vec2(-.008,.128),.0215,.0225);b=min(b,cap(m,vec2(-.007,.140),vec2(-.002,.162),.0095,.0085));b=min(b,length((m-vec2(.001,.1765))*vec2(1.10,.94))-.0172);b=min(b,cap(m,vec2(.012,.166),vec2(.0135,.169),.0065,.0045));
+ b=min(b,cap(m,vec2(-.004,.066),vec2(.047,.064),.0145,.0115));b=min(b,cap(m,vec2(.047,.062),vec2(.043,.012),.0105,.0075));b=min(b,cap(m,vec2(.043,.006),vec2(.060,.005),.0062,.0050));
+ b=min(b,cap(m,vec2(-.002,.134),vec2(.030,.112),.0110,.0085));b=min(b,cap(m,vec2(.030,.112),vec2(.018,.166),.0078,.0062));
+ o=min(o,b)*1.28;o=min(o,d);
+ float rim=S(.0032,.0,abs(o+.0014))*S(-.6,.5,p.x-m.y*.2+.25);c=mix(c,ink,S(.0009,-.0009,o));c+=vec3(1.,.62,.34)*rim*.13*S(.0009,-.0009,o)*S(ld-.004,ld+.01,p.y);
+ // red telephone and its cord
+ vec2 k=(m-vec2(.108,.0775))/1.35;float t=cap(k,vec2(-.0105,.0040),vec2(.0105,.0040),.0040,.0040);t=min(t,cap(k,vec2(0.,.006),vec2(0.,.0140),.0100,.0052));
+ t=min(t,min(cap(k,vec2(-.0060,.016),vec2(-.0068,.0205),.0014,.0014),cap(k,vec2(.0060,.016),vec2(.0068,.0205),.0014,.0014)));t*=1.35;
+ float hs=min(cap(m,vec2(.0235,.157),vec2(.0205,.190),.0030,.0030),min(cap(m,vec2(.0215,.1545),vec2(.0190,.1570),.0046,.0046),cap(m,vec2(.0185,.1915),vec2(.0165,.1890),.0046,.0046)));
+ float cx=clamp((m.x-.026)/(.090-.026),0.,1.);float cy=mix(.151,.0835,cx)-.034*sin(cx*3.1416);float sl=(.0835-.151)/.064-.034*3.1416*cos(cx*3.1416)/.064;float cd=abs(m.y-cy)/sqrt(1.+sl*sl)-.0011;if(m.x<.024||m.x>.091)cd=1.;
+ t=min(min(t,hs),cd)*1.28;c+=vec3(.9,.10,.05)*exp(-max(t,0.)*60.)*.08;c=mix(c,vec3(.80,.12,.07),S(.0010,-.0008,t));
+ c*=1.-.32*pow(length(p*vec2(.62,.95)),2.4);c+=(h(gl_FragCoord.xy)-.5)*.018;gl_FragColor=vec4(pow(clamp(c,0.,1.),vec3(.92)),1);}`,
 tambora:`float sm(float a,float b,float k){float x=clamp(.5+.5*(b-a)/k,0.,1.);return mix(b,a,x)-k*x*(1.-x);}
 float cp(vec2 p,vec2 a,vec2 b,float ra,float rb){vec2 d=b-a;float t=clamp(dot(p-a,d)/dot(d,d),0.,1.);return length(p-a-d*t)-mix(ra,rb,t);}
 float fin(vec2 p,vec2 a,vec2 b,vec2 c,vec2 d,float r){float m=cp(p,a,b,r*1.12,r*1.02);m=sm(m,cp(p,b,c,r*1.04,r*.93),.006);return sm(m,cp(p,c,d,r*.95,r*.74),.006);}
