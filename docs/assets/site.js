@@ -50,12 +50,12 @@ document.querySelectorAll('[data-listen]').forEach(a=>{
     e.preventDefault();
     if(box){box.hidden=false;document.body.classList.add('hearing');box.toggle();return}
     const au=new Audio(a.href),key='heard:'+location.pathname.split('/').pop(),mem=v=>{try{return v===undefined?+localStorage.getItem(key)||0:localStorage.setItem(key,v)}catch{return 0}};
-    const T=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0'),I={play:'M5 3l12 7-12 7z',pause:'M4 3h4v14H4zM12 3h4v14h-4z'},speeds=[1,1.15,1.3,.85];
+    const T=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0'),I={play:'M6.500 4l9.500 6-9.500 6z',pause:'M4 3h4v14H4zM12 3h4v14h-4z'},speeds=[1,1.15,1.3,.85];
     box=document.createElement('div');box.className='player';box.setAttribute('role','region');box.setAttribute('aria-label','Listen to this story');
-    box.innerHTML='<button class="go" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path/></svg></button><button class="back" type="button" aria-label="Back 15 seconds">−15 s</button><input type="range" min="0" max="1" step="1" value="0" aria-label="Place in the recording"><output>0:00</output><button class="fast" type="button" aria-label="Speed">1×</button><button class="bye" type="button" aria-label="Close the player">✕</button>';
-    const q=x=>box.querySelector(x),go=q('.go'),bar=q('input'),out=q('output');let drag=false;
-    const show=()=>{go.setAttribute('aria-label',au.paused?'Play':'Pause');q('path').setAttribute('d',au.paused?I.play:I.pause)};
-    const time=t=>{out.innerHTML=T(t)+(au.duration?`<i> / ${T(au.duration)}</i>`:'');bar.setAttribute('aria-valuetext',T(t))};
+    box.innerHTML='<img alt=""><div class="now-on"><p class="what"></p><div class="track"><input type="range" min="0" max="1" step="1" value="0" aria-label="Place in the recording"><output>0:00</output></div></div><div class="btns"><button class="fast" type="button" aria-label="Speed">1×</button><button class="back" type="button" aria-label="Back 15 seconds"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.500 9.500A8 8 0 1 1 4 13M4 5v5h5"/></svg></button><button class="go" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path/></svg></button><button class="bye" type="button" aria-label="Close the player"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg></button></div>';
+    const q=x=>box.querySelector(x),go=q('.go'),bar=q('input'),out=q('output');let drag=false;q('img').src=a.dataset.cover;q(".what").textContent=a.dataset.listen;
+    const show=()=>{go.setAttribute('aria-label',au.paused?'Play':'Pause');go.querySelector('path').setAttribute('d',au.paused?I.play:I.pause)};
+    const time=t=>{out.textContent=au.duration?'−'+T(Math.max(0,au.duration-t)):T(t);bar.style.setProperty('--at',(au.duration?t/au.duration*100:0)+'%');bar.setAttribute('aria-valuetext',T(t))};
     box.toggle=()=>{au.paused?au.play().catch(()=>{if(au.error)out.textContent='Sorry, it won’t play'}):au.pause()};
     go.onclick=box.toggle;q('.back').onclick=()=>{au.currentTime=Math.max(0,au.currentTime-15)};
     q('.fast').onclick=()=>{const s=speeds[(speeds.indexOf(au.playbackRate)+1)%speeds.length];au.playbackRate=s;q('.fast').textContent=s+'×'};

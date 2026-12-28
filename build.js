@@ -75,7 +75,7 @@ const meta=a=>`<p class="meta"><b>${esc(a.field)}</b> <time datetime="${a.date}"
 // a recording at assets/audio/<story>.mp3 gives the story a Listen button; "listen: 14" in its header is the length in minutes
 const listen=a=>{const f='assets/audio/'+a.url.replace(/\.html$/,'.mp3'),p=path.join(root,f);if(!fs.existsSync(p))return'';if(!a.listen)throw Error(`${a.url}: add "listen: minutes" to the header`);
   const v=crypto.createHash('sha1').update(fs.readFileSync(p)).digest('hex').slice(0,8);
-  return `<p class="listen"><a href="${f}?v=${v}" data-listen="${esc(a.title)}" data-cover="assets/covers/${small(a)}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3l12 7-12 7z"/></svg>Listen <span>${esc(String(a.listen))} min</span></a> <span class="who">Read by an AI voice</span></p>`};
+  return `<p class="listen"><a href="${f}?v=${v}" data-listen="${esc(a.title)}" data-cover="assets/covers/${small(a)}"><i><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6.500 4l9.500 6-9.500 6z"/></svg></i>Listen <span>${esc(String(a.listen))} min</span></a></p>`};
 const small=a=>fs.existsSync(path.join(root,'assets/covers/small',a.cover))?'small/'+a.cover:a.cover;
 const card=(a,h='h2',late)=>`<a href="${a.url}"><div class="pic"><img src="assets/covers/${small(a)}" alt=""${late?' loading="lazy"':''}${a.focus?` style="object-position:${esc(a.focus)}"`:''}></div><div class="txt">${meta(a)}<${h}>${inline(a.title)}</${h}><p class="dek">${inline(a.dek)}</p></div></a>`;
 // The rim of the well: one quotation a day, from quotes.json. Only add quotations with a source you have checked.
