@@ -21,8 +21,6 @@ On 19 September 1991, two hikers from Germany, Erika and Helmut Simon, left the 
 
 They took him for a climber, some poor soul who had slipped a few winters ago. So did everybody. The Alps give back a few of their dead every summer, and there is a way of doing these things, with a policeman and a form.
 
-![A stone marker on a bare mountain pass, with snowy peaks behind and two walkers in the distance](photos/otzi-marker.jpg "The marker on the pass. He was found about seventy metres from here. Photo: Tigerente, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia Commons, cropped.")
-
 And so the most important body in Europe was treated as a chore. Someone went at the ice with a pneumatic drill and put it through his hip. Someone snapped his bow. People came up to look, and poked about with ski poles. By the time he had been got into a coffin, his arm was broken too.
 
 There was an axe with him, though, and it was an odd one. After five days an archaeologist called Konrad Spindler was asked to have a look at it. The blade was copper, tied to the handle with leather. He said that the owner had been dead for four thousand years, at the very least.
@@ -102,6 +100,8 @@ I should say that not every archaeologist believes in this lonely death. In 2010
 ## What he knew
 
 It's extraordinary what they have found out since. They have read his genes. The first time, they thought that some of his family had come from the eastern steppe. In 2023, with a cleaner sample, they took it back: it had been somebody else's DNA, somebody modern, who had got into the test tube. Nearly all of his ancestors were farmers who'd come out of Anatolia, in what is now Turkey. His skin was darker than anyone had painted it, and he was going bald. All those museum models with the long wild hair will have to be sent to the barber.
+
+![Two artists in a workshop on either side of an unpainted, bald model of Ötzi with a lined face](photos/otzi-face.jpg "The Kennis brothers building Ötzi for the museum in 2011, before they gave him a full head of hair. They were closer than they knew. Photo: Simon Claessen, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), via Wikimedia Commons, cropped.")
 
 They know that milk upset him. They know his blood group. They know that he hadn't got a twelfth pair of ribs, which he can't have known himself. I don't think that there is anyone in history whose last two days have been gone over with so much care.
 
