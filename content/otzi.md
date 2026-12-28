@@ -4,7 +4,7 @@ dek: A man was killed in the Alps 5,300 years ago. We know what he ate, where it
 field: Archaeology
 date: 2026-12-28
 word: firn
-listen: 14
+listen: 11
 cover: otzi.jpg
 credit: Cover: a maple leaf, picked to last an afternoon. It spent five thousand years in the ice.
 ---
