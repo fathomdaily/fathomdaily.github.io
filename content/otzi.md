@@ -21,6 +21,8 @@ On 19 September 1991, two hikers from Germany, Erika and Helmut Simon, left the 
 
 They took him for a climber, some poor soul who had slipped a few winters ago. So did everybody. The Alps give back a few of their dead every summer, and there is a way of doing these things, with a policeman and a form.
 
+![A stone marker on a bare mountain pass, with snowy peaks behind and two walkers in the distance](photos/otzi-marker.jpg "The marker on the pass. He was found about seventy metres from here. Photo: Tigerente, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia Commons, cropped.")
+
 And so the most important body in Europe was treated as a chore. Someone went at the ice with a pneumatic drill and put it through his hip. Someone snapped his bow. People came up to look, and poked about with ski poles. By the time he had been got into a coffin, his arm was broken too.
 
 There was an axe with him, though, and it was an odd one. After five days an archaeologist called Konrad Spindler was asked to have a look at it. The blade was copper, tied to the handle with leather. He said that the owner had been dead for four thousand years, at the very least.
@@ -88,6 +90,8 @@ In 2014 the museum did what you or I would have done, and rang the police. Alexa
 He thought that the shot had come from some way off, perhaps thirty metres. He thought that Ötzi had no idea. The cut on the hand said that there had been a fight, a day or more before, and there was hardly another fresh mark from it, so perhaps Ötzi had won it. If you have lost once at arm's length, you may prefer to try again from a distance.
 
 And there was the axe. In that world a copper axe was about the finest thing a man could own. The metal in this one had come from Tuscany, hundreds of kilometres to the south, and we have no idea through how many hands. It was lying there with his things. The killer must have seen it, and he left it where it was.
+
+![An axe with a small copper blade bound to a bent wooden handle with leather](photos/otzi-axe.jpg "His axe, as a modern craftsman remade it. The real one still has its handle too. Photo: Bullenwächter, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), via Wikimedia Commons, turned and tinted.")
 
 It would have been hard to explain, I suppose. Everyone in the valley would have known whose it was. But it also means that nobody did this for an axe. Horn thought it was personal. He also said that he wasn't hopeful of an arrest.
 
