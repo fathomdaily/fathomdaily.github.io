@@ -41,3 +41,31 @@ document.querySelectorAll('[data-surprise]').forEach(a=>{
     }
   });
 });
+
+// Listen: a small player at the bottom of the page. The recording loads only when somebody presses play.
+document.querySelectorAll('[data-listen]').forEach(a=>{
+  let box;
+  a.addEventListener('click',e=>{
+    if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+    e.preventDefault();
+    if(box){box.hidden=false;document.body.classList.add('hearing');box.toggle();return}
+    const au=new Audio(a.href),key='heard:'+location.pathname.split('/').pop(),mem=v=>{try{return v===undefined?+localStorage.getItem(key)||0:localStorage.setItem(key,v)}catch{return 0}};
+    const T=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0'),I={play:'M5 3l12 7-12 7z',pause:'M4 3h4v14H4zM12 3h4v14h-4z'},speeds=[1,1.15,1.3,.85];
+    box=document.createElement('div');box.className='player';box.setAttribute('role','region');box.setAttribute('aria-label','Listen to this story');
+    box.innerHTML='<button class="go" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path/></svg></button><button class="back" type="button" aria-label="Back 15 seconds">−15 s</button><input type="range" min="0" max="1" step="1" value="0" aria-label="Place in the recording"><output>0:00</output><button class="fast" type="button" aria-label="Speed">1×</button><button class="bye" type="button" aria-label="Close the player">✕</button>';
+    const q=x=>box.querySelector(x),go=q('.go'),bar=q('input'),out=q('output');let drag=false;
+    const show=()=>{go.setAttribute('aria-label',au.paused?'Play':'Pause');q('path').setAttribute('d',au.paused?I.play:I.pause)};
+    const time=t=>{out.innerHTML=T(t)+(au.duration?`<i> / ${T(au.duration)}</i>`:'');bar.setAttribute('aria-valuetext',T(t))};
+    box.toggle=()=>{au.paused?au.play().catch(()=>{if(au.error)out.textContent='Sorry, it won’t play'}):au.pause()};
+    go.onclick=box.toggle;q('.back').onclick=()=>{au.currentTime=Math.max(0,au.currentTime-15)};
+    q('.fast').onclick=()=>{const s=speeds[(speeds.indexOf(au.playbackRate)+1)%speeds.length];au.playbackRate=s;q('.fast').textContent=s+'×'};
+    q('.bye').onclick=()=>{au.pause();box.hidden=true;document.body.classList.remove('hearing');a.focus()};
+    bar.oninput=()=>{drag=true;time(+bar.value)};bar.onchange=()=>{drag=false;au.currentTime=+bar.value};
+    au.onplay=au.onpause=show;au.onerror=()=>{out.textContent='Sorry, it won’t play'};
+    au.onloadedmetadata=()=>{bar.max=Math.floor(au.duration);const m=mem();if(m>5&&m<au.duration-10)au.currentTime=m;time(au.currentTime)};
+    let last=0;au.ontimeupdate=()=>{if(!drag){bar.value=au.currentTime;time(au.currentTime)}if(Math.abs(au.currentTime-last)>4){last=au.currentTime;mem(Math.floor(last))}};
+    au.onended=()=>{mem(0);au.currentTime=0;show()};
+    if('mediaSession'in navigator&&window.MediaMetadata){navigator.mediaSession.metadata=new MediaMetadata({title:a.dataset.listen,artist:'Fathom',artwork:[{src:new URL(a.dataset.cover,location.href).href}]});navigator.mediaSession.setActionHandler('seekbackward',()=>{au.currentTime=Math.max(0,au.currentTime-15)})}
+    document.body.append(box);document.body.classList.add('hearing');show();box.toggle();go.focus({preventScroll:true});
+  });
+});

@@ -241,3 +241,13 @@ main .lost a{font:500 1.2rem Jost,sans-serif;color:var(--ink);text-decoration-co
 /* the live die (assets/dice.js) covers the plain one; the picture is bigger than its place so the throw has room */
 .stage canvas{position:absolute;left:50%;bottom:-14px;width:330px;height:264px;margin-left:-165px;pointer-events:none}
 .stage.live>:not(canvas){display:none}
+
+.listen{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:24px 0 0;font:450 1rem/1.3 Jost,sans-serif;color:var(--soft)}
+.listen a{display:inline-flex;align-items:center;gap:10px;background:var(--water);color:#fff;text-decoration:none;font-weight:500;font-size:1.08rem;padding:12px 20px 12px 16px;min-height:46px;box-sizing:border-box}.listen a:hover{background:#0d4a54}.listen a span{color:#b9d3d0;font-weight:450}.listen svg{width:16px;height:16px;fill:var(--dot)}
+.player{position:fixed;z-index:5;left:0;right:0;bottom:0;display:flex;align-items:center;gap:14px;background:var(--water);color:#e9f1ee;padding:10px var(--gap) calc(10px + env(safe-area-inset-bottom));font:450 1rem/1.2 Jost,sans-serif}
+.player button{flex:none;background:none;color:#fff;border:0;min-width:44px;height:44px;padding:0 8px;font:500 1rem/1 Jost,sans-serif;cursor:pointer}.player button:hover{background:#0d4a54}.player .go{background:var(--dot);color:#2a0d04;width:48px;padding:0}.player .go:hover{background:#ff8a63}.player .go svg{width:20px;height:20px;fill:currentColor;display:block;margin:auto}
+.player input{flex:1;min-width:60px;accent-color:var(--dot);height:44px;margin:0}.player output{flex:none;font-variant-numeric:tabular-nums;color:#b9d3d0}body.hearing{padding-bottom:70px}
+@media(max-width:600px){.player{gap:4px;padding-inline:12px}.player button{padding:0 4px}.player output i{display:none}}
+.player output i{font-style:normal}
+.player[hidden]{display:none}
+@media print{.player{display:none}}
