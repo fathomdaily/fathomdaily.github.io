@@ -10,6 +10,17 @@ const tween=(from,to,ms,f,done)=>{if(calm){f(to);done&&done();return()=>{}}let i
 const n=x=>Math.round(x).toLocaleString('en-GB');
 
 const PLAY={
+climb(el){
+  const S=small(),X=a=>90+(a-1000)/2300*620,Y=a=>300-(a-1000)/2300*230,tree=(a,d,c)=>`<path d="M${X(a)+d} ${Y(a)+4}l-11 0 11-38 11 38Z" fill="${c}"/>`,leaf=(a,d)=>`<circle cx="${X(a)+d}" cy="${Y(a)-18}" r="13" fill="#8bb04a"/><path d="M${X(a)+d} ${Y(a)+3}V${Y(a)-16}" stroke="#5c2614" stroke-width="4"/>`;
+  const s=svg('0 0 800 340',`<rect width="800" height="340" fill="#1c7f86"/><circle cx="150" cy="66" r="26" fill="#ffd58a"/><g>${[1010,1090,1180,1270].map(a=>leaf(a,0)).join('')}${[1420,1540,1660,1790,1920,2050,2180,2300,2400].map(a=>tree(a,0,'#0a3a44')).join('')}</g><path d="M0 340V306L${X(1000)} ${Y(1000)}L${X(3210)} ${Y(3210)}L748 96L800 128V340Z" fill="#742811"/><path d="M${X(2720)} ${Y(2720)}L${X(3210)} ${Y(3210)}L748 96L800 128V152L742 122L${X(3110)} ${Y(3110)+36}L${X(2900)} ${Y(2900)+18}Z" fill="#f7e6cb"/><g class="me"><circle r="17" fill="#ff6a3d" opacity=".3"/><circle r="9" fill="#ff6a3d" stroke="#f7e6cb" stroke-width="3"/></g><text class="al" x="${S?24:28}" y="${S?160:140}" font-family="Jost,sans-serif" font-size="${S?40:26}" font-weight="500" fill="#f7e6cb"></text>`,'A mountainside from a leafy valley up to a snowy pass, with an orange dot for Ötzi');
+  const {c,o}=shell(el,'Walk his last two days','Drag through the hours before he died. The pollen inside him says where he was.',s),K=[[33,2500],[27,2350],[12,1200],[9,1200],[4,2300],[1.5,2900],[0,3210]];
+  const at=h=>{for(let i=0;i<K.length-1;i++){const[a,x]=K[i],[b,y]=K[i+1];if(h<=a&&h>=b){const k=(a-h)/(a-b);return x+(y-x)*k*k*(3-2*k)}}return 3210};let i,stop=()=>{};
+  const draw=h=>{const a=at(h);s.querySelector('.me').setAttribute('transform',`translate(${X(a)} ${Y(a)-12})`);s.querySelector('.al').textContent=`about ${n(a/100)*100} m`};
+  const say=h=>{const t=Math.round(h);o.textContent=h<.5?'The pass. This is as far as he goes.':`${t} ${t===1?'hour':'hours'} to go. `+(h>24?'Pine and spruce pollen: he is high up, close to the last trees.':h>13?'The mix is changing. He is on his way down.':h>8?'Hop-hornbeam. It grows low and flowers in late spring. He is in the valley.':h>2.4?'Pine and spruce again. He has turned round, and he is climbing.':'The trees are behind him. Dried ibex, deer and wheat: his last meal, and a good one.')};
+  i=slider(c,'Closer to the end',0,33,0,.5,v=>{stop();draw(33-v);say(33-v)});
+  button(c,'Walk it',()=>{stop();stop=tween(0,33,7000,v=>{i.value=v;draw(33-v);say(33-v)})});
+  const note=document.createElement('p');note.className='play-n';note.textContent='Heights and hours are rough. The pollen is much surer of the order than of the clock.';el.append(note);draw(33);say(33);
+},
 alarm(el){
   const N=26,s=svg('0 0 800 320','<rect width="800" height="320" fill="#04202a"/><g class="dots"></g><rect class="on" x="0" y="0" width="800" height="0" fill="#ff6a3d" opacity=".13"/><path class="line" stroke="#ff6a3d" stroke-width="4" stroke-dasharray="14 9"/>','Bright flashes on a dark screen, with a line across it. Any flash above the line sounds the alarm'),q=x=>s.querySelector(x);
   const {c,o}=shell(el,'Set the alarm yourself','Every dot is a flash seen from space. The higher it is, the brighter. Anything above the line sounds the alarm. Four of them are real missiles.',s);let d=[],line=5,shown=false;

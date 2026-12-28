@@ -80,3 +80,20 @@ open(OUT + 'oko-glint.svg', 'w').write(f'''<svg xmlns="http://www.w3.org/2000/sv
 <circle class="flash" cx="640" cy="292" r="74" fill="url(#f)"/><g fill="#f7e6cb"><ellipse cx="640" cy="304" rx="56" ry="11"/><ellipse cx="620" cy="297" rx="24" ry="11"/><ellipse cx="655" cy="295" rx="28" ry="13"/></g>
 <g transform="translate(1050 116) rotate(-23)"><rect x="-86" y="-15" width="58" height="30" fill="#3aa0a6"/><rect x="28" y="-15" width="58" height="30" fill="#3aa0a6"/><rect x="-28" y="-22" width="56" height="44" rx="5" fill="#f7e6cb"/><path d="M-14 22H14L20 40H-20Z" fill="#d9b98a"/></g>
 <g class="ghost"><g transform="translate(1050 218)"><rect x="-66" y="-2" width="132" height="116" rx="12" fill="#f7e6cb"/><path d="M0 16C13 30 14 48 12 70H-12C-14 48 -13 30 0 16Z" fill="#d5381b"/><path d="M-12 54L-25 76H-12ZM12 54L25 76H12Z" fill="#d5381b"/><path d="M-8 76H8L0 100Z" fill="#ff9a4d"/></g></g></svg>''')
+
+# --- Otzi: embers wrapped in fresh leaves, in a pot of birch bark
+random.seed(53)
+def lf(x, y, r, k, c):
+    return f'<g transform="translate({x} {y}) rotate({r}) scale({k})"><path d="M0 60C-16 44 -44 52 -72 40C-60 28 -74 14 -92 4C-70 0 -66 -16 -70 -36C-52 -24 -40 -28 -34 -40C-30 -62 -14 -72 0 -100C14 -72 30 -62 34 -40C40 -28 52 -24 70 -36C66 -16 70 0 92 4C74 14 60 28 72 40C44 52 16 44 0 60Z" fill="{c}"/><path d="M0 84V-78M0 52L-66 6M0 52L66 6M0 52L-46 38M0 52L46 38" fill="none" stroke="#c9d98a" stroke-width="4" stroke-linecap="round" opacity=".65"/></g>'
+back = ''.join(lf(*a) for a in [(470, 236, -38, 1.15, '#3f6b2a'), (730, 236, 36, 1.15, '#3f6b2a'), (600, 196, 4, 1.25, '#4b7d2f')])
+front = ''.join(lf(*a) for a in [(462, 372, -70, 1.05, '#5f9438'), (738, 372, 68, 1.05, '#5f9438'), (540, 424, -160, .95, '#4b7d2f'), (664, 424, 158, .95, '#4b7d2f')])
+coals = ''.join(f'<path class="coal" style="animation-delay:{-i * .7:.1f}s" d="M{x - r} {y}L{x - r * .4:.0f} {y - r * .8:.0f}L{x + r * .6:.0f} {y - r * .7:.0f}L{x + r} {y + r * .2:.0f}L{x + r * .3:.0f} {y + r * .8:.0f}L{x - r * .6:.0f} {y + r * .7:.0f}Z"/>' for i, (x, y, r) in enumerate([(560, 330, 34), (622, 316, 38), (598, 366, 36), (656, 356, 30), (536, 372, 26)]))
+marks = ''.join(f'<path d="M{x} {y}h{random.randint(14, 44)}"/>' for x, y in [(random.choice([random.randint(352, 392), random.randint(766, 800)]), random.randint(210, 470)) for _ in range(26)])
+open(OUT + 'otzi-ember.svg', 'w').write(f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560"><defs><radialGradient id="g"><stop offset="0" stop-color="#ffb35c"/><stop offset=".4" stop-color="#ff6a3d" stop-opacity=".6"/><stop offset="1" stop-color="#ff6a3d" stop-opacity="0"/></radialGradient></defs><style>
+.coal{{fill:#ff6a3d;animation:c 5s ease-in-out infinite}}@keyframes c{{0%,100%{{fill:#8f2d14}}50%{{fill:#ffa552}}}}
+.glow{{animation:o 5s ease-in-out infinite}}@keyframes o{{0%,100%{{opacity:.4}}50%{{opacity:.95}}}}
+{CALM}</style><rect width="1200" height="560" fill="#06343c"/>
+<path d="M340 180H860L836 500H364Z" fill="#8a5a34"/><path d="M404 196H796L778 484H422Z" fill="#2a100a"/>
+{back}<ellipse class="glow" cx="600" cy="340" rx="200" ry="130" fill="url(#g)"/>{coals}{front}
+<path d="M340 180H410L428 500H364Z" fill="#f7e6cb"/><path d="M860 180H790L772 500H836Z" fill="#f7e6cb"/><path d="M364 478H836L834 512H366Z" fill="#d9b98a"/>
+<clipPath id="k"><path d="M340 180H410L428 478H364ZM860 180H790L772 478H836Z"/></clipPath><g clip-path="url(#k)" stroke="#5c2614" stroke-width="4" stroke-linecap="round" opacity=".55">{marks}</g><g stroke="#8a5a34" stroke-width="5" stroke-linecap="round">{''.join(f'<path d="M{x} 484l14 22"/>' for x in range(384, 820, 34))}</g></svg>''')
