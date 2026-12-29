@@ -1,12 +1,13 @@
 import subprocess,numpy as np,json,glob,re,sys,difflib,os
+import sys;D='nar/'+sys.argv[1]
 from faster_whisper import WhisperModel
 import soundfile as sf
-m=WhisperModel('small.en',device='cpu',compute_type='int8',cpu_threads=2);S=json.load(open('nar/script.json'));C=json.load(open('/dev/null')) if False else {}
+m=WhisperModel('small.en',device='cpu',compute_type='int8',cpu_threads=2);S=json.load(open(D+'/script.json'));C=json.load(open('/dev/null')) if False else {}
 N=lambda t:re.sub(r"[^a-z' ]",' ',t.lower().replace('’',"'").replace('-',' ')).split()
-A,B=int(sys.argv[1]),int(sys.argv[2])
+A,B=int(sys.argv[2]),int(sys.argv[3])
 for i,o in enumerate(S):
     if not A<=i<B:continue
-    f=f'nar/{i:03d}.wav'
+    f=f'{D}/{i:03d}.wav'
     if not os.path.exists(f):continue
     k=str(i)+':'+str(os.path.getmtime(f))
     if k in C:continue

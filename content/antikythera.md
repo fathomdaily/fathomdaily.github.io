@@ -4,8 +4,9 @@ dek: Almost all the bronze of the ancient world was melted down. One machine esc
 field: Technology
 date: 2026-12-23
 word: saros
+listen: 10
 cover: antikythera.jpg
-credit: Cover: a diver goes down for sponges and finds a piece of the sky.
+credit: Cover: the machine taken apart, from the day it was finished to the day it was found.
 ---
 Almost everything that was ever made of bronze has been made into something else.
 
