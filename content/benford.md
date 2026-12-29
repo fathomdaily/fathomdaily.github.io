@@ -5,6 +5,7 @@ field: Mathematics
 date: 2026-12-29
 order: 1
 word: mantissa
+listen: 8
 cover: benford.jpg
 credit: Cover: an old book of numbers, and the thumbs of everybody who ever looked one up. They mostly wanted the front.
 ---
@@ -68,7 +69,7 @@ The part of a logarithm that comes after the decimal point is the part that know
 
 I like that very much. When we lie, we look after the big things. We get the story right, and the name of the company, and we keep the total within reason. The *mantissa* looks after itself, and it tells on us.
 
-For it isn't that he was careless. If he had been careless he might have done better. Nigrini looked at the pairs of digits as well, and he found that 87, 88, 93 and 96 had each come up twice at the front of a cheque, though the man had plainly been trying not to repeat himself. We all have favourites, and we don't know what they are.
+For it isn't that he was careless. If he had been careless he might have done better. The accountant looked at the pairs of digits as well, and he found that 87, 88, 93 and 96 had each come up twice at the front of a cheque, though the man had plainly been trying not to repeat himself. We all have favourites, and we don't know what they are.
 
 Hill used to do something of the kind to his students in Georgia. He sent them home to toss a coin two hundred times and write down what happened, or else to save themselves the trouble and make it up. The next day he would glance at each page and say which was which, and he was nearly always right. In two hundred honest tosses there will almost certainly be six heads in a row somewhere, or six tails. The ones who were making it up never dared. It didn't look random enough.
 
