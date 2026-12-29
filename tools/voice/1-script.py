@@ -1,6 +1,8 @@
-import re,json
-s=open('/home/user/fathom/content/otzi.md').read().split('\n---\n',1)[1].split('\n## What people get wrong')[0]
-R=[('5,300 years','five thousand three hundred years'),('3,210 metres','three thousand two hundred and ten metres'),('On 19 September 1991','On the nineteenth of September, nineteen ninety-one'),('In 2022','In twenty twenty-two'),('In 2024','In twenty twenty-four'),('in 2001','in two thousand and one'),('In 2014','In twenty fourteen'),('In 2010','In twenty ten'),('In 2023','In twenty twenty-three'),('Ötztal','Urts-tahl'),('Ötzi','Urtzi'),('Tisenjoch','Teezen-yoch'),('Bolzano','Bolt-sahno'),('Oeggl','Erggel'),('Giza','Geeza')]
+# python3 1-script.py STORY   writes nar/STORY/script.json (spoken spellings live in names.json)
+import re,json,os,sys
+H=os.path.dirname(os.path.abspath(__file__));slug=sys.argv[1]
+s=open(f'{H}/../../content/{slug}.md').read().split('\n---\n',1)[1].split('\n## What people get wrong')[0]
+R=json.load(open(f'{H}/names.json')).get(slug,[])
 out=[]
 for b in s.split('\n\n'):
     b=b.strip()
@@ -15,5 +17,5 @@ for b in s.split('\n\n'):
         else:cur=(cur+' '+q).strip()
     parts.append(cur)
     for i,p in enumerate(parts):out.append({'t':p,'k':'p' if i==len(parts)-1 else 'c'})
-json.dump(out,open('nar/script.json','w'),ensure_ascii=False,indent=0)
+os.makedirs(f'nar/{slug}',exist_ok=True);json.dump(out,open(f'nar/{slug}/script.json','w'),ensure_ascii=False,indent=0)
 T=' '.join(o['t'] for o in out);print(len(out),'chunks',len(T.split()),'words');print(set(re.findall(r'\S*\d\S*',T)),set(re.findall(r'\S*[^\x00-\x7f’]\S*',T)))
