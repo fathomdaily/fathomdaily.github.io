@@ -260,3 +260,5 @@ main .lost a{font:500 1.2rem Jost,sans-serif;color:var(--ink);text-decoration-co
 @media(max-width:600px){.player{gap:10px;padding-right:8px}.player img{width:46px;height:46px}.player .fast{display:none}.player .btns{gap:0}.player .bye{width:36px}}
 @media(prefers-reduced-motion:reduce){.player{animation:none}.listen i{transition:none}}
 @media print{.player,.listen{display:none}}
+
+.play .say{display:flex;gap:12px;align-items:flex-end;flex:1 1 100%}.play .say label{flex:1 1 200px;max-width:300px}.play .say input{display:block;box-sizing:border-box;width:100%;margin-top:6px;padding:0 13px;height:46px;border:0;border-radius:0;background:#f7e6cb;color:#2a0d04;font:500 1.15rem/1 Jost,sans-serif}.play .say input::placeholder{color:#2a0d0499}.play .say button{height:46px;flex:none}
