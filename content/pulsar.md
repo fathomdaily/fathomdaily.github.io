@@ -5,6 +5,7 @@ field: Space
 date: 2026-12-29
 order: 2
 word: sidereal
+listen: 11
 cover: pulsar.jpg
 credit: Cover: four hundred feet of paper. The part that matters is a quarter of an inch long.
 ---
