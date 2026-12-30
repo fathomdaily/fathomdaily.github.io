@@ -10,6 +10,20 @@ const tween=(from,to,ms,f,done)=>{if(calm){f(to);done&&done();return()=>{}}let i
 const n=x=>Math.round(x).toLocaleString('en-GB');
 
 const PLAY={
+dolls(el){
+  const who=['the fisherman','the fisherman’s sister','the lady next door','a trader','the trader’s cousin','a man on the radio','the newspaper'],col=['#f7e6cb','#ffb27a','#ff6a3d','#c04a22','#8f3a1c','#2a7f86','#1d6068','#144a52'],word=x=>x[0].toUpperCase()+x.slice(1);
+  const say=['You can see it from here. This would be a good time to move.','He saw it, and he has told you. You can look him in the eye.','She didn’t see it. But you could go and ask him.','Three people now, and only one of them was there.','The trader isn’t sure whether it was a jaguar or a large dog.','He has never been to that river.','By now it’s two jaguars.','It must be true. It’s in the newspaper.'];
+  const s=svg('0 0 800 340','<rect width="800" height="340" fill="#04202a"/><g class="set"></g>','Boxes inside boxes, one for each person who passed the story on, with a jaguar’s eyes in the smallest'),set=s.querySelector('.set');
+  const {c,o}=shell(el,'How far away is the jaguar?','Pass the story on, and watch it go one box deeper each time. Then lay it flat.',s),out=document.createElement('p');out.className='play-s';o.before(out);let k=0,flat=false;
+  const eyes=(x,y,r)=>`<g fill="#ff6a3d"><ellipse cx="${x-r*1.5}" cy="${y}" rx="${r}" ry="${r*.72}"/><ellipse cx="${x+r*1.5}" cy="${y}" rx="${r}" ry="${r*.72}"/></g><g fill="#04202a"><ellipse cx="${x-r*1.5}" cy="${y}" rx="${r*.24}" ry="${r*.62}"/><ellipse cx="${x+r*1.5}" cy="${y}" rx="${r*.24}" ry="${r*.62}"/></g>`;
+  const draw=()=>{let h='';
+    if(flat){const w=(740-k*12)/(k+1);for(let i=0;i<=k;i++)h+=`<rect x="${30+i*(w+12)}" y="100" width="${w}" height="140" fill="${i?col[i]:'#0b3a42'}"/>`;h+=eyes(30+w/2,170,Math.min(26,w*.17))}
+    else{for(let i=k;i>=1;i--){const q=(k-i)*18;h+=`<rect x="${30+q*2.1}" y="${20+q}" width="${740-q*4.2}" height="${300-2*q}" fill="${col[i]}"/>`}const q=k*18;h+=`<rect x="${30+q*2.1}" y="${20+q}" width="${740-q*4.2}" height="${300-2*q}" fill="#0b3a42"/>`+eyes(400,170,54-k*6.4)}
+    set.innerHTML=h;
+    out.textContent=!k?'There is a jaguar by the river.':flat?'There is a jaguar by the river. '+who.slice(0,k).map((x,i)=>i?`${word(who[i-1])} told ${i===1?'his sister':x}.`:`${word(x)} saw it.`).join(' ')+` ${word(who[k-1])} told you.`:word(who.slice(0,k).reverse().map((x,i)=>`${x} ${i?'said':'says'} that `).join('')+'there is a jaguar by the river.');
+    o.textContent=flat&&k?'The same news, laid side by side. Every sentence stands on its own, and you can see who was there.':say[k];on.disabled=k===who.length;fl.disabled=!k;fl.setAttribute('aria-pressed',flat);fl.textContent=flat?'Put it back in the boxes':'Lay it flat'};
+  const on=button(c,'Pass it on',()=>{k=Math.min(who.length,k+1);draw()}),fl=button(c,'Lay it flat',()=>{flat=!flat;draw()});button(c,'Start again',()=>{k=0;flat=false;draw()});draw();
+},
 digits(el){
   const W=800,H=330,B0=286,bw=64,X=d=>50+(d-1)*79,law=[1,2,3,4,5,6,7,8,9].map(d=>Math.log10(1+1/d)),SC=430,cap=.60;
   const his='1927.48 27902.31 86241.90 72117.46 81321.75 97473.96 93249.11 89658.17 87776.89 92105.83 79949.16 87602.93 96879.27 91806.47 84991.67 90831.83 93766.67 88338.72 94639.49 83709.28 96412.21 88432.86 71552.16'.split(' '),two=Array.from({length:100},(_,i)=>String(2n**BigInt(i+1)));
