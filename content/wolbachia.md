@@ -4,6 +4,7 @@ dek: In Samoa there were a hundred female butterflies for every male. A crime st
 field: Biology
 date: 2026-12-24
 word: Wolbachia
+listen: 10
 cover: wolbachia.jpg
 credit: Cover: a hundred butterflies. Ninety-nine of them are ladies.
 ---
