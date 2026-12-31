@@ -4,6 +4,7 @@ dek: One night in 1983 a Soviet computer announced that the end of the world had
 field: History
 date: 2026-12-26
 word: Oko
+listen: 13
 cover: petrov.jpg
 credit: Cover: a telephone, off the hook. It was very nearly the last call anybody made.
 ---
