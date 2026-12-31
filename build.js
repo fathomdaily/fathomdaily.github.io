@@ -48,6 +48,8 @@ function body(md){
     return h?`<section class="${cls}"><h2 id="s${i}">${inline(name(h))}</h2>${html}</section>`:`<div class="open">${html}</div>`;
   }).join('\n');
 }
+// Minutes for the story alone: not the quiz, the timeline, the sources or the addresses inside links.
+const reading=t=>Math.max(1,Math.round(t.split(/\n## (?:What people get wrong|Timeline|Facts|Quiz|Sources)/)[0].replace(/\]\([^)]*\)/g,'').split(/\s+/).length/220));
 const name=h=>h==='Facts'?SITE.facts:h;
 const arts=fs.readdirSync(path.join(root,'content')).filter(f=>f.endsWith('.md')).map(f=>{
   const m=fs.readFileSync(path.join(root,'content',f),'utf8').replace(/\r/g,'').match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
@@ -55,7 +57,7 @@ const arts=fs.readdirSync(path.join(root,'content')).filter(f=>f.endsWith('.md')
   const a=Object.fromEntries(m[1].split('\n').map(l=>{const i=l.indexOf(':');return[l.slice(0,i).trim(),l.slice(i+1).trim()]}));
   for(const k of['title','dek','field','date','cover'])if(!a[k])throw Error(`${f}: missing "${k}"`);
   if(!fs.existsSync(path.join(root,'assets/covers',a.cover)))throw Error(`${f}: cover not found: ${a.cover}`);
-  a.url=f.replace('.md','.html');a.mins=Math.max(1,Math.round(m[2].split(/\s+/).length/220));lit=a.word?new RegExp(`(?<![\\p{L}\\p{N}])(?:${a.word})(?![\\p{L}\\p{N}])`,'giu'):null;a.html=body(m[2]);a.top=inline(a.title);a.lead=inline(a.dek);lit=null;a.heads=heads(m[2]);return a;
+  a.url=f.replace('.md','.html');a.mins=reading(m[2]);lit=a.word?new RegExp(`(?<![\\p{L}\\p{N}])(?:${a.word})(?![\\p{L}\\p{N}])`,'giu'):null;a.html=body(m[2]);a.top=inline(a.title);a.lead=inline(a.dek);lit=null;a.heads=heads(m[2]);return a;
 }).sort((a,b)=>b.date.localeCompare(a.date)||(b.order||0)-(a.order||0));
 
 // How far down the well each story sits, from 0 to 1: every step is narrower than the last, however many there are.

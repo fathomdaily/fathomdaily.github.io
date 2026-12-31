@@ -81,9 +81,9 @@ Then there was Yogyakarta, in Indonesia, a real city with real dengue. They divi
 
 You have to put your hand on that number to feel it. It is a child who did not wake in the night. It is a great many children, and nobody will ever know which.
 
-Laven's way has come back too. On two islands in the river at Guangzhou they let go some 200 million males with the wrong strain in them, and the mosquitoes fell by more than four fifths. And in 2025 a factory was opened in Curitiba, in Brazil, that can turn out 100 million mosquito eggs in a week. It must be one of the few places in the world where somebody can say so with pride.
+In 2025 a factory was opened in Curitiba, in Brazil, that can turn out 100 million mosquito eggs in a week. It must be one of the few places in the world where somebody can say so with pride.
 
-It won't be enough. Dengue is spreading in Brazil faster than the factory can work. Nobody is quite sure how the thing stops a virus, either: it may starve it, or it may only keep the insect's own defences awake. And it has a weakness that we should think about. It does not like the heat. One forecast says that it should serve us well through the 2030s, and that from the 2050s it may begin to fail. Dengue loves a warm summer. The informer may not live to testify.
+It won't be enough. Dengue is spreading in Brazil faster than the factory can work. And *Wolbachia* has a weakness of its own. It does not like the heat. One forecast says that from the 2050s it may begin to fail. Dengue loves a warm summer. The informer may not live to testify.
 
 ## The lodger
 
@@ -131,6 +131,7 @@ I would not turn your back on it. When they mated one of those females with a ma
 
 ## Facts
 
+- Laven's trick is back in use. On two islands in the river at Guangzhou they let go some 200 million males with the wrong strain in them, and the mosquitoes fell by more than four fifths.
 - You can treat river blindness, which is caused by a worm, with an antibiotic. The worm depends on its *Wolbachia*. Kill the lodger, and the landlord slowly dies.
 - The mosquitoes in the Curitiba factory are served warm horse blood and sugar water. Nobody has complained about the food.
 - Burt Wolbach had a long career in medicine. Today his name belongs to a microbe that lives in the testicles of insects.

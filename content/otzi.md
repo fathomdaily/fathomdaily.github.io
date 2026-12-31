@@ -36,7 +36,7 @@ A journalist needed something shorter than "the Late Neolithic mummy from the Ti
 
 The Alpine people have a word for the snow that is still lying there when summer is over. They call it *firn*. It comes from an old German word that means "last year's", and it's cousin to the word for "far away". Snow which has got through one summer is already on its way to being ice. It has stopped being weather and become a place.
 
-For a long time the story was that Ötzi had fallen into a rocky hollow, and that the glacier had slid over the top of him for fifty centuries without touching him, like a train over a coin. It was called a string of miracles. In 2022 some archaeologists who dig in ice for a living went through it all again, and they think it was simpler than that. The ice up there never slid anywhere, because it was frozen to the ground. He died on the snow. In some warm summers he came partly out of it again, he and his things, and slipped a little further down, and froze.
+For a long time the story was that Ötzi had fallen into a rocky hollow, and that the glacier had slid over the top of him for fifty centuries without touching him, like a train over a coin. In 2022 some archaeologists who dig in ice for a living went through it all again, and they think it was simpler than that. The ice up there was frozen to the ground, and never slid anywhere. In some warm summers he came partly out of it, he and his things, and slipped a little further down, and froze.
 
 So he may have seen the sun a few times since. There was just nobody there.
 
@@ -96,15 +96,13 @@ It would have been hard to explain, I suppose. Everyone in the valley would have
 
 There is one more thing. The arrowhead was still in him, and the shaft was gone. Perhaps Ötzi pulled it out, or it came away as he fell. Or somebody walked across the snow, and stood over him, and took hold of it, because another person would have known whose arrow that was.
 
-I should say that not every archaeologist believes in this lonely death. In 2010 a group of Italians argued that he'd died lower down, and been carried up later and buried with honours, unfinished bow and all. Most of the people who work on him don't agree. But they have had to answer it, and it's a fair reminder that all we have really got is a man, some things, and a slope.
-
 ## What he knew
 
-It's extraordinary what they have found out since. They have read his genes. The first time, they thought that some of his family had come from the eastern steppe. In 2023, with a cleaner sample, they took it back: it had been somebody else's DNA, somebody modern, who had got into the test tube. Nearly all of his ancestors were farmers who'd come out of Anatolia, in what is now Turkey. His skin was darker than anyone had painted it, and he was going bald. All those museum models with the long wild hair will have to be sent to the barber.
+It's extraordinary what they have found out since. They have read his genes, and nearly all of his ancestors were farmers who'd come out of Anatolia, in what is now Turkey. His skin was darker than anyone had painted it, and he was going bald. All those museum models with the long wild hair will have to be sent to the barber.
 
 ![Two artists in a workshop on either side of an unpainted, bald model of Ötzi with a lined face](photos/otzi-face.jpg "The Kennis brothers building Ötzi for the museum in 2011, before they gave him a full head of hair. They were closer than they knew. Photo: Simon Claessen, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), via Wikimedia Commons, cropped.")
 
-They know that milk upset him. They know his blood group. They know that he hadn't got a twelfth pair of ribs, which he can't have known himself. I don't think that there is anyone in history whose last two days have been gone over with so much care.
+They know that milk upset him, and that he hadn't got a twelfth pair of ribs, which he can't have known himself. I don't think that there is anyone in history whose last two days have been gone over with so much care.
 
 And if you could sit down across from him while he was eating his lunch, and tell him all of this, about the pollen and the copper and the ribs, I think he'd listen politely. Then he would tell you about the *other* thing. It would have been the only thing on his mind that week. There was a name in it, and something that was said, or done, or owed. Everyone in the valley knew about it. It was so important that a man climbed a mountain with a bow because of it.
 
@@ -125,6 +123,8 @@ If the embers were alive that day then they were still alive a few minutes later
 **His tattoos were acupuncture.** They do sit over sore joints, so they may well have been a treatment. Nobody can show that it had anything to do with China.
 
 **He was a wild-haired, pale mountain man.** His genes say dark skin, dark eyes and not much hair.
+
+**Everyone agrees that he died alone on that slope.** Most do. But in 2010 a group of Italians argued that he'd died lower down, and been carried up later and buried with honours, unfinished bow and all.
 
 **There is a curse.** Several people who worked on him have died. Several hundred people worked on him, and it was a long time ago.
 
@@ -149,6 +149,7 @@ If the embers were alive that day then they were still alive a few minutes later
 - His hat was bearskin, and it had a chin strap. It worked. The hat was found with him.
 - He was found 92.56 metres inside Italy. Austria had already taken him home.
 - He carried the oldest known case of the stomach bug *Helicobacter pylori*.
+- The first reading of his genes gave him family on the eastern steppe. It was somebody modern, who had got into the test tube.
 - He lives at about minus six degrees, and you can go and see him through a small window.
 
 ## Quiz

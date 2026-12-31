@@ -70,8 +70,6 @@ Somebody compared it to throwing a bomb into a party.
 
 Everett had once been a follower of Chomsky's himself, and now he was called a charlatan, by Chomsky. Three other linguists took his own old notes and went through them line by line, and said that the dolls were there after all, in his own pages, and that he had simply stopped believing in them. Everett said that he'd written those notes when he still thought that he knew what he was going to find. It's an awkward sort of quarrel to settle. Hardly anyone else alive could speak the language well enough to say.
 
-One of the men who had written the 2002 paper with Chomsky did a decent thing, and went to look. Tecumseh Fitch flew out to the Amazon with a laptop, and sat down with the Pirahã, and tested them on patterns of nonsense syllables. They weren't greatly interested. It came to nothing much either way.
-
 There was the matter of the numbers, too. The Pirahã have no word for five, or for two. For a while it was thought that they had a word for one. Then some researchers from MIT put down a row of ten spools of thread, and took them away one at a time, and asked how many there were now. People began to use the word for "one" when there were still as many as six of them. It didn't mean one. It meant "not many". As far as anybody knows, there is hardly another language that gets along without so much as a *one*.
 
 They aren't stupid, and I'm sorry that it has to be said, but people did say it. They'd asked Everett to teach them to count, because they thought that the river traders were cheating them. They came in the evenings, for months, and it was sociable, and they enjoyed it. They didn't learn to count. In the end he decided that they didn't really want to.
@@ -84,11 +82,11 @@ You will have noticed something about all this. I have never been to the Maici R
 
 I can't see a way round it. It is how I know about atoms, and Napoleon, and my own birth. If we each had to stick to what we'd seen for ourselves then there wouldn't be any science, or any history, or a single Gospel, and this would be a very short article. A great part of being human is being able to take somebody else's word for it.
 
-But we do rather forget that we've done it. That's the only thing I have against us. The Pirahã don't let you forget. Their verbs have endings that say how you come to know a thing: that you saw it, or heard it from someone, or only worked it out. Imagine if ours did. Imagine the newspapers.
+But we do rather forget that we've done it, and the Pirahã don't let you. Their verbs have endings that say how you come to know a thing: that you saw it, or heard it from someone, or only worked it out. Imagine if ours did. Imagine the newspapers.
 
 It worked on Everett very slowly. He had set out to show them that they were lost, and it was plain to him that they weren't. They laughed more than anybody he had ever known. They had no word for worry, or so he said, and no use for being saved. And every time that he told them something which he believed with his whole heart, they asked him, with real interest, how he knew.
 
-By about 1985 he no longer did. He'd stopped believing, and he couldn't tell anybody. He was a missionary, among missionaries, and he was married to one. He kept it to himself until the late 1990s, hoping that it might come back. When at last he told his family, his marriage came to an end.
+By about 1985 he no longer did. He'd stopped believing, and he couldn't tell anybody. He was a missionary, and he was married to one. When at last he told his family, in the late 1990s, his marriage came to an end.
 
 I don't think that this is a story about how the Pirahã were right. Keren had sat by the same river for as long as he had, and learned the same language, and been asked the same things. She kept her faith, and after they parted she went back up the river to carry on. Plenty of people have looked hard at that question, and answered that they do take someone's word for it, and know whose. All that the Pirahã did was ask.
 

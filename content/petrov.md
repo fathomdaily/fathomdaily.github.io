@@ -4,7 +4,7 @@ dek: One night in 1983 a Soviet computer announced that the end of the world had
 field: History
 date: 2026-12-26
 word: Oko
-listen: 13
+listen: 12
 cover: petrov.jpg
 credit: Cover: a telephone, off the hook. It was very nearly the last call anybody made.
 ---
@@ -26,15 +26,15 @@ It took two countries thirty years to put him in that chair, and the terrible th
 
 If my enemy can destroy me, I had better be able to destroy him back, for then he will leave me alone. That is reasonable. But a missile crosses the world in half an hour. He might destroy my missiles where they stand, before I can use them, and then I should have nothing to frighten him with. So I must be ready to fire while his are still in the air. That is reasonable too, if you say it quickly. And to fire while they are still in the air, I must see them go up. I must have an eye that never shuts.
 
-They called it Oko, which is an old Russian word, a word out of songs and prayers, and means exactly that. It was a flock of satellites. They swung out almost 40,000 kilometres into the dark, and hung there, staring past the rim of the Earth at some wheat fields in the middle of America where there were missiles under the ground. The eye watched for a flame. When it saw one it told a computer, and the computer told a man. The man picked up the telephone and told his generals, and the generals told a sick old leader in the Kremlin, who would be woken, and helped to sit up, and asked if he wished to end the world. By one Russian account he would have had less than half an hour to think about it.
+They called it Oko, which is an old Russian word, a word out of songs and prayers, and means exactly that. It was a flock of satellites. They swung out almost 40,000 kilometres into the dark, and hung there, staring past the rim of the Earth at some wheat fields in the middle of America where there were missiles under the ground. The eye watched for a flame. When it saw one it told a computer, and the computer told a man. The man picked up the telephone and told his generals, and the generals told a sick old leader in the Kremlin, who would be woken, and helped to sit up, and asked if he wished to end the world.
 
 Follow it from one end to the other. Each part has been made to pass the message on. There is only one place where it goes through a human being who might stop and look at it, and even he has been put there to be quick.
 
-And that month everybody was afraid. Three weeks before, a Korean airliner had strayed over Soviet territory in the night, and a Soviet pilot had shot it down, with 269 people in it. The American president had called Petrov's country an "evil empire". For two years, in every Western capital, KGB officers had been under orders to look for signs of the coming attack, and to report how many windows were lit in the ministries at night. Many of them thought that it was nonsense. They counted the windows anyway, and sent in the number. In Moscow somebody added it to all the other numbers, and saw that there was a pattern.
+And that month everybody was afraid. Three weeks before, a Korean airliner had strayed over Soviet territory in the night, and a Soviet pilot had shot it down, with 269 people in it. For two years, in every Western capital, KGB officers had been under orders to look for signs of the coming attack, and to report how many windows were lit in the ministries at night. Many of them thought that it was nonsense. They counted the windows anyway, and sent in the number. In Moscow somebody added it to all the other numbers, and saw that there was a pattern.
 
 > When you order people to look for the thing you are most afraid of, they will find it for you. It is only a matter of when.
 
-So the message that came to Petrov that night was not a surprise. It was much worse than that. It was what everybody had been expecting.
+So the message that came to Petrov that night was not a surprise. It was what everybody had been expecting.
 
 ## What he had to go on
 
@@ -96,11 +96,11 @@ He left the army the next year. His wife grew ill, and he looked after her until
 
 Nobody else had been told, so nobody had learned anything.
 
-Six weeks later NATO rehearsed the end of the world. It did this every year, and the exercise was called Able Archer, but this time it was done with more care. Nineteen thousand American soldiers were flown in with their radios silent. The commanders moved into their wartime headquarters, and practised asking for permission to use the bomb. It was all pretence. But on the far side of the border there were people whose orders were to look for precisely this, and they looked, and there it was. Soviet aircraft in Central Europe were put on an unusual alert.
+Six weeks later NATO rehearsed the end of the world. It did this every year, but this time it was done with more care, and on the far side of the border there were people whose orders were to look for precisely this. They looked, and there it was. Soviet aircraft in Central Europe were put on an unusual alert.
 
-An American general in Germany, Leonard Perroots, was told of it. He was supposed to answer. An alert is answered with an alert, which is answered with a higher one, and so on up the stairs. He decided to leave it alone. He did not know how frightened they were on the other side. Hardly any Americans did. A secret report to the President, years later, said that the two countries might have been on a "hair trigger" that autumn, and called what he did "fortuitous, if ill-informed".
+An alert is supposed to be answered with an alert, which is answered with a higher one, and so on up the stairs. An American general in Germany, Leonard Perroots, decided to leave it alone. He did not know how frightened they were on the other side. A secret report, years later, called what he did "fortuitous, if ill-informed".
 
-That is twice, then, in one season. Both times the message arrived, and both times the way was clear, and somebody with every reason to send it on held it in his hand a moment longer than he was supposed to.
+That is twice, then, in one season. Both times somebody with every reason to send the message on held it in his hand a moment longer than he was supposed to.
 
 ## Was it as close as that?
 
@@ -146,7 +146,7 @@ It is all still here.
 - **March 1983** Reagan's "evil empire" speech, and his plan for a shield in space.
 - **1 September 1983** A Soviet fighter shoots down Korean Air Lines Flight 007.
 - **26 September 1983** Oko reports five missiles. Petrov reports a false alarm.
-- **November 1983** NATO rehearses for nuclear war, and Soviet air units go on alert.
+- **November 1983** NATO rehearses for nuclear war, in an exercise called Able Archer, and Soviet air units go on alert.
 - **20 November 1983** About 100 million Americans watch *The Day After*, a film about a nuclear attack on Kansas.
 - **1987** Reagan and Gorbachev sign a treaty to scrap a whole class of nuclear missiles.
 - **1998** Petrov's story becomes public.

@@ -13,3 +13,5 @@ What it says: "Somebody has just picked these leaves. It's a small job, done by 
        ffmpeg -i nar/STORY/full.wav -af "acompressor=threshold=-22dB:ratio=1.8:attack=20:release=220,loudnorm=I=-18:TP=-2:LRA=9" -ar 24000 -ac 1 -b:a 56k assets/audio/STORY.mp3
 
 Add `listen: minutes` to the story's header and build. Run the scripts from a work folder that holds `nar/ref.wav`.
+
+After editing a story that is already recorded: copy script.json to old.json, run `1-script.py`, then `5-remap.py STORY` keeps every unchanged line and lists the ones to record again.
