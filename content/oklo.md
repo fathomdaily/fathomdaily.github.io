@@ -5,6 +5,7 @@ field: Physics
 date: 2026-12-23
 order: 2
 word: Oklo
+listen: 9
 cover: oklo.jpg
 credit: Cover: a socket in the rock. It was switched on two billion years before anybody had a kettle.
 ---

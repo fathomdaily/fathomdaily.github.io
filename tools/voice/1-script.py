@@ -25,7 +25,7 @@ def speak(b):
     b=re.sub(r'\b('+MO+r') (\d{4})\b( (?=[a-z]))?',lambda m:m[1]+', '+year(int(m[2]))+(', ' if m[3] else ''),b)
     b=re.sub(r'\b(\d{4})s\b',lambda m:'two thousands' if m[1]=='2000' else (lambda y:(y[:-1]+'ies') if y.endswith('y') else y+'s')(year(int(m[1]))),b)
     b=re.sub(r'\b(\d+) BC\b',lambda m:num(int(m[1]))+' B C',b)
-    b=re.sub(r'\b(\d+)\.(\d+)\b',lambda m:('nought' if m[1]=='0' else num(int(m[1])))+' point '+' '.join('nought' if c=='0' else W[int(c)] for c in m[2]),b)
+    b=re.sub(r'\b(\d+)\.(\d+)\b',lambda m:('zero' if m[1]=='0' else num(int(m[1])))+' point '+' '.join('zero' if c=='0' else W[int(c)] for c in m[2]),b)
     b=re.sub(r'\b\d{1,3}(?:,\d{3})+\b',lambda m:num(int(m[0].replace(',',''))),b)
     b=re.sub(r'\b(1\d{3}|20\d\d)\b',lambda m:year(int(m[1])),b)
     b=re.sub(r'\b\d+\b',lambda m:num(int(m[0])),b)
