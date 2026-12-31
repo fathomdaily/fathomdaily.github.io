@@ -4,6 +4,7 @@ dek: Their fortune lay at the bottom of the Pacific, and everyone agreed that it
 field: Economics
 date: 2026-12-22
 word: rai
+listen: 7
 cover: stone.jpg
 credit: Cover: one small boat, and beneath it a fortune nobody has ever seen.
 ---
