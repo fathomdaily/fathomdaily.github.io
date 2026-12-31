@@ -4,6 +4,7 @@ dek: In 1859 two telegraph operators switched off their batteries and went on ta
 field: Space
 date: 2026-12-21
 word: telluric
+listen: 7
 cover: sun.jpg
 credit: Cover: one wire from the Sun to Earth. The lights along it spell HELLO in Morse code.
 ---
