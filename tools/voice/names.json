@@ -1,338 +1,611 @@
 {
- "otzi": [
-  [
-   "5,300 years",
-   "five thousand three hundred years"
-  ],
-  [
-   "3,210 metres",
-   "three thousand two hundred and ten metres"
-  ],
-  [
-   "On 19 September 1991",
-   "On the nineteenth of September, nineteen ninety-one"
-  ],
-  [
-   "In 2022",
-   "In twenty twenty-two"
-  ],
-  [
-   "In 2024",
-   "In twenty twenty-four"
-  ],
-  [
-   "in 2001",
-   "in two thousand and one"
-  ],
-  [
-   "In 2014",
-   "In twenty fourteen"
-  ],
-  [
-   "In 2010",
-   "In twenty ten"
-  ],
-  [
-   "In 2023",
-   "In twenty twenty-three"
-  ],
-  [
-   "Ötztal",
-   "Urts-tahl"
-  ],
-  [
-   "Ötzi",
-   "Urtzi"
-  ],
-  [
-   "Tisenjoch",
-   "Teezen-yoch"
-  ],
-  [
-   "Bolzano",
-   "Bolt-sahno"
-  ],
-  [
-   "Oeggl",
-   "Erggel"
-  ],
-  [
-   "Giza",
-   "Geeza"
-  ]
- ],
- "antikythera": [
-  [
-   "60 BC",
-   "sixty B C"
-  ],
-  [
-   "150 to 100 BC",
-   "a hundred and fifty to a hundred B C"
-  ],
-  [
-   "Antikythera",
-   "Antee-kith-eera"
-  ],
-  [
-   "Symi",
-   "Simmy"
-  ],
-  [
-   "Stadiatis",
-   "Stathi-ahtis"
-  ],
-  [
-   "Kontos",
-   "Kondoss"
-  ],
-  [
-   "Spyridon Stais",
-   "Spirri-don Sta-iss"
-  ],
-  [
-   "Spyridon",
-   "Spirri-don"
-  ],
-  [
-   "Karakalos",
-   "Kara-kah-loss"
-  ],
-  [
-   "Budiselic",
-   "Buddy-sellitch"
-  ],
-  [
-   "de Solla Price",
-   "de Solla Price"
-  ],
-  [
-   "saros",
-   "sair-oss"
-  ],
-  [
-   "Epirus",
-   "Epp-eye-russ"
-  ],
-  [
-   "In 1902",
-   "In nineteen hundred and two"
-  ],
-  [
-   "spring of 1900",
-   "spring of nineteen hundred"
-  ],
-  [
-   "In 2005",
-   "In two thousand and five"
-  ],
-  [
-   "In 2021",
-   "In twenty twenty-one"
-  ],
-  [
-   "354 days",
-   "three hundred and fifty-four days"
-  ],
-  [
-   "about 29 and a half",
-   "about twenty-nine and a half"
-  ],
-  [
-   "254 times",
-   "two hundred and fifty-four times"
-  ],
-  [
-   "30 gears",
-   "thirty gears"
-  ],
-  [
-   "223 moons",
-   "two hundred and twenty-three moons"
-  ],
-  [
-   "a number, 19,",
-   "a number, nineteen,"
-  ],
-  [
-   "most likely 354",
-   "most likely three hundred and fifty-four"
-  ],
-  [
-   "0.03 millimetres",
-   "nought point nought three millimetres"
-  ]
- ],
- "pulsar": [
-  [
-   "July 1967",
-   "July, nineteen sixty-seven"
-  ],
-  [
-   "In 1967",
-   "In nineteen sixty-seven"
-  ],
-  [
-   "On 28 November it",
-   "On November the twenty-eighth, it"
-  ],
-  [
-   "LGM",
-   "L G M"
-  ],
-  [
-   "back as 1934",
-   "back as nineteen thirty-four"
-  ],
-  [
-   "in 1968",
-   "in nineteen sixty-eight"
-  ],
-  [
-   "year 1054",
-   "year ten fifty-four"
-  ],
-  [
-   "February 1968",
-   "February, nineteen sixty-eight"
-  ],
-  [
-   "In 1974",
-   "In nineteen seventy-four"
-  ],
-  [
-   "In 2018",
-   "In twenty eighteen"
-  ],
-  [
-   "around 1957",
-   "around nineteen fifty-seven"
-  ],
-  [
-   "quasar",
-   "kway-zar"
-  ],
-  [
-   "sidereal",
-   "sigh-deer-ee-al"
-  ]
- ],
- "benford": [
-  [
-   "50,000",
-   "fifty thousand"
-  ],
-  [
-   "87,602.93",
-   "eighty-seven thousand, six hundred and two dollars and ninety-three cents"
-  ],
-  [
-   "In October 1992",
-   "In October, nineteen ninety-two,"
-  ],
-  [
-   "$1,927.48",
-   "one thousand, nine hundred and twenty-seven dollars and forty-eight cents"
-  ],
-  [
-   "$27,902.31",
-   "twenty-seven thousand, nine hundred and two dollars and thirty-one cents"
-  ],
-  [
-   "$1,878,687.58",
-   "one million, eight hundred and seventy-eight thousand, six hundred and eighty-seven dollars and fifty-eight cents"
-  ],
-  [
-   "began with a 1.",
-   "began with a one."
-  ],
-  [
-   "began with a 2.",
-   "began with a two."
-  ],
-  [
-   "with 3, 4, 5 or 6",
-   "with three, four, five or six"
-  ],
-  [
-   "began with a 7, an 8 or a 9",
-   "began with a seven, an eight or a nine"
-  ],
-  [
-   "In 1881",
-   "In eighteen eighty-one"
-  ],
-  [
-   "begin with 1.",
-   "begin with one."
-  ],
-  [
-   "begin with 9.",
-   "begin with nine."
-  ],
-  [
-   "begin with a 1,",
-   "begin with a one,"
-  ],
-  [
-   "with a 9.",
-   "with a nine."
-  ],
-  [
-   "first 342 people",
-   "first three hundred and forty-two people"
-  ],
-  [
-   "20,229",
-   "twenty thousand, two hundred and twenty-nine"
-  ],
-  [
-   "starts with a 1.",
-   "starts with a one."
-  ],
-  [
-   "back at 1,",
-   "back at one,"
-  ],
-  [
-   "in 1995",
-   "in nineteen ninety-five"
-  ],
-  [
-   "cost 4.99",
-   "cost four ninety-nine"
-  ],
-  [
-   "87, 88, 93 and 96",
-   "eighty-seven, eighty-eight, ninety-three and ninety-six"
-  ],
-  [
-   "at 79 dollars",
-   "at seventy-nine dollars"
-  ],
-  [
-   "In 2011",
-   "In twenty eleven"
-  ],
-  [
-   "In 1979",
-   "In nineteen seventy-nine,"
-  ],
-  [
-   "Nigrini",
-   "Nih-greeny"
-  ],
-  [
-   "mantissa",
-   "man-tissa"
-  ],
-  [
-   "Madoff",
-   "May-doff"
-  ],
-  [
-   "Twenty-three cheques",
-   "Twenty-three checks"
-  ]
- ]
+"otzi": [
+[
+"5,300 years",
+"five thousand three hundred years"
+],
+[
+"3,210 metres",
+"three thousand two hundred and ten metres"
+],
+[
+"On 19 September 1991",
+"On the nineteenth of September, nineteen ninety-one"
+],
+[
+"In 2022",
+"In twenty twenty-two"
+],
+[
+"In 2024",
+"In twenty twenty-four"
+],
+[
+"in 2001",
+"in two thousand and one"
+],
+[
+"In 2014",
+"In twenty fourteen"
+],
+[
+"In 2010",
+"In twenty ten"
+],
+[
+"In 2023",
+"In twenty twenty-three"
+],
+[
+"Ötztal",
+"Urts-tahl"
+],
+[
+"Ötzi",
+"Urtzi"
+],
+[
+"Tisenjoch",
+"Teezen-yoch"
+],
+[
+"Bolzano",
+"Bolt-sahno"
+],
+[
+"Oeggl",
+"Erggel"
+],
+[
+"Giza",
+"Geeza"
+]
+],
+"antikythera": [
+[
+"60 BC",
+"sixty B C"
+],
+[
+"150 to 100 BC",
+"a hundred and fifty to a hundred B C"
+],
+[
+"Antikythera",
+"Antee-kith-eera"
+],
+[
+"Symi",
+"Simmy"
+],
+[
+"Stadiatis",
+"Stathi-ahtis"
+],
+[
+"Kontos",
+"Kondoss"
+],
+[
+"Spyridon Stais",
+"Spirri-don Sta-iss"
+],
+[
+"Spyridon",
+"Spirri-don"
+],
+[
+"Karakalos",
+"Kara-kah-loss"
+],
+[
+"Budiselic",
+"Buddy-sellitch"
+],
+[
+"de Solla Price",
+"de Solla Price"
+],
+[
+"saros",
+"sair-oss"
+],
+[
+"Epirus",
+"Epp-eye-russ"
+],
+[
+"In 1902",
+"In nineteen hundred and two"
+],
+[
+"spring of 1900",
+"spring of nineteen hundred"
+],
+[
+"In 2005",
+"In two thousand and five"
+],
+[
+"In 2021",
+"In twenty twenty-one"
+],
+[
+"354 days",
+"three hundred and fifty-four days"
+],
+[
+"about 29 and a half",
+"about twenty-nine and a half"
+],
+[
+"254 times",
+"two hundred and fifty-four times"
+],
+[
+"30 gears",
+"thirty gears"
+],
+[
+"223 moons",
+"two hundred and twenty-three moons"
+],
+[
+"a number, 19,",
+"a number, nineteen,"
+],
+[
+"most likely 354",
+"most likely three hundred and fifty-four"
+],
+[
+"0.03 millimetres",
+"nought point nought three millimetres"
+]
+],
+"pulsar": [
+[
+"July 1967",
+"July, nineteen sixty-seven"
+],
+[
+"In 1967",
+"In nineteen sixty-seven"
+],
+[
+"On 28 November it",
+"On November the twenty-eighth, it"
+],
+[
+"LGM",
+"L G M"
+],
+[
+"back as 1934",
+"back as nineteen thirty-four"
+],
+[
+"in 1968",
+"in nineteen sixty-eight"
+],
+[
+"year 1054",
+"year ten fifty-four"
+],
+[
+"February 1968",
+"February, nineteen sixty-eight"
+],
+[
+"In 1974",
+"In nineteen seventy-four"
+],
+[
+"In 2018",
+"In twenty eighteen"
+],
+[
+"around 1957",
+"around nineteen fifty-seven"
+],
+[
+"quasar",
+"kway-zar"
+],
+[
+"sidereal",
+"sigh-deer-ee-al"
+]
+],
+"benford": [
+[
+"50,000",
+"fifty thousand"
+],
+[
+"87,602.93",
+"eighty-seven thousand, six hundred and two dollars and ninety-three cents"
+],
+[
+"In October 1992",
+"In October, nineteen ninety-two,"
+],
+[
+"$1,927.48",
+"one thousand, nine hundred and twenty-seven dollars and forty-eight cents"
+],
+[
+"$27,902.31",
+"twenty-seven thousand, nine hundred and two dollars and thirty-one cents"
+],
+[
+"$1,878,687.58",
+"one million, eight hundred and seventy-eight thousand, six hundred and eighty-seven dollars and fifty-eight cents"
+],
+[
+"began with a 1.",
+"began with a one."
+],
+[
+"began with a 2.",
+"began with a two."
+],
+[
+"with 3, 4, 5 or 6",
+"with three, four, five or six"
+],
+[
+"began with a 7, an 8 or a 9",
+"began with a seven, an eight or a nine"
+],
+[
+"In 1881",
+"In eighteen eighty-one"
+],
+[
+"begin with 1.",
+"begin with one."
+],
+[
+"begin with 9.",
+"begin with nine."
+],
+[
+"begin with a 1,",
+"begin with a one,"
+],
+[
+"with a 9.",
+"with a nine."
+],
+[
+"first 342 people",
+"first three hundred and forty-two people"
+],
+[
+"20,229",
+"twenty thousand, two hundred and twenty-nine"
+],
+[
+"starts with a 1.",
+"starts with a one."
+],
+[
+"back at 1,",
+"back at one,"
+],
+[
+"in 1995",
+"in nineteen ninety-five"
+],
+[
+"cost 4.99",
+"cost four ninety-nine"
+],
+[
+"87, 88, 93 and 96",
+"eighty-seven, eighty-eight, ninety-three and ninety-six"
+],
+[
+"at 79 dollars",
+"at seventy-nine dollars"
+],
+[
+"In 2011",
+"In twenty eleven"
+],
+[
+"In 1979",
+"In nineteen seventy-nine,"
+],
+[
+"Nigrini",
+"Nih-greeny"
+],
+[
+"mantissa",
+"man-tissa"
+],
+[
+"Madoff",
+"May-doff"
+],
+[
+"Twenty-three cheques",
+"Twenty-three checks"
+]
+],
+"leap-second": [
+[
+"July 2012 it was",
+"July, twenty twelve, it was"
+],
+[
+"23:59:59",
+"eleven fifty-nine and fifty-nine seconds"
+],
+[
+"23:59:60",
+"eleven fifty-nine and sixty seconds"
+],
+[
+"23:59:58",
+"eleven fifty-nine and fifty-eight seconds"
+],
+[
+"gnomon",
+"noh-mon"
+],
+[
+"Qantas",
+"Kwontas"
+],
+[
+"caesium",
+"seezium"
+],
+[
+"Versailles",
+"Vair-sigh"
+]
+],
+"piraha": [
+[
+"the Pirahã, which you say more or less as \"peeda-HAN\".",
+"the Peeda-hahn."
+],
+[
+"Pirahã",
+"Peeda-hahn"
+],
+[
+"xibipíío",
+"ibby-pee-oh"
+],
+[
+"Maici",
+"My-ee-see"
+]
+],
+"stone-money": [
+[
+"Fatumak",
+"Fatoo-mack"
+],
+[
+"Palau",
+"Pa-lao"
+],
+[
+"called rai,",
+"called rye,"
+],
+[
+"A rai was",
+"A rye was"
+]
+],
+"solar-storm": [
+[
+"At 11:18 on",
+"At eighteen minutes past eleven, on"
+]
+],
+"petrov": [],
+"tambora": [
+[
+"Sumbawa",
+"Soom-bah-wah"
+],
+[
+"Drais",
+"Drize"
+],
+[
+"Yunnan",
+"Yoo-nan"
+],
+[
+"Tambora",
+"Tam-bora"
+]
+],
+"wolbachia": [
+[
+"Wolbachia",
+"Wol-backia"
+],
+[
+"Aedes",
+"Ay-ee-deez"
+],
+[
+"Laven",
+"Lah-ven"
+],
+[
+"Curitiba",
+"Koori-cheeba"
+],
+[
+"Guangzhou",
+"Gwang-joe"
+],
+[
+"Yogyakarta",
+"Yog-ya-karta"
+],
+[
+"Savaii",
+"Sav-eye-ee"
+]
+],
+"kuru": [
+[
+"Fore ",
+"Foray "
+],
+[
+"Fore,",
+"Foray,"
+],
+[
+"Fore.",
+"Foray."
+],
+[
+"Gajdusek",
+"Guy-doo-sheck"
+],
+[
+"Prusiner",
+"Proozin-er"
+],
+[
+"Zigas",
+"Zee-gas"
+],
+[
+"Tikvah",
+"Tick-vah"
+],
+[
+"Glasse",
+"Glass"
+],
+[
+"prion",
+"pree-on"
+],
+[
+"Kuru",
+"Kooroo"
+],
+[
+"kuru",
+"kooroo"
+]
+],
+"oklo": [
+[
+"Pierrelatte",
+"Pierre-laht"
+],
+[
+"Bouzigues",
+"Boo-zeeg"
+],
+[
+"Shlyakhter",
+"Shlyack-ter"
+],
+[
+"ranium-235",
+"ranium two three five"
+]
+],
+"clever-hans": [
+[
+"Pfungst",
+"Foongst"
+],
+[
+"Stumpf",
+"Shtoompf"
+],
+[
+"Ouija",
+"Weeja"
+]
+],
+"contagious-cancer": [
+[
+"Mstislav",
+"Mis-tee-slav"
+],
+[
+"Quito",
+"Keetoe"
+]
+],
+"desert-sea": [
+[
+"Hsü",
+"Shoo"
+],
+[
+"Chumakov",
+"Chooma-koff"
+],
+[
+"Rhône",
+"Rone"
+],
+[
+"García-Castellanos",
+"Garsia Castel-yahnos"
+],
+[
+"Sörgel",
+"Zurgle"
+]
+],
+"eel": [
+[
+"Brantevik",
+"Branta-veek"
+],
+[
+"Syrski",
+"Seer-ski"
+],
+[
+"Szymon",
+"Shimmon"
+],
+[
+"Calandruccio",
+"Calan-droo-cho"
+],
+[
+"Johannes",
+"Yo-hannes"
+],
+[
+"Leptocephalus",
+"Lepto-seffa-lus"
+],
+[
+"leptocephalus",
+"lepto-seffa-lus"
+],
+[
+"Trieste",
+"Tree-est"
+],
+[
+"Ely ",
+"Eely "
+]
+]
 }
