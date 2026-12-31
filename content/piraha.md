@@ -4,6 +4,7 @@ dek: A missionary went up a river in the Amazon to tell a small people about Jes
 field: Language
 date: 2026-12-30
 word: xibipíío
+listen: 10
 cover: piraha.jpg
 credit: Cover: a light on the river, a moment before it goes round the bend. There are people who have a word for that moment.
 ---
