@@ -4,6 +4,7 @@ dek: In 1815 a mountain blew up in Indonesia, and the world lost a summer. Hardl
 field: Climate
 date: 2026-12-25
 word: taintu
+listen: 11
 cover: tambora.jpg
 credit: Cover: a hand made of ash, holding back the light from a field on the other side of the world.
 ---
