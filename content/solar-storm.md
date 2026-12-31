@@ -59,7 +59,7 @@ In 1859 people had made only one thing long enough, and metal enough, to feel th
 
 Not everyone found it as companionable as Boston and Portland did. All over Europe and North America the system failed. Some operators were given shocks. But the storm wanted nothing from us, and in a few days it was over. The batteries were connected again. The miners, presumably, went back to bed.
 
-:::storm
+:::wire
 
 Carrington knew about the storm, and he knew what he had seen the day before. He was asked, naturally, if one had caused the other. He would not say so. One swallow, he remarked, does not make a summer.
 

@@ -55,8 +55,6 @@ An eel has at least four lives, and it does not look back from any of them. It i
 
 > We kept meeting the same traveller at different stations, and every time we asked who it was.
 
-:::costumes
-
 ## Following smallness
 
 So the leaves came from the sea. It is a large place. Where in it?
@@ -64,6 +62,8 @@ So the leaves came from the sea. It is a large place. Where in it?
 The Danish biologist Johannes Schmidt had an idea so simple that a child could have had it, and only a very stubborn adult could have carried it out. A baby that has drifted a long way has had time to grow. So catch the babies, measure them, and always sail towards the smaller ones. Somewhere, at the far end of all that smallness, there must be a beginning.
 
 He caught his first one in May 1904, west of the Faroe Islands. It was 75 millimetres long, about the length of a finger. Then he went looking for a shorter one. He towed fine nets through the Atlantic and measured what came up, leaf after leaf after leaf, and as he went south and west the leaves grew smaller. The world went to war, and he had to stop. The war ended, and he went back out with his ruler. The leaves shrank to the length of a fingernail, and then to less than that. And then, in the early 1920s, there was nowhere smaller to go.
+
+:::nets
 
 He was in the Sargasso Sea, a slow, warm, blue wheel of water in the western Atlantic, the only sea on Earth without a coast. Golden weed floats on it. Beneath the weed there are thousands of metres of dark water.
 

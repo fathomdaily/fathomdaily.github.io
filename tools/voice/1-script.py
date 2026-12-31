@@ -3,7 +3,8 @@ import re,json,os,sys
 H=os.path.dirname(os.path.abspath(__file__));slug=sys.argv[1]
 s=open(f'{H}/../../content/{slug}.md').read().split('\n---\n',1)[1]
 s=re.split(r'\n## (?:What people get wrong|Timeline|Facts|Quiz|Sources)',s)[0]
-R=json.load(open(f'{H}/names.json')).get(slug,[])
+NA=json.load(open(f'{H}/names.json'));R=NA.get(slug,[])
+SAY=iter(NA.get(slug+'!',[])) # what she says in place of each big number (!!) on the page
 W='zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split();X='_ _ twenty thirty forty fifty sixty seventy eighty ninety'.split()
 def num(n):
     if n<20:return W[n]
@@ -21,7 +22,7 @@ def nth(n):
 MO='January|February|March|April|May|June|July|August|September|October|November|December'
 def speak(b):
     b=re.sub(r'\b(\d{1,2}) ('+MO+r')\b',lambda m:nth(int(m[1]))+' of '+m[2],b)
-    b=re.sub(r'\b('+MO+r') (\d{4})\b',lambda m:m[1]+', '+year(int(m[2])),b)
+    b=re.sub(r'\b('+MO+r') (\d{4})\b( (?=[a-z]))?',lambda m:m[1]+', '+year(int(m[2]))+(', ' if m[3] else ''),b)
     b=re.sub(r'\b(\d{4})s\b',lambda m:'two thousands' if m[1]=='2000' else (lambda y:(y[:-1]+'ies') if y.endswith('y') else y+'s')(year(int(m[1]))),b)
     b=re.sub(r'\b(\d+) BC\b',lambda m:num(int(m[1]))+' B C',b)
     b=re.sub(r'\b(\d+)\.(\d+)\b',lambda m:('nought' if m[1]=='0' else num(int(m[1])))+' point '+' '.join('nought' if c=='0' else W[int(c)] for c in m[2]),b)
@@ -32,6 +33,7 @@ def speak(b):
 out=[]
 for b in s.split('\n\n'):
     b=b.strip()
+    if b.startswith('!!'):b=next(SAY,None)
     if not b or b[0] in'!>:':continue
     head=b.startswith('## ')
     b=re.sub(r'\*','',b.lstrip('# '))

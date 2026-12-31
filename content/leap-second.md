@@ -16,6 +16,8 @@ It was the same second everywhere. In New York it came at one minute to seven in
 
 The Earth was late, you see. It generally is.
 
+:::midnight
+
 ## The better clock
 
 For as long as there have been people the Earth *was* the clock. You put a stick in the ground and watched the shadow go round. The stick on a sundial is called a gnomon, which is Greek, and means "the one who knows".
@@ -83,8 +85,6 @@ If it went on like that, then one day the clocks would have to do the opposite. 
 A scientist in California called Duncan Agnew worked out that it would have been needed in about 2026. That's now. It was put off by something else. The ice at the poles is melting, and the water is spreading out through the oceans, towards the Earth's waist, and that slows it down again, like the skater putting out her arms. We have warmed the planet by enough to change what time it is.
 
 So in October this year the people who look after the world's measurements met at Versailles, and voted. From next May the clocks will go by the atoms, and that will be that. They won't stop for anybody. The Earth may get as much as an hour out before anything has to be done about it, and nobody has written down what that would be. They have left it as a problem for whoever's there.
-
-:::noon
 
 ## Midnight
 

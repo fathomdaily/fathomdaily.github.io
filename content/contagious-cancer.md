@@ -29,8 +29,6 @@ Think what that means. The lump on that spaniel was not a part of the spaniel. I
 
 It had gone from dog to dog, mostly when they mated, a few living cells rubbing off from one on to the next. It had been at it, very likely, since before the pyramids. All the dogs that had ever carried it had grown old and died, and it had stepped off each of them in time, like a man changing horses.
 
-:::jump
-
 ## Why this does not happen
 
 It should be impossible, and it is worth knowing why, because the reason is on your side.
@@ -62,6 +60,8 @@ Tasmanian devils bite. They bite over food, and over love, and mostly on the fac
 In 2014 they found a second one, a different cancer, from a different devil, a male. It had happened twice, on one island, in twenty years.
 
 Why there? An island is a small place. The devils have been marrying their cousins for a long time, and their papers have come to look very much alike. The guards look at a stranger's cell and see somebody they nearly know. And the first of the two cancers has another trick. It has simply put its card away, and shows nothing at all. The card is not lost, only hidden, and there are people trying to teach the devils' guards to be suspicious of anyone who will not show one.
+
+:::guard
 
 They may not need to be taught. In 2008 many experts thought that the devils were finished. But some have hung on. The females have begun to have their young at the age of one, before the disease can find them. Something in the genes of their guards is changing. One forecast has them settling at around 12,000. It is too soon to be sure, but it may be that we are watching the beginning of a long marriage, as somebody might have done in Asia, six thousand years ago, if they had been looking at the dogs.
 
