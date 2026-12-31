@@ -5,6 +5,7 @@ field: Psychology
 date: 2026-12-23
 order: 3
 word: ideomotor
+listen: 9
 cover: clever-hans.jpg
 credit: Cover: a sum on the blackboard, and the signature of the pupil.
 ---
