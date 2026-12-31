@@ -4,6 +4,7 @@ dek: Ten years ago tonight, every clock in the world that mattered stopped for o
 field: Time
 date: 2026-12-31
 word: gnomon
+listen: 10
 cover: leap-second.jpg
 credit: Cover: a sundial at midnight. The shadow is the moon's, and it's telling the wrong time beautifully.
 ---
