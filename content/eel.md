@@ -4,6 +4,7 @@ dek: It paid the rent, it baffled Aristotle, and it defeated a young Sigmund Fre
 field: Biology
 date: 2026-12-23
 word: leptocephalus
+listen: 10
 cover: eel.jpg
 credit: Cover: half a heart. Nobody has ever seen the other half.
 ---
