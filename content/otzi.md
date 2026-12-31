@@ -6,7 +6,7 @@ date: 2026-12-28
 word: firn
 listen: 11
 cover: otzi.jpg
-credit: Cover: a maple leaf, picked to last an afternoon. It spent five thousand years in the ice.
+credit: Cover: fresh snow, a pair of shoes, and a leaf. Only one of them is out of season.
 ---
 Somebody has just picked these leaves.
 

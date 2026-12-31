@@ -5,7 +5,7 @@ field: Biology
 date: 2026-12-23
 word: allograft|allografts
 cover: contagious-cancer.jpg
-credit: Cover: one dog, echoing outward. Every ring is another body it has lived in.
+credit: Cover: one very good dog, and everywhere he has been since.
 ---
 There was once a dog, and part of it is still alive.
 

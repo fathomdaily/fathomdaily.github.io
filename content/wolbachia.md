@@ -5,7 +5,7 @@ field: Biology
 date: 2026-12-24
 word: Wolbachia
 cover: wolbachia.jpg
-credit: Cover: a butterfly on a string. Look who is holding it.
+credit: Cover: a hundred butterflies. Ninety-nine of them are ladies.
 ---
 In 1927 a naturalist went out in Samoa to look for butterflies, and came back with something that sounded like a joke.
 

@@ -6,7 +6,7 @@ date: 2026-12-31
 word: gnomon
 listen: 10
 cover: leap-second.jpg
-credit: Cover: a sundial at midnight. The shadow is the moon's, and it's telling the wrong time beautifully.
+credit: Cover: sixty black dots, and one more. Everybody has had to budge up.
 ---
 If you were in London on the last night of 2016, and you counted down from ten with everybody else, then there is a fair chance that you kissed somebody too early.
 

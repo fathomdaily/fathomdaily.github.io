@@ -5,7 +5,7 @@ field: History
 date: 2026-12-26
 word: Oko
 cover: petrov.jpg
-credit: Cover: the whole world asleep, and one light on the edge of it. It could be the morning.
+credit: Cover: a telephone, off the hook. It was very nearly the last call anybody made.
 ---
 The word on the wall is *Start*, and it is flashing.
 

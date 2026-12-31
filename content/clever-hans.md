@@ -6,7 +6,7 @@ date: 2026-12-23
 order: 3
 word: ideomotor
 cover: clever-hans.jpg
-credit: Cover: he never looked at the sum. He looked at the man who was asking.
+credit: Cover: a sum on the blackboard, and the signature of the pupil.
 ---
 In a paved courtyard in the north of Berlin, with tall apartment houses all round it, an old man in a slouch hat was teaching a horse to read.
 

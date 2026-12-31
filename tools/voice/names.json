@@ -411,7 +411,12 @@
 "At eighteen minutes past eleven, on"
 ]
 ],
-"petrov": [],
+"petrov": [
+[
+"Oko",
+"Oh-ko"
+]
+],
 "tambora": [
 [
 "Sumbawa",
@@ -428,6 +433,10 @@
 [
 "Tambora",
 "Tam-bora"
+],
+[
+"Taintu",
+"Tah-in-too"
 ]
 ],
 "wolbachia": [
@@ -536,6 +545,22 @@
 [
 "Ouija",
 "Weeja"
+],
+[
+"pfennig",
+"fennig"
+],
+[
+"Von Osten",
+"Fon Osten"
+],
+[
+"von Osten",
+"fon Osten"
+],
+[
+"ideomotor",
+"ideo-motor"
 ]
 ],
 "contagious-cancer": [

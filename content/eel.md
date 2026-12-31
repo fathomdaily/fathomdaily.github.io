@@ -5,7 +5,7 @@ field: Biology
 date: 2026-12-23
 word: leptocephalus
 cover: eel.jpg
-credit: Cover: an eel winding down to the one place where nobody has managed to follow it.
+credit: Cover: half a heart. Nobody has ever seen the other half.
 ---
 In 1859, in the Swedish fishing village of Brantevik, an eight-year-old boy named Samuel Nilsson dropped an eel down a well.
 

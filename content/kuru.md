@@ -6,7 +6,7 @@ date: 2026-12-23
 order: 1
 word: prion|prions
 cover: kuru.jpg
-credit: Cover: a mind made of threads. One folds the wrong way, and its neighbours copy it.
+credit: Cover: a piece of knitting. One stitch went wrong, and the others liked the look of it.
 ---
 When someone they loved died, the Fore did not like to think of the worms.
 

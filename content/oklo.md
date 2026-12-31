@@ -6,7 +6,7 @@ date: 2026-12-23
 order: 2
 word: Oklo
 cover: oklo.jpg
-credit: Cover: an ember in the rock, one crack, and a cooling tower made of steam, two billion years early.
+credit: Cover: a socket in the rock. It was switched on two billion years before anybody had a kettle.
 ---
 The difference was three thousandths of one per cent.
 

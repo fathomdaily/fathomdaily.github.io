@@ -5,7 +5,7 @@ field: Earth
 date: 2026-12-23
 word: Atlantropa
 cover: desert-sea.jpg
-credit: Cover: a boat still floating where the surface used to be, its anchor resting on the desert.
+credit: Cover: a jetty, and a ladder down to the sea. Mind the last step.
 ---
 Suppose that you could walk there.
 

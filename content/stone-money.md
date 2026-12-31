@@ -6,7 +6,7 @@ date: 2026-12-22
 word: rai
 listen: 7
 cover: stone.jpg
-credit: Cover: one small boat, and beneath it a fortune nobody has ever seen.
+credit: Cover: a small boat, and what the family is worth.
 ---
 On the island of Yap, more than a hundred years ago, a man named Fatumak told a visitor about a family so rich that nobody ever questioned it.
 
