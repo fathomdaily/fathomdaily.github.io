@@ -10,6 +10,14 @@ const tween=(from,to,ms,f,done)=>{if(calm){f(to);done&&done();return()=>{}}let i
 const n=x=>Math.round(x).toLocaleString('en-GB');
 
 const PLAY={
+noon(el){
+  const P=(a,r)=>[400+r*Math.sin(a),330-r*Math.cos(a)],N=['VI','VII','VIII','IX','X','XI','XII','I','II','III','IV','V','VI'];let d='<rect width="800" height="380" fill="#04202a"/><path d="M90 330A310 310 0 0 1 710 330Z" fill="#f7e6cb"/><path d="M160 330A240 240 0 0 1 640 330" fill="none" stroke="#0a3a44" stroke-width="2"/>';
+  for(let h=-6;h<=6;h+=.25){const a=h*Math.PI/12,f=h%1===0,[x,y]=P(a,240),[X,Y]=P(a,f?210:h%.5===0?226:232);d+=`<path d="M${x} ${y}L${X} ${Y}" stroke="#0a3a44" stroke-width="${f?4:2}"/>`;if(f&&Math.abs(h)<6){const[u,v]=P(a,274);d+=`<text x="${u}" y="${v+10}" text-anchor="middle" font-size="28" font-weight="500" fill="#0a3a44">${N[h+6]}</text>`}}
+  const s=svg('0 0 800 380',d+'<path class="sh" d="M390 330L400 112L410 330Z" fill="#0a3a44"/><circle cx="400" cy="330" r="15" fill="#ff6a3d"/>','A sundial seen from above. Its shadow slips slowly back from twelve as the years go by');
+  const {c,o}=shell(el,'Noon, if nobody waits','It is noon by the clock. Move the years along, and see what the sundial says.',s),sh=s.querySelector('.sh'),b=document.createElement('p');b.className='play-n';b.textContent='A rough guess, from how the Earth has slowed since Babylon. It may well do something else.';o.after(b);
+  slider(c,'Year',2027,4000,2027,1,y=>{const m=(32.5*((y-1820)/100)**2-139)/60,k=Math.round(Math.max(0,m)),t=720-k,q=`${Math.floor(t/60)}:${String(t%60).padStart(2,'0')}`;sh.setAttribute('transform',`rotate(${-Math.max(0,m)/4} 400 330)`);
+    o.textContent=`In ${y}, the clock says 12:00 and the sundial says ${q}. `+(k<1?'Nobody can tell.':k<5?'You could blame the sundial.':k<20?'Your train still leaves by the clock.':k<50?'The mornings have begun to seem dark.':k<75?'About an hour. This is where somebody has to do something.':k<170?'Lunch is really a late breakfast.':'Worse, by now, than the far west of China today.')});
+},
 dolls(el){
   const who=['the fisherman','the fisherman’s sister','the lady next door','a trader','the trader’s cousin','a man on the radio','the newspaper'],col=['#f7e6cb','#ffb27a','#ff6a3d','#c04a22','#8f3a1c','#2a7f86','#1d6068','#144a52'],word=x=>x[0].toUpperCase()+x.slice(1);
   const say=['You can see it from here. This would be a good time to move.','He saw it, and he has told you. You can look him in the eye.','She didn’t see it. But you could go and ask him.','Three people now, and only one of them was there.','The trader isn’t sure whether it was a jaguar or a large dog.','He has never been to that river.','By now it’s two jaguars.','It must be true. It’s in the newspaper.'];
