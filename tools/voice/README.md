@@ -1,5 +1,7 @@
 # The narrator
 
+Every new story gets a recording. Start it when the story is published, and put it up as soon as it has been checked.
+
 `narrator.wav` is the master clip. Every recording is made from it, so she always sounds the same. It is a designed voice and copies nobody.
 
 What it says: "Somebody has just picked these leaves. It's a small job, done by somebody who had done it a thousand times, and was probably thinking about something else."
