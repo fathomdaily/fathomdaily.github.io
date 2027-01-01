@@ -36,14 +36,16 @@ h1,h2,h3{font-family:Jost,"Century Gothic",sans-serif;font-weight:500;line-heigh
 .step,.more,footer{margin-inline:calc(var(--i)*var(--fall))}
 .step{background:var(--s2);container-type:inline-size}
 .step:nth-of-type(1){background:var(--s0)}.step:nth-of-type(2){background:var(--s1)}
-.step a{display:grid;grid-template-columns:1.32fr 1fr;text-decoration:none}
-.step:nth-of-type(even) a{grid-template-columns:1fr 1.32fr}
+/* the whole card opens the story, except for its little play button */
+.card-in{position:relative}.to{text-decoration:none}.to::after{content:"";position:absolute;inset:0}.to:focus-visible{outline:0}.to:focus-visible::after{outline:3px solid var(--water);outline-offset:-3px}
+.step .card-in{display:grid;grid-template-columns:1.32fr 1fr}
+.step:nth-of-type(even) .card-in{grid-template-columns:1fr 1.32fr}
 .step:nth-of-type(even) .pic{order:1}
 .pic{aspect-ratio:8/5;overflow:hidden}
 .step .pic{align-self:center}
 .pic img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
-a:hover>.pic img{transform:scale(1.03)}
-a:hover>.txt :is(h2,h3){text-decoration:underline;text-decoration-color:var(--dot);text-decoration-thickness:3px;text-underline-offset:.13em}
+.card-in:hover>.pic img{transform:scale(1.03)}
+.card-in:hover:not(:has(.ear:hover)) .to{text-decoration:underline;text-decoration-color:var(--dot);text-decoration-thickness:3px;text-underline-offset:.13em}
 /* Type shrinks with the step, so a card is never taller than its cover and the whole cover shows */
 .step .txt{padding:0 4.4cqi;align-self:center}
 .step h2{font-size:clamp(1.35rem,3.05cqi,3rem);margin:.32em 0 .42em}
@@ -162,11 +164,11 @@ figure{margin:2em -2em}figure img{height:auto}figcaption{font:450 .95rem/1.4 Jos
 .more{background:var(--s1);padding:var(--gap)}
 .more>h2{font-size:clamp(1.9rem,3vw,2.6rem);margin-bottom:28px}
 .pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:40px var(--gap)}
-.pair a{display:block;text-decoration:none}.pair .txt{padding-top:16px}
+.pair .txt{padding-top:16px}
 .pair h3{font-size:clamp(1.5rem,2.3vw,2rem);margin:8px 0}.pair .dek{font-size:1.08rem;line-height:1.5;color:var(--soft)}
 @media(max-width:1000px){
   body{font-size:1.12rem}:root{--fall:11vw}
-  .step a,.step:nth-of-type(even) a{grid-template-columns:1fr}.step:nth-of-type(even) .pic{order:0}
+  .step .card-in,.step:nth-of-type(even) .card-in{grid-template-columns:1fr}.step:nth-of-type(even) .pic{order:0}
   .step .txt{padding:22px 20px 36px}
   figure{margin-inline:0}.head{grid-template-columns:1fr;padding:26px 24px 30px;gap:22px}.art{box-shadow:none!important}.sleeve figcaption{margin-top:12px}.logo svg{height:32px}.now{display:none}.top{gap:14px;padding:6px 20px}.count{margin-left:auto}.read .nav span{display:none}.play{margin-inline:-24px;padding:24px}.facts{margin-inline:-24px;padding:30px 24px}
 }
@@ -268,7 +270,36 @@ main .lost a{font:500 1.2rem Jost,sans-serif;color:var(--ink);text-decoration-co
 
 /* what Fathom is, above the quotation */
 .pitch{max-width:1240px;margin:0 0 clamp(18px,2vw,28px);font:600 clamp(1.1rem,1.3vw,1.3rem)/1.35 Jost,sans-serif;letter-spacing:0;color:var(--clay)}.pitch span{font-weight:450;color:var(--soft)}
-.meta .ear{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}.ear i{display:grid;place-items:center;width:18px;height:18px;border-radius:50%;background:var(--dot)}.ear svg{width:9px;height:9px;fill:#2a0d04}
+.meta{align-items:center}.meta .ear{position:relative;z-index:1;display:inline-flex;align-items:center;gap:8px;white-space:nowrap;font-weight:500;color:var(--ink);text-decoration:none;padding:9px 10px 9px 0;margin:-9px 0}.ear i{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--dot);transition:transform .25s}.ear:hover i{transform:scale(1.12)}.ear:hover{text-decoration:underline;text-decoration-color:var(--dot);text-decoration-thickness:2px;text-underline-offset:.3em}.ear svg{width:13px;height:13px;fill:#2a0d04}
+.player .what a{text-decoration:none}.player .what a:hover{text-decoration:underline;text-decoration-color:var(--dot);text-underline-offset:.25em}
 .prose .pass{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;margin:2.6em 0 0;font:450 1.08rem/1.4 Jost,sans-serif;color:var(--soft)}.pass span{overflow-wrap:anywhere}
 .pass button{font:500 1.1rem/1 Jost,sans-serif;color:#fff;background:var(--water);border:0;padding:15px 20px;cursor:pointer}.pass button:hover{background:#0d4f5a}
 @media print{.pass{display:none}}
+
+/* Surprise me: the water fills the screen and the cover comes up out of it, then slides into its place in the story */
+.rise{position:fixed;inset:0;z-index:20;display:grid;grid-template-rows:1fr auto;justify-items:center;background:var(--water);color:#fff;text-decoration:none;overflow:hidden;clip-path:circle(var(--far) at var(--x) var(--y));animation:flood .6s cubic-bezier(.5,0,.3,1);--w:min(760px,82vw,88vh)}
+@keyframes flood{from{clip-path:circle(20px at var(--x) var(--y))}}
+.up{align-self:end;width:var(--w);padding-top:14px;overflow:hidden}.cov{aspect-ratio:8/5;height:auto;animation:surface .95s .28s cubic-bezier(.2,1.25,.4,1) backwards}
+@keyframes surface{from{transform:translateY(104%)}}
+.low{position:relative;width:var(--w);height:max(34vh,210px);display:block}
+.glass{position:absolute;inset:0 0 auto;aspect-ratio:8/5;height:auto;transform:scaleY(-1);opacity:.3;-webkit-mask:linear-gradient(#0000 45%,#000);mask:linear-gradient(#0000 45%,#000);animation:sink .95s .28s ease-out backwards}
+@keyframes sink{from{opacity:0}}
+.low i{position:absolute;left:50%;top:0;width:112%;height:44px;margin:-22px 0 0 -56%;border:2px solid #9fd0cd;border-radius:50%;opacity:0;animation:spread 1.5s .3s ease-out}.low i:nth-of-type(2){animation-delay:.5s}.low i:nth-of-type(3){animation-delay:.72s}
+@keyframes spread{from{transform:scale(.35);opacity:.75}to{transform:scale(1.5);opacity:0}}
+.low b{position:absolute;inset:clamp(26px,5vh,46px) 0 auto;text-align:center;text-wrap:balance;font:500 clamp(1.7rem,3.4vw,2.7rem)/1.1 Jost,sans-serif;letter-spacing:-.018em;animation:title .5s .75s ease-out backwards}
+@keyframes title{from{opacity:0;transform:translateY(12px)}}
+@media(prefers-reduced-motion:no-preference){
+  .sleeve .art img,.cov{view-transition-name:cover}.rising .sleeve .art img{view-transition-name:none}
+  ::view-transition-group(cover){animation-duration:.36s;animation-timing-function:cubic-bezier(.3,0,.2,1)}}
+/* phones: a gentler staircase, one tidy line above each title with the play button at its end, and bigger targets */
+@media(max-width:600px){
+  :root{--fall:6vw}
+  .step .card-in,.step:nth-of-type(even) .card-in{grid-template-columns:minmax(0,1fr)}
+  .pitch{text-wrap:balance}.pitch span{display:block}
+  .card-in .meta{flex-wrap:nowrap;justify-content:flex-start;gap:0 12px;white-space:nowrap}.card-in .meta time{display:none}
+  .card-in .ear{margin-left:auto;padding:8px 0 8px 12px;font-size:1.02rem}.card-in .ear i{width:36px;height:36px}.card-in .ear svg{width:16px;height:16px}
+  .step .txt{padding-top:14px}
+  .pass button{width:100%;padding:17px 20px}
+}
+@media(max-width:400px){.card-in .meta{gap:0 9px;font-size:.93rem}.card-in .ear{gap:7px;padding-left:4px}}
+@media(max-width:372px){.card-in .meta>span{display:none}}

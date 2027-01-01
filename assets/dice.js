@@ -77,6 +77,7 @@ const build=stage=>{
       if(s<FLY){const k=s/FLY;y=.33+(WET-.33)*k+3.3*k*(1-k)*.98}
       else{wet=s-FLY;y=.33-.52*Math.exp(-wet*3.4)*Math.sin(wet*8.5);
         for(let i=0;i<9;i++){const d=roll.drops[i],v=d[2]*wet-3.9*wet*wet;if(v>-.02&&wet>0)drops.set([Math.cos(d[0])*(.5+d[1]*wet),v,Math.sin(d[0])*(.5+d[1]*wet),d[3]],i*4)}}
+      if(s>1.1)y-=2.1*Math.pow(Math.min(1,(s-1.1)/.6),2); // and down it goes
       if(s>4){rest=roll.to;roll=null}}
     gl.uniform2f(at.S,w,hh);gl.uniform1f(at.K,dpr*84);gl.uniform1f(at.T,t);gl.uniform1f(at.Y,y);gl.uniform1f(at.W,wet);gl.uniform1f(at.M,Math.min(165,water.clientWidth/2-2)/84);gl.uniformMatrix3fv(at.R,false,mat(q));gl.uniform4fv(at.D,drops);gl.drawArrays(gl.TRIANGLES,0,3)};
   // at rest it runs at half speed, and it stops when it is off the screen
@@ -86,7 +87,9 @@ const build=stage=>{
   new IntersectionObserver(([e])=>{on=e.isIntersecting&&!still.matches;if(on&&!raf)raf=requestAnimationFrame(loop)}).observe(stage);
   draw(T0);
   cv.addEventListener('webglcontextlost',()=>{on=false;cv.remove();stage.classList.remove('live');delete stage.toss});
-  stage.toss=()=>{const R=Math.random;roll={t:performance.now(),from:roll?roll.to:rest,to:REST[Math.floor(R()*6)],axis:[-1,.35+R()*.5,(R()-.5)*.9],spin:P*4,drops:Array.from({length:9},(_,i)=>[i*.7+R()*.5,.5+R()*.9,1.0+R()*1.1,.012+R()*.02])};return 1750};
+  stage.toss=()=>{const R=Math.random;roll={t:performance.now(),from:roll?roll.to:rest,to:REST[Math.floor(R()*6)],axis:[-1,.35+R()*.5,(R()-.5)*.9],spin:P*4,drops:Array.from({length:9},(_,i)=>[i*.7+R()*.5,.5+R()*.9,1.0+R()*1.1,.012+R()*.02])};return 1250};
+  // back from a story: the die is afloat again
+  addEventListener('pageshow',e=>{if(e.persisted&&roll){rest=roll.to;roll=null}});
 };
 // nothing is prepared until the reader is close to the die
 const near=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){near.unobserve(e.target);build(e.target)}}),{rootMargin:'500px'});
