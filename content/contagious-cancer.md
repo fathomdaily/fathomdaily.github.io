@@ -4,6 +4,7 @@ dek: It had a short dark coat and probably lived in Asia. A little of it has bee
 field: Biology
 date: 2026-12-23
 word: allograft|allografts
+listen: 10
 cover: contagious-cancer.jpg
 credit: Cover: one very good dog, and everywhere he has been since.
 ---
