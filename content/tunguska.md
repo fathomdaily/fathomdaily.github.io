@@ -4,6 +4,7 @@ dek: In 1908 something flattened a Siberian forest the size of a city. A man wen
 field: Space
 date: 2027-01-01
 word: Agdy
+listen: 13
 cover: tunguska.jpg
 credit: Cover: a great many matches, knocked flat. The ones in the middle are still standing.
 ---
