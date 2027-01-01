@@ -5,6 +5,7 @@ field: Medicine
 date: 2026-12-23
 order: 1
 word: prion|prions
+listen: 10
 cover: kuru.jpg
 credit: Cover: a mind made of threads. One folds the wrong way, and its neighbours copy it.
 ---
