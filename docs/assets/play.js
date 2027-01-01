@@ -10,6 +10,33 @@ const tween=(from,to,ms,f,done)=>{if(calm){f(to);done&&done();return()=>{}}let i
 const n=x=>Math.round(x).toLocaleString('en-GB');
 
 const PLAY={
+hole(el){
+  // Break-up and airburst heights: the "pancake" sums in Collins, Melosh and Marcus (2005), at 15 km/s and 45 degrees. 10 units of the picture = 1 km.
+  const S=small(),G=300,C=400,K={ice:[1000,'#dff3f5'],stone:[3000,'#c9a27e'],iron:[8000,'#8fa0a6']},T=Array.from({length:53},(_,i)=>8+i*15.1);
+  const s=svg('0 0 800 340',`<rect width="800" height="340" fill="#1c7f86"/><g stroke="#f7e6cb" opacity=".3" stroke-dasharray="2 9">${[10,20].map(k=>`<path d="M0 ${G-k*10}H800"/>`).join('')}</g><g font-family="Jost,sans-serif" font-size="${S?28:17}" font-weight="500" fill="#f7e6cb" opacity=".75">${[10,20].map(k=>`<text x="12" y="${G-k*10-8}">${k} km up</text>`).join('')}</g><path class="ground" d="M0 ${G}H800V340H0Z" fill="#742811"/><g class="trees">${T.map(x=>`<g transform="translate(${x} ${G})"><path d="M0 1V-38" stroke="#3a1a0e" stroke-width="3"/><path class="leaf" d="M-7.5 -7L0 -46L7.5 -7Z" fill="#0a3a44"/></g>`).join('')}</g><path class="trail" stroke="#ffd58a" stroke-width="5" stroke-linecap="round" fill="none"/><ellipse class="rock" rx="0" ry="0"/><circle class="flash" r="0" cx="${C}" fill="#fff3d0" opacity="0"/>`,'A forest under thirty kilometres of sky, with a rock falling towards it');
+  const {c,o}=shell(el,'Make a hole in the ground','You are in charge of what falls on Siberia. Choose what it is made of and how big it is, and let go. Kulik would like a crater, please.',s),q=x=>s.querySelector(x);let kind='stone',L=10,stop=()=>{},tries=0;
+  const sums=()=>{const r=K[kind][0],v=15e3,a=Math.SQRT1_2,H=8e3,Y=10**(2.107+.0624*Math.sqrt(r)),Mt=Math.PI/12*r*L**3*v*v/4.184e15,I=8.14*H*Y/(r*L*v*v*a);if(I>=1)return{Mt,h:0};const z=-H*(Math.log(Y/v**2)+1.308-.314*I-1.303*Math.sqrt(1-I)),l=L*a*Math.sqrt(r/(2*Math.exp(-z/H)));return{Mt,h:(z-2*H*Math.log(1+l/(2*H)*Math.sqrt(48)))/1e3}};
+  const clear=()=>{stop();q('.ground').setAttribute('d',`M0 ${G}H800V340H0Z`);q('.flash').setAttribute('opacity',0);q('.rock').setAttribute('rx',0);q('.trail').setAttribute('d','');[...q('.trees').children].forEach((t,i)=>{t.setAttribute('transform',`translate(${T[i]} ${G})`);t.removeAttribute('opacity');t.firstChild.setAttribute('stroke','#3a1a0e');t.lastChild.setAttribute('opacity',1)})};
+  const size=()=>L<2?'as big as an armchair':L<5?'as big as a van':L<14?'as big as a house':L<28?'about the size of the one over Chelyabinsk':L<48?'as long as a passenger jet':L<75?'about the size that most people suspect':L<130?'as long as a football pitch':'bigger than a cathedral';
+  const say=()=>o.textContent=`${kind[0].toUpperCase()+kind.slice(1)}, ${n(L)} ${n(L)===1||L<1.5?'metre':'metres'} across: ${size()}.`;
+  const blast=(R,h,w)=>[...q('.trees').children].forEach((t,i)=>{const d=T[i]-C,a=Math.abs(d);if(a<w){t.setAttribute('opacity',0);return}if(a>R)return;t.lastChild.setAttribute('opacity',0);if(a<=Math.max(28,h*9)&&h>0)t.firstChild.setAttribute('stroke','#f7e6cb');else t.setAttribute('transform',`translate(${T[i]} ${G}) rotate(${Math.sign(d)*84})`)});
+  const go=()=>{clear();tries++;const{Mt,h}=sums(),up=Math.max(0,h),y=G-up*10,r=Math.max(3.5,Math.min(20,L/9+3)),hit=h<=0,slant=26*Math.cbrt(Mt/10)*10,R=slant>up*10?Math.sqrt(slant**2-(up*10)**2):0;
+    q('.rock').setAttribute('fill',K[kind][1]);o.textContent='Falling…';
+    const at=k=>{const Y=-20+(Math.max(y,-10)+20)*k,X=C-(Math.max(y,-10)-Y)*1.0;q('.trail').setAttribute('d',`M${X-90*Math.min(1,k*2)} ${Y-90*Math.min(1,k*2)}L${X} ${Y}`);const w=hit&&kind==='iron'?1:1+2.2*Math.max(0,(k-.72)/.28)**2;q('.rock').setAttribute('transform',`translate(${X} ${Y}) rotate(-45)`);q('.rock').setAttribute('rx',r*w);q('.rock').setAttribute('ry',r/Math.sqrt(w))};
+    stop=tween(0,1,1100,at,()=>{q('.rock').setAttribute('rx',0);q('.trail').setAttribute('d','');const f=q('.flash');f.setAttribute('cy',y);const big=Math.min(330,12+46*Math.cbrt(Mt));const w=hit?Math.min(150,10+L*.5):0;
+      if(hit)q('.ground').setAttribute('d',`M0 ${G}H${C-w-16}L${C-w} ${G-9}Q${C} ${G+Math.min(62,w*1.1)} ${C+w} ${G-9}L${C+w+16} ${G}H800V340H0Z`);
+      blast(R,up,hit?w+8:0);
+      const mt=Mt<.001?'less than a good thunderstorm':Mt<.02?`about ${n(Mt*1e3)} thousand tonnes of TNT`:Mt<1?`${n(Mt*1e3/10)*10} thousand tonnes of TNT`:`${n(Mt)} million tonnes of TNT`;
+      o.textContent=hit?`A hole! It took you ${tries} ${tries===1?'try':'tries'}. `+(kind==='iron'&&L<70?'Iron is the trick: it doesn’t crack. A lump like this dug the great crater in Arizona.':`That was ${mt}. Kulik is delighted. Nobody else is.`)
+        :h>28?`A shooting star, ${n(h)} kilometres up, off the top of the picture. Somebody made a wish.`
+        :R>0&&kind!=='iron'?`No hole. It burst ${n(h)} kilometres up, with ${mt}. ${h<9&&L>40&&L<75?'Look at the trees in the middle. This is 1908.':'The forest knows about it, all the same.'}`
+        :`No hole. It went to pieces ${n(h)} kilometres up, with ${mt}. ${L>14&&L<28&&kind==='stone'?'Stay away from the windows.':'A bang, and some dust.'}`;
+      stop=tween(0,1,900,k=>{f.setAttribute('r',big*(.25+.75*k));f.setAttribute('opacity',.95*(1-k))})})};
+  const bs=Object.keys(K).map(k=>{const b=button(c,k[0].toUpperCase()+k.slice(1),()=>{kind=k;mark();clear();say()});b.dataset.k=k;return b}),mark=()=>bs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===kind));
+  slider(c,'Size',0,100,42,1,v=>{L=10**(v/100*2.38);L=L<10?Math.round(L*2)/2:Math.round(L);clear();say()});
+  const d=button(c,'Let go',go);d.style.flex='1 1 100%';
+  const note=document.createElement('p');note.className='play-n';note.textContent='The heights come from real sums for a rock at 15 kilometres a second. The trees are about a hundred times too tall.';el.append(note);mark();say();
+},
 midnight(el){
   const X=t=>110+(t+5)*82,s=svg('0 0 800 340','<rect width="800" height="340" fill="#04202a"/><text class="t" x="400" y="172" text-anchor="middle" font-family="Jost,sans-serif" font-size="150" font-weight="500" fill="#f7e6cb" style="font-variant-numeric:tabular-nums">23:59:50</text><g class="row" opacity="0"></g>','A clock counting up to midnight on the last night of 2016');
   const {c,o}=shell(el,'Kiss somebody at midnight','It is the last night of 2016. The clock goes dark five seconds before the end, so count in your head, and press at the exact moment of midnight.',s),q=x=>s.querySelector(x);let id=0,t0=0,on=false;
