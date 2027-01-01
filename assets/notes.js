@@ -47,7 +47,7 @@ const known=async()=>{me=await auth.who();if(me)me.admin=await call('/admins/'+m
 const signer=()=>loading??=new Promise((ok,no)=>{const s=document.createElement('script');s.src=document.querySelector('script[src*="notes.js"]').src.replace('notes.js','auth.js');s.onload=ok;s.onerror=no;document.head.append(s)}).then(async()=>{auth=window.FathomAuth(T);await auth.ready;await known()}).catch(e=>{loading=null;throw e});
 
 /* Finding text again: offsets run over the readable text only, never the toys or the quiz */
-const nodes=()=>{const w=document.createTreeWalker(prose,NodeFilter.SHOW_TEXT,{acceptNode:t=>t.parentElement.closest('.play,.quiz')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT}),a=[];while(w.nextNode())a.push(w.currentNode);return a};
+const nodes=()=>{const w=document.createTreeWalker(prose,NodeFilter.SHOW_TEXT,{acceptNode:t=>t.parentElement.closest('.play,.quiz,.pass')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT}),a=[];while(w.nextNode())a.push(w.currentNode);return a};
 const pick=r=>{let p=0,s=-1,e=-1,all='';for(const t of nodes()){const L=t.data.length;if(r.intersectsNode(t)){const a=t===r.startContainer?r.startOffset:0,b=t===r.endContainer?r.endOffset:L;if(b>a){if(s<0)s=p+a;e=p+b}}p+=L;all+=t.data}
   if(s<0)return null;while(s<e&&/\s/.test(all[s]))s++;while(e>s&&/\s/.test(all[e-1]))e--;return e-s>1?{q:all.slice(s,e),pre:all.slice(Math.max(0,s-32),s)}:null};
 const paint=note=>{const ns=nodes(),all=ns.map(t=>t.data).join('');let s=all.indexOf(note.pre+note.q);s=s<0?all.indexOf(note.q):s+note.pre.length;if(s<0)return;const e=s+note.q.length;let p=0;
@@ -99,7 +99,7 @@ let seen=-1;count.addEventListener('click',()=>{const ms=[...new Set([...prose.q
 /* Selecting a line */
 const tip=document.querySelector('.tip');let got=null,wait,held=false;
 const hide=()=>{tip.hidden=true;got=null};
-const look=()=>{if(held)return;const s=getSelection();if(!s.rangeCount||s.isCollapsed)return hide();const r=s.getRangeAt(0),a=r.commonAncestorContainer,p=a.nodeType===1?a:a.parentElement;if(!prose.contains(p)||p.closest('.play,.quiz'))return hide();got=pick(r);if(!got||got.q.length>600)return hide();
+const look=()=>{if(held)return;const s=getSelection();if(!s.rangeCount||s.isCollapsed)return hide();const r=s.getRangeAt(0),a=r.commonAncestorContainer,p=a.nodeType===1?a:a.parentElement;if(!prose.contains(p)||p.closest('.play,.quiz,.pass'))return hide();got=pick(r);if(!got||got.q.length>600)return hide();
   tip.hidden=false;const b=r.getBoundingClientRect();if(matchMedia('(pointer:fine)').matches){tip.classList.remove('low');tip.style.left=Math.max(12,Math.min(innerWidth-tip.offsetWidth-12,b.left+b.width/2-tip.offsetWidth/2))+'px';const y=b.top-tip.offsetHeight-10;tip.style.top=(y<76?b.bottom+10:y)+'px'}else{tip.classList.add('low');tip.style.left=tip.style.top=''}};
 document.addEventListener('selectionchange',()=>{clearTimeout(wait);wait=setTimeout(look,180)});
 addEventListener('scroll',()=>{if(!tip.hidden&&!tip.classList.contains('low'))look()},{passive:true});

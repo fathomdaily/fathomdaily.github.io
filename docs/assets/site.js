@@ -69,3 +69,12 @@ document.querySelectorAll('[data-listen]').forEach(a=>{
     document.body.append(box);document.body.classList.add('hearing');show();box.toggle();go.focus({preventScroll:true});
   });
 });
+
+// Send this to somebody: the phone's own share sheet, or on a computer the link, copied
+document.querySelectorAll('[data-pass]').forEach(b=>{
+  const out=b.parentNode.querySelector('[role=status]'),url=document.querySelector('link[rel=canonical]').href,title=document.querySelector('h1').textContent;
+  b.addEventListener('click',async()=>{
+    if(navigator.share&&matchMedia('(pointer:coarse)').matches){try{await navigator.share({title,url});return}catch(e){if(e.name==='AbortError')return}}
+    try{await navigator.clipboard.writeText(url);out.textContent='Link copied. You know who it’s for.'}catch{out.textContent=url}
+  });
+});

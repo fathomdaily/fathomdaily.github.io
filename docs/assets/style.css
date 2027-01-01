@@ -265,3 +265,10 @@ main .lost a{font:500 1.2rem Jost,sans-serif;color:var(--ink);text-decoration-co
 .prose .play .play-s{font-size:1.35rem;font-weight:500;line-height:1.35;color:#ffd9b0;margin:4px 0 10px;min-height:5.4em}.play button:disabled{opacity:.4;cursor:default}
 @media(max-width:600px){.prose .play .play-s{font-size:1.2rem;min-height:9.6em}}
 .prose .play .play-s.one{min-height:2.7em}.play-c .key{flex:1 1 100%;min-height:64px;background:#f7e6cb;border-bottom:6px solid #b98c66;-webkit-touch-callout:none}.play-c .key:hover{background:#fff6e7}.play-c .key.down{background:#8dffcf;border-bottom-width:0;border-top:6px solid var(--water)}.prose .play .play-n{margin-top:10px}
+
+/* what Fathom is, above the quotation */
+.pitch{max-width:1240px;margin:0 0 clamp(18px,2vw,28px);font:600 clamp(1.1rem,1.3vw,1.3rem)/1.35 Jost,sans-serif;letter-spacing:0;color:var(--clay)}.pitch span{font-weight:450;color:var(--soft)}
+.meta .ear{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}.ear i{display:grid;place-items:center;width:18px;height:18px;border-radius:50%;background:var(--dot)}.ear svg{width:9px;height:9px;fill:#2a0d04}
+.prose .pass{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;margin:2.6em 0 0;font:450 1.08rem/1.4 Jost,sans-serif;color:var(--soft)}.pass span{overflow-wrap:anywhere}
+.pass button{font:500 1.1rem/1 Jost,sans-serif;color:#fff;background:var(--water);border:0;padding:15px 20px;cursor:pointer}.pass button:hover{background:#0d4f5a}
+@media print{.pass{display:none}}
