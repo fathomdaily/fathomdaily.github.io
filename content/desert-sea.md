@@ -4,6 +4,7 @@ dek: Take a walk across the floor of a missing sea. Six million years ago a door
 field: Earth
 date: 2026-12-23
 word: Atlantropa
+listen: 9
 cover: desert-sea.jpg
 credit: Cover: a jetty, and a ladder down to the sea. Mind the last step.
 ---
@@ -11,7 +12,7 @@ Suppose that you could walk there.
 
 You set out from somewhere near Barcelona, on a morning about five and a half million years ago, and you go downhill. There is no beach. There is only a slope, going down and down into the haze where the sea should be, and the river that you are following has cut itself a gorge as deep as the Grand Canyon in its hurry to get to the bottom.
 
-By noon it is hotter than anywhere on Earth is now. The air has weight. It thickens as you go down, as water does for a diver, and it smells of salt. Nothing is growing. The last of the green was a long way back. Behind you, high up, is a pale line where the world used to begin, and those blue mountains over there, standing by themselves in the shimmer, will be islands one day, with ferries.
+By noon it is hotter than anywhere on Earth is now. The air has weight. It thickens as you go down, as water does for a diver, and it smells of salt. Nothing is growing. The last of the green was a long way back. Behind you, high up, is a pale line where the world used to begin, and those blue mountains over there, standing by themselves in the shimmer, will be islands one day, with ferry boats.
 
 At the bottom it is white. It is so bright that you cannot look at it. The ground cracks under your feet like the crust on a pie, and it goes on to the horizon, flat and glittering, with here and there a dark pool of brine too thick to splash. There is no sound at all. If you could look straight up, two or three kilometres above your head, you would be looking at the place where one day some people will lie on their backs in the water with their eyes closed, and think of nothing.
 
