@@ -4,6 +4,7 @@ dek: In 1637 a pound of tulip bulbs could cost as much as a house. Nobody had se
 field: Economics
 date: 2027-01-02
 word: windhandel
+listen: 11
 cover: tulips.jpg
 credit: Cover: a tulip painted in the 1640s. It has a temperature.
 ---
