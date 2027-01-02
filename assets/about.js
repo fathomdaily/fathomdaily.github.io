@@ -1,13 +1,13 @@
 // The About page: a sailor you can stretch, a lead on a line, a word that keeps changing, and a machine that would like a hug.
 (()=>{
 const $=s=>document.querySelector(s),calm=matchMedia('(prefers-reduced-motion:reduce)');
-// Your own fathom: most people are about as wide as they are tall. The deepest place in the sea, the Challenger Deep, is about 10,935 m down.
+// Your own fathom: most people are about as wide as they are tall.
 const hug=$('.hug'),span=$('.span'),inp=span.querySelector('input'),say=span.querySelector('p');span.hidden=false;hug.classList.add('try');
 const feet=c=>{const i=Math.round(c/2.54);return `${Math.floor(i/12)} ft ${i%12}`};
 inp.addEventListener('input',()=>{const h=+inp.value,w=560*h/170,k=(w/2-36)/244,a=320-w/2,b=320+w/2;
   $('.a1').setAttribute('transform',`translate(${284*(1-k)}) scale(${k} 1)`);$('.a2').setAttribute('transform',`translate(${356*(1-k)}) scale(${k} 1)`);
   $('.t0').setAttribute('d',`M${a} 24H${b}`);$('.t1').setAttribute('d',`M${a} 14V34`);$('.t2').setAttribute('d',`M${b} 14V34`);
-  say.textContent=`One hug from you is ${(h/100).toFixed(2)} m, or ${feet(h)}. The deepest place in the sea is ${Math.round(1093500/h).toLocaleString('en-GB')} of your hugs down.`});
+  say.textContent=`Your hug is ${(h/100).toFixed(2)} m wide, or ${feet(h)}. ${[[130,'Just right for a big dog.'],[150,'Room for your best friend.'],[165,'Room for two friends.'],[180,'Room for two friends and a dog.'],[195,'Room for the whole family.'],[999,'Room for a small horse, if it likes you.']].find(x=>h<x[0])[1]}`});
 // The lead follows the reader down. On a phone the line runs down the side, and stops above the last step.
 const dive=$('.dive'),stops=[...dive.querySelectorAll('.stop')],end=dive.querySelector('.end'),cord=document.createElement('i'),lead=document.createElement('i');cord.className='cord';lead.className='plumb';dive.append(cord,lead);dive.classList.add('on');
 const marks=[...dive.querySelectorAll('.mark')];let max=0,at=0,to=0,raf=0,ys=[];
