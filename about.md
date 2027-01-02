@@ -16,7 +16,7 @@ A person, with a long list of things they can't stop thinking about. They choose
 
 ## The machinery has no arms
 
-An AI keeps the lights on down here. It builds the pages, runs the games, reads aloud and helps with the writing. It has never hugged a sailor, and it does ask about it.
+An AI keeps the lights on down here. It builds the pages, runs the games and reads aloud. It has never hugged a sailor, and it does ask about it.
 
 ## We will get things wrong
 
