@@ -276,21 +276,23 @@ main .lost a{font:500 1.2rem Jost,sans-serif;color:var(--ink);text-decoration-co
 .pass button{font:500 1.1rem/1 Jost,sans-serif;color:#fff;background:var(--water);border:0;padding:15px 20px;cursor:pointer}.pass button:hover{background:#0d4f5a}
 @media print{.pass{display:none}}
 
-/* Surprise me: the water fills the screen and the cover comes up out of it, then slides into its place in the story */
-.rise{position:fixed;inset:0;z-index:20;display:grid;grid-template-rows:1fr auto;justify-items:center;background:var(--water);color:#fff;text-decoration:none;overflow:hidden;clip-path:circle(var(--far) at var(--x) var(--y));animation:flood .6s cubic-bezier(.5,0,.3,1);--w:min(760px,82vw,88vh)}
-@keyframes flood{from{clip-path:circle(20px at var(--x) var(--y))}}
-.up{align-self:end;width:var(--w);padding-top:14px;overflow:hidden}.cov{aspect-ratio:8/5;height:auto;animation:surface .95s .28s cubic-bezier(.2,1.25,.4,1) backwards}
-@keyframes surface{from{transform:translateY(104%)}}
-.low{position:relative;width:var(--w);height:max(34vh,210px);display:block}
-.glass{position:absolute;inset:0 0 auto;aspect-ratio:8/5;height:auto;transform:scaleY(-1);opacity:.3;-webkit-mask:linear-gradient(#0000 45%,#000);mask:linear-gradient(#0000 45%,#000);animation:sink .95s .28s ease-out backwards}
-@keyframes sink{from{opacity:0}}
-.low i{position:absolute;left:50%;top:0;width:112%;height:44px;margin:-22px 0 0 -56%;border:2px solid #9fd0cd;border-radius:50%;opacity:0;animation:spread 1.5s .3s ease-out}.low i:nth-of-type(2){animation-delay:.5s}.low i:nth-of-type(3){animation-delay:.72s}
-@keyframes spread{from{transform:scale(.35);opacity:.75}to{transform:scale(1.5);opacity:0}}
-.low b{position:absolute;inset:clamp(26px,5vh,46px) 0 auto;text-align:center;text-wrap:balance;font:500 clamp(1.7rem,3.4vw,2.7rem)/1.1 Jost,sans-serif;letter-spacing:-.018em;animation:title .5s .75s ease-out backwards}
-@keyframes title{from{opacity:0;transform:translateY(12px)}}
+/* Surprise me: the page melts into the cream of the story page, and the cover comes up through it as if out of still water.
+   Only opacity and transform move, so the graphics card can do it all. */
+.rise{position:fixed;inset:0;z-index:20;display:grid;grid-template-rows:1fr auto;justify-items:center;color:var(--ink);text-decoration:none;overflow:hidden;contain:strict;--w:min(760px,82vw,88vh);--out:cubic-bezier(.22,.8,.24,1)}
+.rise::before{content:"";grid-area:1/1/3/2;place-self:stretch;background:var(--sand);will-change:opacity;animation:melt .5s ease-in-out backwards}
+@keyframes melt{from{opacity:0}}
+.rise .up{grid-area:1/1;align-self:end;width:var(--w);padding-top:14px;overflow:hidden}.cov{aspect-ratio:8/5;height:auto;will-change:transform;animation:surface 1.05s .3s var(--out) backwards}
+@keyframes surface{from{transform:translate3d(0,102%,0)}}
+.rise .low{grid-area:2/1;position:relative;width:var(--w);height:max(34vh,210px);display:block}
+.glass{position:absolute;inset:0 0 auto;height:calc(var(--w)*.2);overflow:hidden;opacity:.34;will-change:opacity;animation:melt .9s .6s ease-out backwards}
+.glass img{aspect-ratio:8/5;height:auto;transform:scaleY(-1)}.glass::after{content:"";position:absolute;inset:0;background:linear-gradient(#f7e6cb00,var(--sand) 92%)}
+.low i{position:absolute;left:50%;top:0;width:112%;height:40px;margin:-20px 0 0 -56%;border:1.5px solid var(--clay);border-radius:50%;opacity:0;will-change:transform,opacity;animation:spread 1.5s .35s ease-out}.low i:nth-of-type(2){animation-delay:.62s}
+@keyframes spread{from{transform:scale(.4);opacity:.5}to{transform:scale(1.35);opacity:0}}
+.low b{position:absolute;inset:clamp(30px,5vh,48px) 0 auto;text-align:center;text-wrap:balance;font:500 clamp(1.7rem,3.4vw,2.7rem)/1.1 Jost,sans-serif;letter-spacing:-.018em;will-change:transform,opacity;animation:title .6s .8s var(--out) backwards}
+@keyframes title{from{opacity:0;transform:translate3d(0,14px,0)}}
 @media(prefers-reduced-motion:no-preference){
   .sleeve .art img,.cov{view-transition-name:cover}.rising .sleeve .art img{view-transition-name:none}
-  ::view-transition-group(cover){animation-duration:.36s;animation-timing-function:cubic-bezier(.3,0,.2,1)}}
+  ::view-transition-group(cover){animation-duration:.45s;animation-timing-function:cubic-bezier(.4,0,.1,1)}::view-transition-old(root),::view-transition-new(root){animation-duration:.3s}}
 /* phones: a gentler staircase, one tidy line above each title with the play button at its end, and bigger targets */
 @media(max-width:600px){
   :root{--fall:6vw}

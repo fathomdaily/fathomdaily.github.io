@@ -15,14 +15,14 @@ const seen=(()=>{const K='opened',get=()=>{try{return(localStorage.getItem(K)||'
 const rise=(a,url,wait)=>{
   const s=(JSON.parse(document.getElementById('stories')?.textContent||'{}'))[url];if(!s)return setTimeout(()=>{location.href=url},wait);
   const pre=new Image();pre.src=s[1];
+  // fetch the story while the die is in the air, so it is ready when the cover is
+  const ahead=document.createElement('link');ahead.rel='prefetch';ahead.href=url;document.head.append(ahead);
   const pool=document.createElement('a');pool.className='rise';pool.href=url;
-  pool.innerHTML='<span class="up"><img class="cov" alt=""></span><span class="low"><img class="glass" alt="" aria-hidden="true"><i></i><i></i><i></i><b role="status"></b></span>';
+  pool.innerHTML='<span class="up"><img class="cov" alt=""></span><span class="low"><span class="glass" aria-hidden="true"><img alt=""></span><i></i><i></i><b role="status"></b></span>';
   pool.querySelectorAll('img').forEach(i=>{i.src=s[1]});
   let left=false;const go=()=>{if(!left){left=true;location.href=url}};
-  const open=()=>{const r=(a.querySelector('.stage')||a.querySelector('.mini')||a).getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2;
-    pool.style.setProperty('--x',x+'px');pool.style.setProperty('--y',y+'px');pool.style.setProperty('--far',Math.hypot(Math.max(x,innerWidth-x),Math.max(y,innerHeight-y))+30+'px');
-    document.body.append(pool);document.documentElement.classList.add('rising');pool.querySelector('b').textContent=s[0];
-    pool.addEventListener('click',e=>{if(!(e.ctrlKey||e.metaKey||e.shiftKey)){e.preventDefault();go()}});setTimeout(go,2000)};
+  const open=()=>{document.body.append(pool);document.documentElement.classList.add('rising');pool.querySelector('b').textContent=s[0];
+    pool.addEventListener('click',e=>{if(!(e.ctrlKey||e.metaKey||e.shiftKey)){e.preventDefault();go()}});setTimeout(go,2050)};
   // the picture is ready before the water opens, but nobody waits long for it
   Promise.all([new Promise(f=>setTimeout(f,wait)),Promise.race([pre.decode().catch(()=>{}),new Promise(f=>setTimeout(f,wait+900))])]).then(open);
 };

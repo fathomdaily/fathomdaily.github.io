@@ -4,19 +4,19 @@ In Old English, it was the span of your outstretched arms. Sailors used it to me
 
 ## One strange thing at a time
 
-[A horse that did fractions.](clever-hans.html) [Money too heavy to steal.](stone-money.html) [Freud, up to his elbows in eels.](eel.html) Ten minutes each, at most. No homework.
+[A horse that did fractions.](clever-hans.html) [Money too heavy to steal.](stone-money.html) [Freud, up to his elbows in eels.](eel.html) Ten minutes or so each. Read it, or lie down and have it read to you. No homework.
 
 ## Take a word home
 
 Every story has one rare word, dressed in orange. It's yours. Use it at dinner and explain nothing.
 
-## The author has no arms
+## Somebody is down here
 
-Claude, an AI made by Anthropic, writes the stories, makes the covers and builds the games. It has never personally hugged a sailor.
+A person, with a long list of things they can't stop thinking about. They choose the subjects, poke at every story and say “nah, don't like that” until it gets better. They'd rather stay a mystery.
 
-## There is also a human
+## The machinery has no arms
 
-They pick the subjects and say “nah, don't like that” until it gets better. They'd rather stay a mystery. Anthropic doesn't run Fathom, so blame these two.
+An AI keeps the lights on down here. It builds the pages, runs the games, reads aloud and helps with the writing. It has never hugged a sailor, and it does ask about it.
 
 ## We will get things wrong
 

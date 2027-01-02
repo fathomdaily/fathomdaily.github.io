@@ -57,6 +57,7 @@ const P=Math.PI,yaw=quat(0,1,0,.62);
 // each one brings a different face to the front
 const REST=[[0,1,0,0],[0,1,0,P],[0,1,0,-P/2],[0,1,0,P/2],[1,0,0,P/2],[1,0,0,-P/2]].map(q=>mul(yaw,quat(...q)));
 const still=matchMedia('(prefers-reduced-motion:reduce)');
+const hush=document.documentElement.classList; // while a cover is rising, the die rests
 const build=stage=>{
   const cv=document.createElement('canvas'),gl=cv.getContext('webgl',{premultipliedAlpha:true,antialias:false,failIfMajorPerformanceCaveat:true});if(!gl)return;
   const sh=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o},pr=gl.createProgram();
@@ -66,7 +67,7 @@ const build=stage=>{
   const U=k=>gl.getUniformLocation(pr,k),at={S:U('S'),K:U('K'),T:U('T'),Y:U('Y'),W:U('W'),M:U('M'),R:U('R'),D:U('D')};
   stage.append(cv);stage.classList.add('live');
   const water=stage.closest('.water');let dpr,w,hh,last=0,slow=0;
-  const size=d=>{dpr=d;w=cv.width=Math.round(cv.clientWidth*d);hh=cv.height=Math.round(cv.clientHeight*d);gl.viewport(0,0,w,hh)};size(2);
+  const size=d=>{dpr=d;w=cv.width=Math.round(cv.clientWidth*d);hh=cv.height=Math.round(cv.clientHeight*d);gl.viewport(0,0,w,hh)};size(Math.min(2,Math.max(1.5,devicePixelRatio||1)));
   let rest=REST[0],roll=null,lift=0,on=false,raf=0,odd=false;const drops=new Float32Array(36);
   const link=stage.closest('a'),T0=performance.now();
   const FLY=.86,WET=.30; // seconds in the air; height at which the die meets the water
@@ -83,7 +84,7 @@ const build=stage=>{
   // at rest it runs at half speed, and it stops when it is off the screen
   const loop=now=>{raf=0;if(!on){last=0;return}
     // a slow phone gets a smaller picture
-    if(last&&dpr>1){slow=now-last>42?slow+1:Math.max(0,slow-1);if(slow>14){size(dpr*.7);slow=0}}last=now;odd=!odd;if(roll||odd)draw(now);raf=requestAnimationFrame(loop)};
+    if(last&&dpr>1){slow=now-last>26?slow+1:Math.max(0,slow-1);if(slow>7){size(dpr*.7);slow=0}}last=now;odd=!odd;if((roll||odd)&&!hush.contains('rising'))draw(now);raf=requestAnimationFrame(loop)};
   new IntersectionObserver(([e])=>{on=e.isIntersecting&&!still.matches;if(on&&!raf)raf=requestAnimationFrame(loop)}).observe(stage);
   draw(T0);
   cv.addEventListener('webglcontextlost',()=>{on=false;cv.remove();stage.classList.remove('live');delete stage.toss});
