@@ -4,7 +4,7 @@ In Old English, it was the span of your outstretched arms. Sailors used it to me
 
 ## One strange thing at a time
 
-[A horse that did fractions.](clever-hans.html) [Money too heavy to steal.](stone-money.html) [Freud, up to his elbows in eels.](eel.html) Ten minutes or so each. Read it, or lie down and have it read to you. No homework.
+{latest} Ten minutes or so each. Read it, or lie down and have it read to you. No homework.
 
 ## Take a word home
 
