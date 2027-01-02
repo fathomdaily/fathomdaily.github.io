@@ -5,7 +5,7 @@ field: Economics
 date: 2027-01-02
 word: windhandel
 cover: tulips.jpg
-credit: Cover: a windsock in flower. There is no wind today.
+credit: Cover: a tulip painted in the 1640s. It has a temperature.
 ---
 Nobody had told Jan van Goyen.
 
